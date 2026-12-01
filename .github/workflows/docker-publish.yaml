@@ -66,10 +66,12 @@ jobs:
     outputs:
       tag: ${{ steps.find.outputs.tag }}
       latest: ${{ steps.find.outputs.latest }}
+      artifact-prefix: ${{ steps.find.outputs.artifact-prefix }}
     steps:
       - name: Find tag to publish
         id: find
         env:
+          IMAGE_NAME: ${{ inputs.image-name }}
           MANUAL_TAG: ${{ inputs.manual-tag }}
           TAG_PATTERN: ${{ inputs.tag-pattern }}
           ON_MAIN: ${{ inputs.on-main }}
@@ -111,6 +113,12 @@ jobs:
           fi
           echo "tag=${tag}" >> "${GITHUB_OUTPUT}"
           echo "latest=${latest}" >> "${GITHUB_OUTPUT}"
+
+          # artifacts are namespaced per workflow run, not per workflow call, so a
+          # caller invoking this workflow several times in one run (one image per
+          # component, say) would otherwise have every merge job pick up every
+          # other call's digests. '/' is not allowed in an artifact name.
+          echo "artifact-prefix=digests-${IMAGE_NAME//\//-}-${tag}" >> "${GITHUB_OUTPUT}"
 
   platforms:
     name: Compute build matrix
@@ -196,7 +204,7 @@ jobs:
       - name: Upload digest
         uses: actions/upload-artifact@v7
         with:
-          name: digests-${{ strategy.job-index }}
+          name: ${{ needs.compute-tag.outputs.artifact-prefix }}-${{ strategy.job-index }}
           path: /tmp/digests/*
           if-no-files-found: error
           retention-days: 1
@@ -210,7 +218,7 @@ jobs:
         uses: actions/download-artifact@v8
         with:
           path: /tmp/digests
-          pattern: digests-*
+          pattern: ${{ needs.compute-tag.outputs.artifact-prefix }}-*
           merge-multiple: true
 
       - name: Set up Docker Buildx
