@@ -66,6 +66,8 @@ use GitHub issue types instead of labels.
 - **History**:
   - 2023-06-22: introduced in _python-bootstrap, openzim/overview#16 (as an org convention: openzim/overview#25)
 
+Applies only to released software (`released` in [inventory.yaml](../inventory.yaml), `true` by default).
+
 `CHANGELOG.md` follows the Keep a Changelog format, with an `## [Unreleased]` section
 updated in every PR bringing a user-visible change.
 
@@ -77,6 +79,8 @@ updated in every PR bringing a user-visible change.
 - **Check**: automated (latest GitHub release tag is `vX.Y.Z` and matches a CHANGELOG section)
 - **History**:
   - 2023-06-22: introduced in _python-bootstrap, openzim/overview#16
+
+Applies only to released software (`released` in [inventory.yaml](../inventory.yaml), `true` by default).
 
 Versions follow [semantic versioning](https://semver.org/). Each release is a GitHub
 release with tag `vX.Y.Z` and the CHANGELOG content of this version. Publication
@@ -90,6 +94,8 @@ release with tag `vX.Y.Z` and the CHANGELOG content of this version. Publication
 - **Check**: automated (an open issue titled `Release x.y.z` exists)
 - **History**:
   - 2026-12-14: introduced
+
+Applies only to released software (`released` in [inventory.yaml](../inventory.yaml), `true` by default).
 
 An open `Release x.y.z` issue, attached to the next milestone, holds the release
 checklist (see [openzim/youtube#410](https://github.com/openzim/youtube/issues/410) for an example).
