@@ -1,0 +1,51 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "standards-tool"
+version = "0.1.0"
+requires-python = ">=3.15,<3.16"
+description = "Check openZIM projects against openZIM standards and generate overviews"
+readme = "README.md"
+dependencies = [
+  "PyYAML==6.0.3",
+  "packaging==26.0",
+]
+
+[project.optional-dependencies]
+qa = ["ruff==0.17.6", "pyright==1.1.414"]
+test = ["pytest==9.2.0"]
+
+[project.scripts]
+standards-tool = "standards_tool.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/standards_tool"]
+
+[tool.hatch.envs.default]
+features = ["qa", "test"]
+
+[tool.hatch.envs.default.scripts]
+check = "standards-tool check {args}"
+generate = "standards-tool generate {args}"
+test = "pytest {args}"
+lint = ["ruff check .", "ruff format --check .", "pyright"]
+
+[tool.ruff]
+target-version = "py315"
+line-length = 88
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["A", "B", "C4", "DTZ", "E", "F", "I", "N", "PLE", "PLW", "RUF", "UP", "W"]
+
+[tool.pyright]
+include = ["src", "tests"]
+pythonVersion = "3.15"
+typeCheckingMode = "standard"
+reportMissingTypeStubs = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

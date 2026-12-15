@@ -1,0 +1,44 @@
+name: Standards tool QA
+
+on:
+  pull_request:
+    paths:
+      - "tools/**"
+      - "standards/**"
+      - "inventory.yaml"
+  push:
+    branches:
+      - main
+    paths:
+      - "tools/**"
+      - "standards/**"
+      - "inventory.yaml"
+
+jobs:
+  check-qa:
+    runs-on: ubuntu-26.04
+    defaults:
+      run:
+        working-directory: tools
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.15"
+
+      - name: Install tool and dependencies
+        run: pip install -e .[qa,test]
+
+      - name: Lint and format
+        run: |
+          ruff check .
+          ruff format --check .
+
+      - name: Type check
+        run: pyright
+
+      - name: Tests (including standards and inventory consistency)
+        run: pytest

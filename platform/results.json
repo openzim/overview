@@ -1,0 +1,6926 @@
+{
+  "generated": "2026-12-15",
+  "repos": [
+    {
+      "name": "cms",
+      "tier": "focus",
+      "tier_reason": null,
+      "tier_since": "2026-12-14"
+    },
+    {
+      "name": "content-classification-system",
+      "tier": "focus",
+      "tier_reason": null,
+      "tier_since": "2026-12-14"
+    },
+    {
+      "name": "nautilus-webui",
+      "tier": "best-effort",
+      "tier_reason": null,
+      "tier_since": "2026-12-14"
+    },
+    {
+      "name": "zimfarm",
+      "tier": "focus",
+      "tier_reason": null,
+      "tier_since": "2026-12-14"
+    },
+    {
+      "name": "zimit-frontend",
+      "tier": "focus",
+      "tier_reason": null,
+      "tier_since": "2026-12-14"
+    }
+  ],
+  "components": [
+    {
+      "key": "cms/backend-api",
+      "repo": "cms",
+      "name": "backend-api",
+      "tier": "focus",
+      "stacks": [
+        "python",
+        "docker"
+      ],
+      "depends_on": [
+        "python-storagelib"
+      ],
+      "grade": "D",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "grace",
+          "detail": "no CONTRIBUTING.md",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "pass",
+          "detail": "backend-QA.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "backend-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "pass",
+          "detail": "present (versions consistency not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "unknown",
+          "detail": "cannot read Dependabot alerts",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-LATEST",
+          "state": "pass",
+          "detail": "3.15",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PACKAGING",
+          "state": "late",
+          "detail": "no hatch-openzim",
+          "deadline": "2024-08-05",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-TOOLING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-DEPS-PINNING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PYPI-TRUSTED",
+          "state": "n/a",
+          "detail": "not published on PyPI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BUILDS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-LATEST",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-PUBLISH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-MULTIARCH",
+          "state": "n/a",
+          "detail": "scrapers only",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-SOURCE-LABEL",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-DARK",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-RESPONSIVE",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-CONFIG",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DB-MIGRATIONS",
+          "state": "pass",
+          "detail": "Alembic (models/migrations sync not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-API-DOC",
+          "state": "pass",
+          "detail": "FastAPI (OpenAPI built-in)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-HEALTHCHECK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DEV-ENV",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        }
+      ]
+    },
+    {
+      "key": "cms/backend-mill",
+      "repo": "cms",
+      "name": "backend-mill",
+      "tier": "focus",
+      "stacks": [
+        "python",
+        "docker"
+      ],
+      "depends_on": [
+        "python-storagelib"
+      ],
+      "grade": "D",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "grace",
+          "detail": "no CONTRIBUTING.md",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "pass",
+          "detail": "backend-QA.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "backend-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "pass",
+          "detail": "present (versions consistency not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "unknown",
+          "detail": "cannot read Dependabot alerts",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-LATEST",
+          "state": "pass",
+          "detail": "3.15",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PACKAGING",
+          "state": "late",
+          "detail": "no hatch-openzim",
+          "deadline": "2024-08-05",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-TOOLING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-DEPS-PINNING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PYPI-TRUSTED",
+          "state": "n/a",
+          "detail": "not published on PyPI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BUILDS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-LATEST",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-PUBLISH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-MULTIARCH",
+          "state": "n/a",
+          "detail": "scrapers only",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-SOURCE-LABEL",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-DARK",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-RESPONSIVE",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-CONFIG",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DB-MIGRATIONS",
+          "state": "pass",
+          "detail": "Alembic (models/migrations sync not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-API-DOC",
+          "state": "pass",
+          "detail": "FastAPI (OpenAPI built-in)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-HEALTHCHECK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DEV-ENV",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        }
+      ]
+    },
+    {
+      "key": "cms/backend-shuttle",
+      "repo": "cms",
+      "name": "backend-shuttle",
+      "tier": "focus",
+      "stacks": [
+        "python",
+        "docker"
+      ],
+      "depends_on": [
+        "python-storagelib"
+      ],
+      "grade": "D",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "grace",
+          "detail": "no CONTRIBUTING.md",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "pass",
+          "detail": "backend-QA.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "backend-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "pass",
+          "detail": "present (versions consistency not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "unknown",
+          "detail": "cannot read Dependabot alerts",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-LATEST",
+          "state": "pass",
+          "detail": "3.15",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PACKAGING",
+          "state": "late",
+          "detail": "no hatch-openzim",
+          "deadline": "2024-08-05",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-TOOLING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-DEPS-PINNING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PYPI-TRUSTED",
+          "state": "n/a",
+          "detail": "not published on PyPI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BUILDS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-LATEST",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-PUBLISH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-MULTIARCH",
+          "state": "n/a",
+          "detail": "scrapers only",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-SOURCE-LABEL",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-DARK",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-RESPONSIVE",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-CONFIG",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DB-MIGRATIONS",
+          "state": "pass",
+          "detail": "Alembic (models/migrations sync not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-API-DOC",
+          "state": "pass",
+          "detail": "FastAPI (OpenAPI built-in)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-HEALTHCHECK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DEV-ENV",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        }
+      ]
+    },
+    {
+      "key": "cms/frontend",
+      "repo": "cms",
+      "name": "frontend",
+      "tier": "focus",
+      "stacks": [
+        "frontend",
+        "docker"
+      ],
+      "depends_on": [],
+      "grade": "A",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "grace",
+          "detail": "no CONTRIBUTING.md",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "pass",
+          "detail": "backend-QA.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "backend-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "pass",
+          "detail": "present (versions consistency not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "unknown",
+          "detail": "cannot read Dependabot alerts",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "n/a",
+          "detail": "no openZIM library dependency",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "unknown",
+          "detail": "not automated yet for Node.js dependencies",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "unknown",
+          "detail": "not automated yet for Node.js dependencies",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "FE-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "FE-FRAMEWORK",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "FE-TOOLING",
+          "state": "grace",
+          "detail": "missing packageManager",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "FE-I18N",
+          "state": "grace",
+          "detail": "no vue-i18n",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "FE-A11Y",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BUILDS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-LATEST",
+          "state": "grace",
+          "detail": "node:26-alpine3.23, nginx:1.31-alpine3.23",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-PUBLISH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-MULTIARCH",
+          "state": "n/a",
+          "detail": "scrapers only",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-SOURCE-LABEL",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-DARK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-RESPONSIVE",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-CONFIG",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DB-MIGRATIONS",
+          "state": "n/a",
+          "detail": "no database",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-API-DOC",
+          "state": "n/a",
+          "detail": "no HTTP API",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-HEALTHCHECK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DEV-ENV",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        }
+      ]
+    },
+    {
+      "key": "cms/healthcheck",
+      "repo": "cms",
+      "name": "healthcheck",
+      "tier": "focus",
+      "stacks": [
+        "python",
+        "docker"
+      ],
+      "depends_on": [],
+      "grade": "D",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "grace",
+          "detail": "no CONTRIBUTING.md",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "pass",
+          "detail": "backend-QA.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "backend-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "pass",
+          "detail": "present (versions consistency not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "unknown",
+          "detail": "cannot read Dependabot alerts",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "n/a",
+          "detail": "no openZIM library dependency",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-LATEST",
+          "state": "pass",
+          "detail": "3.15",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PACKAGING",
+          "state": "late",
+          "detail": "no hatch-openzim",
+          "deadline": "2024-08-05",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-TOOLING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-DEPS-PINNING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PYPI-TRUSTED",
+          "state": "n/a",
+          "detail": "not published on PyPI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BUILDS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-LATEST",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-PUBLISH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-MULTIARCH",
+          "state": "n/a",
+          "detail": "scrapers only",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-SOURCE-LABEL",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-DARK",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-RESPONSIVE",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-CONFIG",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DB-MIGRATIONS",
+          "state": "grace",
+          "detail": "no Alembic migrations",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-API-DOC",
+          "state": "pass",
+          "detail": "FastAPI (OpenAPI built-in)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-HEALTHCHECK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DEV-ENV",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        }
+      ]
+    },
+    {
+      "key": "cms/popularity-calculation-script",
+      "repo": "cms",
+      "name": "popularity-calculation-script",
+      "tier": "focus",
+      "stacks": [
+        "python"
+      ],
+      "depends_on": [],
+      "grade": "E",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "grace",
+          "detail": "no CONTRIBUTING.md",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "pass",
+          "detail": "backend-QA.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "backend-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "pass",
+          "detail": "present (versions consistency not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "unknown",
+          "detail": "cannot read Dependabot alerts",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "n/a",
+          "detail": "no openZIM library dependency",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-LATEST",
+          "state": "unknown",
+          "detail": "no Python version found",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PACKAGING",
+          "state": "late",
+          "detail": "no pyproject.toml, requirements.txt",
+          "deadline": "2024-08-05",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-TOOLING",
+          "state": "late",
+          "detail": "no pyproject.toml",
+          "deadline": "2026-11-05",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-DEPS-PINNING",
+          "state": "late",
+          "detail": "pandas not pinned, requests not pinned, pytest not pinned",
+          "deadline": "2023-12-22",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PYPI-TRUSTED",
+          "state": "n/a",
+          "detail": "not published on PyPI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-DARK",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-RESPONSIVE",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-CONFIG",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DB-MIGRATIONS",
+          "state": "n/a",
+          "detail": "no database",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-API-DOC",
+          "state": "n/a",
+          "detail": "no HTTP API",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-HEALTHCHECK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DEV-ENV",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        }
+      ]
+    },
+    {
+      "key": "cms/reconciliation-script",
+      "repo": "cms",
+      "name": "reconciliation-script",
+      "tier": "focus",
+      "stacks": [
+        "python"
+      ],
+      "depends_on": [],
+      "grade": "D",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "grace",
+          "detail": "no CONTRIBUTING.md",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "pass",
+          "detail": "backend-QA.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "backend-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "pass",
+          "detail": "present (versions consistency not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "unknown",
+          "detail": "cannot read Dependabot alerts",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "n/a",
+          "detail": "no openZIM library dependency",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-LATEST",
+          "state": "unknown",
+          "detail": "no Python version found",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PACKAGING",
+          "state": "late",
+          "detail": "no pyproject.toml",
+          "deadline": "2024-08-05",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-TOOLING",
+          "state": "late",
+          "detail": "no pyproject.toml",
+          "deadline": "2026-11-05",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-DEPS-PINNING",
+          "state": "unknown",
+          "detail": "no dependency found",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PYPI-TRUSTED",
+          "state": "n/a",
+          "detail": "not published on PyPI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-DARK",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-RESPONSIVE",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-CONFIG",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DB-MIGRATIONS",
+          "state": "n/a",
+          "detail": "no database",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-API-DOC",
+          "state": "n/a",
+          "detail": "no HTTP API",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-HEALTHCHECK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DEV-ENV",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        }
+      ]
+    },
+    {
+      "key": "content-classification-system/categories-site",
+      "repo": "content-classification-system",
+      "name": "categories-site",
+      "tier": "focus",
+      "stacks": [
+        "python",
+        "docker"
+      ],
+      "depends_on": [],
+      "grade": "E",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "grace",
+          "detail": "no CONTRIBUTING.md",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "late",
+          "detail": "no QA workflow on pull requests",
+          "deadline": "2023-12-22",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "Tests.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "late",
+          "detail": "no Codecov upload",
+          "deadline": "2023-12-22",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "late",
+          "detail": "no .pre-commit-config.yaml",
+          "deadline": "2023-12-22",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "grace",
+          "detail": "ubuntu-24.04 instead of ubuntu-26.04",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "unknown",
+          "detail": "cannot read Dependabot alerts",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "n/a",
+          "detail": "no openZIM library dependency",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-LATEST",
+          "state": "grace",
+          "detail": "3.13 (Dockerfile) instead of only 3.15",
+          "deadline": "2027-04-09",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PACKAGING",
+          "state": "late",
+          "detail": "no pyproject.toml",
+          "deadline": "2024-08-05",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-TOOLING",
+          "state": "late",
+          "detail": "no pyproject.toml",
+          "deadline": "2026-11-05",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-DEPS-PINNING",
+          "state": "unknown",
+          "detail": "no dependency found",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PYPI-TRUSTED",
+          "state": "n/a",
+          "detail": "not published on PyPI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BUILDS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-SUPPORTED",
+          "state": "grace",
+          "detail": "end-of-life: nginx:1.28-alpine3.21 (alpine 3.21)",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-LATEST",
+          "state": "grace",
+          "detail": "python:3.13-alpine implicit OS, python:3.13-alpine Python, nginx:1.28-alpine3.21",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-PUBLISH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-MULTIARCH",
+          "state": "n/a",
+          "detail": "scrapers only",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-SOURCE-LABEL",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-DARK",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-RESPONSIVE",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-CONFIG",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DB-MIGRATIONS",
+          "state": "n/a",
+          "detail": "no database",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-API-DOC",
+          "state": "n/a",
+          "detail": "no HTTP API",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-HEALTHCHECK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DEV-ENV",
+          "state": "grace",
+          "detail": "no dev/docker-compose.yml",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        }
+      ]
+    },
+    {
+      "key": "content-classification-system/zim-taxonomy",
+      "repo": "content-classification-system",
+      "name": "zim-taxonomy",
+      "tier": "focus",
+      "stacks": [
+        "python"
+      ],
+      "depends_on": [],
+      "grade": "E",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "grace",
+          "detail": "no CONTRIBUTING.md",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "late",
+          "detail": "no QA workflow on pull requests",
+          "deadline": "2023-12-22",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "Tests.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "late",
+          "detail": "no Codecov upload",
+          "deadline": "2023-12-22",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "late",
+          "detail": "no .pre-commit-config.yaml",
+          "deadline": "2023-12-22",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "grace",
+          "detail": "ubuntu-24.04 instead of ubuntu-26.04",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "unknown",
+          "detail": "cannot read Dependabot alerts",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "n/a",
+          "detail": "no openZIM library dependency",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-LATEST",
+          "state": "grace",
+          "detail": "3.13 (Dockerfile) instead of only 3.15",
+          "deadline": "2027-04-09",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PACKAGING",
+          "state": "late",
+          "detail": "no pyproject.toml",
+          "deadline": "2024-08-05",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-TOOLING",
+          "state": "late",
+          "detail": "no pyproject.toml",
+          "deadline": "2026-11-05",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-DEPS-PINNING",
+          "state": "unknown",
+          "detail": "no dependency found",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PYPI-TRUSTED",
+          "state": "n/a",
+          "detail": "not published on PyPI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-DARK",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-RESPONSIVE",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-CONFIG",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DB-MIGRATIONS",
+          "state": "n/a",
+          "detail": "no database",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-API-DOC",
+          "state": "n/a",
+          "detail": "no HTTP API",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-HEALTHCHECK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DEV-ENV",
+          "state": "grace",
+          "detail": "no dev/docker-compose.yml",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        }
+      ]
+    },
+    {
+      "key": "nautilus-webui/backend",
+      "repo": "nautilus-webui",
+      "name": "backend",
+      "tier": "best-effort",
+      "stacks": [
+        "python",
+        "docker"
+      ],
+      "depends_on": [
+        "python-scraperlib",
+        "python-storagelib",
+        "hatch-openzim"
+      ],
+      "grade": "OK",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "grace",
+          "detail": "no CONTRIBUTING.md",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "pass",
+          "detail": "QA-Backend.yaml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "Tests.yaml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "pass",
+          "detail": "present (versions consistency not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "grace",
+          "detail": "ubuntu-24.04 instead of ubuntu-26.04",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "unknown",
+          "detail": "cannot read Dependabot alerts",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "grace",
+          "detail": "zimscraperlib 4.0.0 excludes 5.6.0, kiwixstorage 0.9.0 excludes 0.11.0",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "grace",
+          "detail": "SQLAlchemy 2.0.35 < 2.0.51, alembic 1.13.2 < 1.18.4, psycopg 3.2.2 < 3.3.4, pymongo 4.8.0 < 4.17.0 (+10)",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "grace",
+          "detail": "fastapi 0.114.2 < 0.168.1, uvicorn 0.29.0 < 0.57.0, httpx 0.27.2 < 0.29.0, kiwixstorage 0.9.0 < 0.11.0 (+8)",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-LATEST",
+          "state": "blocked",
+          "detail": "requires-python >=3.11, 3.11 (Dockerfile) instead of only 3.15",
+          "deadline": "2027-04-09",
+          "blocked_by": [
+            "python-scraperlib"
+          ]
+        },
+        {
+          "id": "PY-PACKAGING",
+          "state": "late",
+          "detail": "no src/<package>/__about__.py",
+          "deadline": "2024-08-05",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-TOOLING",
+          "state": "late",
+          "detail": "missing hatch env qa",
+          "deadline": "2026-11-05",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-DEPS-PINNING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PYPI-TRUSTED",
+          "state": "n/a",
+          "detail": "not published on PyPI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BUILDS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-LATEST",
+          "state": "grace",
+          "detail": "python:3.11-slim implicit OS, python:3.11-slim Python",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-PUBLISH",
+          "state": "grace",
+          "detail": "uses openzim/docker-publish-action",
+          "deadline": "2027-05-30",
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-MULTIARCH",
+          "state": "n/a",
+          "detail": "scrapers only",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-SOURCE-LABEL",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-DARK",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-RESPONSIVE",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-CONFIG",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DB-MIGRATIONS",
+          "state": "pass",
+          "detail": "Alembic (models/migrations sync not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-API-DOC",
+          "state": "pass",
+          "detail": "FastAPI (OpenAPI built-in)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-HEALTHCHECK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DEV-ENV",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        }
+      ]
+    },
+    {
+      "key": "nautilus-webui/frontend",
+      "repo": "nautilus-webui",
+      "name": "frontend",
+      "tier": "best-effort",
+      "stacks": [
+        "frontend",
+        "docker"
+      ],
+      "depends_on": [],
+      "grade": "OK",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "grace",
+          "detail": "no CONTRIBUTING.md",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "pass",
+          "detail": "QA-Backend.yaml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "Tests.yaml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "pass",
+          "detail": "present (versions consistency not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "grace",
+          "detail": "ubuntu-24.04 instead of ubuntu-26.04",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "unknown",
+          "detail": "cannot read Dependabot alerts",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "n/a",
+          "detail": "no openZIM library dependency",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "unknown",
+          "detail": "not automated yet for Node.js dependencies",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "unknown",
+          "detail": "not automated yet for Node.js dependencies",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "FE-SUPPORTED",
+          "state": "grace",
+          "detail": "end-of-life: 18 (Dockerfile)",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "FE-FRAMEWORK",
+          "state": "grace",
+          "detail": "missing vuetify",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "FE-TOOLING",
+          "state": "grace",
+          "detail": "missing packageManager",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "FE-I18N",
+          "state": "grace",
+          "detail": "no vue-i18n",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "FE-A11Y",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BUILDS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-SUPPORTED",
+          "state": "grace",
+          "detail": "end-of-life: node:18-alpine",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-LATEST",
+          "state": "grace",
+          "detail": "node:18-alpine implicit OS, node:18-alpine Node.js",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-PUBLISH",
+          "state": "grace",
+          "detail": "uses openzim/docker-publish-action",
+          "deadline": "2027-05-30",
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-MULTIARCH",
+          "state": "n/a",
+          "detail": "scrapers only",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-SOURCE-LABEL",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-DARK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-RESPONSIVE",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-CONFIG",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DB-MIGRATIONS",
+          "state": "n/a",
+          "detail": "no database",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-API-DOC",
+          "state": "n/a",
+          "detail": "no HTTP API",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-HEALTHCHECK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DEV-ENV",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        }
+      ]
+    },
+    {
+      "key": "zimfarm/backend-api",
+      "repo": "zimfarm",
+      "name": "backend-api",
+      "tier": "focus",
+      "stacks": [
+        "python",
+        "docker"
+      ],
+      "depends_on": [
+        "python-scraperlib",
+        "python-storagelib"
+      ],
+      "grade": "D",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "pass",
+          "detail": "backend-QA.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "backend-Tests.yml, dnscache-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml (+4)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "pass",
+          "detail": "present (versions consistency not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "grace",
+          "detail": "ubuntu-24.04 instead of ubuntu-26.04",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "grace",
+          "detail": "kiwixstorage 0.10.1 excludes 0.11.0",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "grace",
+          "detail": "pydantic 2.11.4 < 2.13.4, pydantic-extra-types 2.10.6 < 2.11.1, SQLAlchemy 2.0.41 < 2.0.51, requests 2.33.0 < 2.34.2 (+15)",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "grace",
+          "detail": "fastapi 0.115.2 < 0.168.1, Faker 37.3.0 < 40.69.0, ipykernel 6.29.5 < 7.4.0",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-LATEST",
+          "state": "blocked",
+          "detail": "requires-python 3.13, 3.13 (Dockerfile), 3.13 (monitor-QA.yml), 3.13 (watcher-QA.yml) instead of only 3.15",
+          "deadline": "2027-04-09",
+          "blocked_by": [
+            "python-scraperlib"
+          ]
+        },
+        {
+          "id": "PY-PACKAGING",
+          "state": "late",
+          "detail": "no hatch-openzim",
+          "deadline": "2024-08-05",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-TOOLING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-DEPS-PINNING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PYPI-TRUSTED",
+          "state": "n/a",
+          "detail": "not published on PyPI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BUILDS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-LATEST",
+          "state": "grace",
+          "detail": "python:3.13-slim-bookworm, python:3.13-slim-bookworm Python",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-PUBLISH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-MULTIARCH",
+          "state": "n/a",
+          "detail": "scrapers only",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-SOURCE-LABEL",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-DARK",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-RESPONSIVE",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-CONFIG",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DB-MIGRATIONS",
+          "state": "pass",
+          "detail": "Alembic (models/migrations sync not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-API-DOC",
+          "state": "pass",
+          "detail": "FastAPI (OpenAPI built-in)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-HEALTHCHECK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DEV-ENV",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        }
+      ]
+    },
+    {
+      "key": "zimfarm/backend-background-tasks",
+      "repo": "zimfarm",
+      "name": "backend-background-tasks",
+      "tier": "focus",
+      "stacks": [
+        "python",
+        "docker"
+      ],
+      "depends_on": [
+        "python-scraperlib",
+        "python-storagelib"
+      ],
+      "grade": "D",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "pass",
+          "detail": "backend-QA.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "backend-Tests.yml, dnscache-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml (+4)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "pass",
+          "detail": "present (versions consistency not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "grace",
+          "detail": "ubuntu-24.04 instead of ubuntu-26.04",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "grace",
+          "detail": "kiwixstorage 0.10.1 excludes 0.11.0",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "grace",
+          "detail": "pydantic 2.11.4 < 2.13.4, pydantic-extra-types 2.10.6 < 2.11.1, SQLAlchemy 2.0.41 < 2.0.51, requests 2.33.0 < 2.34.2 (+15)",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "grace",
+          "detail": "fastapi 0.115.2 < 0.168.1, Faker 37.3.0 < 40.69.0, ipykernel 6.29.5 < 7.4.0",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-LATEST",
+          "state": "blocked",
+          "detail": "requires-python 3.13, 3.13 (Dockerfile), 3.13 (monitor-QA.yml), 3.13 (watcher-QA.yml) instead of only 3.15",
+          "deadline": "2027-04-09",
+          "blocked_by": [
+            "python-scraperlib"
+          ]
+        },
+        {
+          "id": "PY-PACKAGING",
+          "state": "late",
+          "detail": "no hatch-openzim",
+          "deadline": "2024-08-05",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-TOOLING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-DEPS-PINNING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PYPI-TRUSTED",
+          "state": "n/a",
+          "detail": "not published on PyPI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BUILDS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-LATEST",
+          "state": "grace",
+          "detail": "python:3.13-slim-bookworm, python:3.13-slim-bookworm Python",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-PUBLISH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-MULTIARCH",
+          "state": "n/a",
+          "detail": "scrapers only",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-SOURCE-LABEL",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-DARK",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-RESPONSIVE",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-CONFIG",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DB-MIGRATIONS",
+          "state": "pass",
+          "detail": "Alembic (models/migrations sync not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-API-DOC",
+          "state": "pass",
+          "detail": "FastAPI (OpenAPI built-in)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-HEALTHCHECK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DEV-ENV",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        }
+      ]
+    },
+    {
+      "key": "zimfarm/dnscache",
+      "repo": "zimfarm",
+      "name": "dnscache",
+      "tier": "focus",
+      "stacks": [
+        "docker"
+      ],
+      "depends_on": [],
+      "grade": "A",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "pass",
+          "detail": "backend-QA.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "backend-Tests.yml, dnscache-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml (+4)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "pass",
+          "detail": "present (versions consistency not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "grace",
+          "detail": "ubuntu-24.04 instead of ubuntu-26.04",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "n/a",
+          "detail": "no openZIM library dependency",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "n/a",
+          "detail": "no code dependency",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "n/a",
+          "detail": "no code dependency",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BUILDS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-LATEST",
+          "state": "grace",
+          "detail": "alpine:3.22",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-PUBLISH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-MULTIARCH",
+          "state": "n/a",
+          "detail": "scrapers only",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-SOURCE-LABEL",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-DARK",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-RESPONSIVE",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-CONFIG",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DB-MIGRATIONS",
+          "state": "n/a",
+          "detail": "no database",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-API-DOC",
+          "state": "n/a",
+          "detail": "no HTTP API",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-HEALTHCHECK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DEV-ENV",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        }
+      ]
+    },
+    {
+      "key": "zimfarm/frontend-ui",
+      "repo": "zimfarm",
+      "name": "frontend-ui",
+      "tier": "focus",
+      "stacks": [
+        "frontend",
+        "docker"
+      ],
+      "depends_on": [],
+      "grade": "A",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "pass",
+          "detail": "backend-QA.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "backend-Tests.yml, dnscache-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml (+4)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "pass",
+          "detail": "present (versions consistency not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "grace",
+          "detail": "ubuntu-24.04 instead of ubuntu-26.04",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "grace",
+          "detail": "1 alert(s) older than 30 days",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "n/a",
+          "detail": "no openZIM library dependency",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "unknown",
+          "detail": "not automated yet for Node.js dependencies",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "unknown",
+          "detail": "not automated yet for Node.js dependencies",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "FE-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "FE-FRAMEWORK",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "FE-TOOLING",
+          "state": "grace",
+          "detail": "missing packageManager",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "FE-I18N",
+          "state": "grace",
+          "detail": "no vue-i18n",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "FE-A11Y",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BUILDS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-LATEST",
+          "state": "grace",
+          "detail": "node:26-alpine3.23, nginx:1.31-alpine3.23",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-PUBLISH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-MULTIARCH",
+          "state": "n/a",
+          "detail": "scrapers only",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-SOURCE-LABEL",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-DARK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-RESPONSIVE",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-CONFIG",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DB-MIGRATIONS",
+          "state": "n/a",
+          "detail": "no database",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-API-DOC",
+          "state": "n/a",
+          "detail": "no HTTP API",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-HEALTHCHECK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DEV-ENV",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        }
+      ]
+    },
+    {
+      "key": "zimfarm/healthcheck",
+      "repo": "zimfarm",
+      "name": "healthcheck",
+      "tier": "focus",
+      "stacks": [
+        "python",
+        "docker"
+      ],
+      "depends_on": [],
+      "grade": "D",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "pass",
+          "detail": "backend-QA.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "backend-Tests.yml, dnscache-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml (+4)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "pass",
+          "detail": "present (versions consistency not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "grace",
+          "detail": "ubuntu-24.04 instead of ubuntu-26.04",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "n/a",
+          "detail": "no openZIM library dependency",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "grace",
+          "detail": "fastapi 0.115.2 < 0.115.14, pydantic 2.11.4 < 2.13.4, SQLAlchemy 2.0.41 < 2.0.51, psycopg 3.2.9 < 3.3.4 (+11)",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "grace",
+          "detail": "fastapi 0.115.2 < 0.168.1, pytest 8.3.5 < 9.2.0, pytest-asyncio 0.26.0 < 1.5.0, Faker 37.3.0 < 40.69.0 (+1)",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-LATEST",
+          "state": "grace",
+          "detail": "requires-python 3.13, 3.13 (Dockerfile), 3.13 (monitor-QA.yml), 3.13 (watcher-QA.yml) instead of only 3.15",
+          "deadline": "2027-04-09",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PACKAGING",
+          "state": "late",
+          "detail": "no hatch-openzim",
+          "deadline": "2024-08-05",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-TOOLING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-DEPS-PINNING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PYPI-TRUSTED",
+          "state": "n/a",
+          "detail": "not published on PyPI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BUILDS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-LATEST",
+          "state": "grace",
+          "detail": "python:3.13-slim-bookworm, python:3.13-slim-bookworm Python",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-PUBLISH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-MULTIARCH",
+          "state": "n/a",
+          "detail": "scrapers only",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-SOURCE-LABEL",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-DARK",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-RESPONSIVE",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-CONFIG",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DB-MIGRATIONS",
+          "state": "grace",
+          "detail": "no Alembic migrations",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-API-DOC",
+          "state": "pass",
+          "detail": "FastAPI (OpenAPI built-in)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-HEALTHCHECK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DEV-ENV",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        }
+      ]
+    },
+    {
+      "key": "zimfarm/monitor-child",
+      "repo": "zimfarm",
+      "name": "monitor-child",
+      "tier": "focus",
+      "stacks": [
+        "docker"
+      ],
+      "depends_on": [],
+      "grade": "A",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "pass",
+          "detail": "backend-QA.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "backend-Tests.yml, dnscache-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml (+4)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "pass",
+          "detail": "present (versions consistency not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "grace",
+          "detail": "ubuntu-24.04 instead of ubuntu-26.04",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "n/a",
+          "detail": "no openZIM library dependency",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "n/a",
+          "detail": "no code dependency",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "n/a",
+          "detail": "no code dependency",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BUILDS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-LATEST",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-PUBLISH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-MULTIARCH",
+          "state": "n/a",
+          "detail": "scrapers only",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-SOURCE-LABEL",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-DARK",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-RESPONSIVE",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-CONFIG",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DB-MIGRATIONS",
+          "state": "n/a",
+          "detail": "no database",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-API-DOC",
+          "state": "n/a",
+          "detail": "no HTTP API",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-HEALTHCHECK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DEV-ENV",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        }
+      ]
+    },
+    {
+      "key": "zimfarm/monitor-parent",
+      "repo": "zimfarm",
+      "name": "monitor-parent",
+      "tier": "focus",
+      "stacks": [
+        "docker"
+      ],
+      "depends_on": [],
+      "grade": "A",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "pass",
+          "detail": "backend-QA.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "backend-Tests.yml, dnscache-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml (+4)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "pass",
+          "detail": "present (versions consistency not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "grace",
+          "detail": "ubuntu-24.04 instead of ubuntu-26.04",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "n/a",
+          "detail": "no openZIM library dependency",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "n/a",
+          "detail": "no code dependency",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "n/a",
+          "detail": "no code dependency",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BUILDS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-LATEST",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-PUBLISH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-MULTIARCH",
+          "state": "n/a",
+          "detail": "scrapers only",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-SOURCE-LABEL",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-DARK",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-RESPONSIVE",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-CONFIG",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DB-MIGRATIONS",
+          "state": "n/a",
+          "detail": "no database",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-API-DOC",
+          "state": "n/a",
+          "detail": "no HTTP API",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-HEALTHCHECK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DEV-ENV",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        }
+      ]
+    },
+    {
+      "key": "zimfarm/receiver",
+      "repo": "zimfarm",
+      "name": "receiver",
+      "tier": "focus",
+      "stacks": [
+        "python",
+        "docker"
+      ],
+      "depends_on": [],
+      "grade": "D",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "pass",
+          "detail": "backend-QA.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "backend-Tests.yml, dnscache-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml (+4)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "pass",
+          "detail": "present (versions consistency not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "grace",
+          "detail": "ubuntu-24.04 instead of ubuntu-26.04",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "n/a",
+          "detail": "no openZIM library dependency",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "grace",
+          "detail": "requests 2.33.0 < 2.34.2",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-LATEST",
+          "state": "grace",
+          "detail": "3.13 (Dockerfile), 3.13 (monitor-QA.yml), 3.13 (watcher-QA.yml) instead of only 3.15",
+          "deadline": "2027-04-09",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PACKAGING",
+          "state": "late",
+          "detail": "no pyproject.toml, requirements.txt",
+          "deadline": "2024-08-05",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-TOOLING",
+          "state": "late",
+          "detail": "no pyproject.toml",
+          "deadline": "2026-11-05",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-DEPS-PINNING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PYPI-TRUSTED",
+          "state": "n/a",
+          "detail": "not published on PyPI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BUILDS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-LATEST",
+          "state": "grace",
+          "detail": "python:3.13-slim-bookworm, python:3.13-slim-bookworm Python",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-PUBLISH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-MULTIARCH",
+          "state": "n/a",
+          "detail": "scrapers only",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-SOURCE-LABEL",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-DARK",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-RESPONSIVE",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-CONFIG",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DB-MIGRATIONS",
+          "state": "n/a",
+          "detail": "no database",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-API-DOC",
+          "state": "n/a",
+          "detail": "no HTTP API",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-HEALTHCHECK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DEV-ENV",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        }
+      ]
+    },
+    {
+      "key": "zimfarm/recipesauto",
+      "repo": "zimfarm",
+      "name": "recipesauto",
+      "tier": "focus",
+      "stacks": [
+        "python"
+      ],
+      "depends_on": [
+        "hatch-openzim"
+      ],
+      "grade": "A",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "pass",
+          "detail": "backend-QA.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "backend-Tests.yml, dnscache-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml (+4)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "pass",
+          "detail": "present (versions consistency not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "grace",
+          "detail": "ubuntu-24.04 instead of ubuntu-26.04",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "grace",
+          "detail": "requests 2.33.0 < 2.34.2, types-requests 2.32.0.20240914 < 2.33.0.20260518, PyYAML 6.0.2 < 6.0.3, beautifulsoup4 4.13.3 < 4.15.0 (+8)",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "grace",
+          "detail": "pre-commit 3.8.0 < 4.7.0",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-LATEST",
+          "state": "grace",
+          "detail": "requires-python 3.12, 3.13 (monitor-QA.yml), 3.13 (watcher-QA.yml) instead of only 3.15",
+          "deadline": "2027-04-09",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PACKAGING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-TOOLING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-DEPS-PINNING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PYPI-TRUSTED",
+          "state": "n/a",
+          "detail": "not published on PyPI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-DARK",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-RESPONSIVE",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-CONFIG",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DB-MIGRATIONS",
+          "state": "n/a",
+          "detail": "no database",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-API-DOC",
+          "state": "n/a",
+          "detail": "no HTTP API",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-HEALTHCHECK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DEV-ENV",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        }
+      ]
+    },
+    {
+      "key": "zimfarm/relay",
+      "repo": "zimfarm",
+      "name": "relay",
+      "tier": "focus",
+      "stacks": [
+        "python",
+        "docker"
+      ],
+      "depends_on": [],
+      "grade": "E",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "pass",
+          "detail": "backend-QA.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "backend-Tests.yml, dnscache-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml (+4)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "pass",
+          "detail": "present (versions consistency not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "grace",
+          "detail": "ubuntu-24.04 instead of ubuntu-26.04",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "n/a",
+          "detail": "no openZIM library dependency",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-SUPPORTED",
+          "state": "late",
+          "detail": "end-of-life: 3.8 (Dockerfile)",
+          "deadline": "2023-06-21",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-LATEST",
+          "state": "grace",
+          "detail": "3.8 (Dockerfile), 3.13 (monitor-QA.yml), 3.13 (watcher-QA.yml) instead of only 3.15",
+          "deadline": "2027-04-09",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PACKAGING",
+          "state": "late",
+          "detail": "no pyproject.toml, requirements.txt",
+          "deadline": "2024-08-05",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-TOOLING",
+          "state": "late",
+          "detail": "no pyproject.toml",
+          "deadline": "2026-11-05",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-DEPS-PINNING",
+          "state": "late",
+          "detail": "zmq not pinned",
+          "deadline": "2023-12-22",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PYPI-TRUSTED",
+          "state": "n/a",
+          "detail": "not published on PyPI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BUILDS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-SUPPORTED",
+          "state": "grace",
+          "detail": "end-of-life: python:3.8-buster (debian buster), python:3.8-buster",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-LATEST",
+          "state": "grace",
+          "detail": "python:3.8-buster, python:3.8-buster Python",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-PUBLISH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-MULTIARCH",
+          "state": "n/a",
+          "detail": "scrapers only",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-SOURCE-LABEL",
+          "state": "grace",
+          "detail": "no org.opencontainers.image.source label",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-DARK",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-RESPONSIVE",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-CONFIG",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DB-MIGRATIONS",
+          "state": "n/a",
+          "detail": "no database",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-API-DOC",
+          "state": "n/a",
+          "detail": "no HTTP API",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-HEALTHCHECK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DEV-ENV",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        }
+      ]
+    },
+    {
+      "key": "zimfarm/uploader",
+      "repo": "zimfarm",
+      "name": "uploader",
+      "tier": "focus",
+      "stacks": [
+        "python",
+        "docker"
+      ],
+      "depends_on": [
+        "python-storagelib"
+      ],
+      "grade": "D",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "pass",
+          "detail": "backend-QA.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "backend-Tests.yml, dnscache-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml (+4)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "pass",
+          "detail": "present (versions consistency not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "grace",
+          "detail": "ubuntu-24.04 instead of ubuntu-26.04",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-LATEST",
+          "state": "grace",
+          "detail": "3.13 (Dockerfile), 3.13 (monitor-QA.yml), 3.13 (watcher-QA.yml) instead of only 3.15",
+          "deadline": "2027-04-09",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PACKAGING",
+          "state": "late",
+          "detail": "no pyproject.toml, setup.py, requirements.txt",
+          "deadline": "2024-08-05",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-TOOLING",
+          "state": "late",
+          "detail": "no pyproject.toml",
+          "deadline": "2026-11-05",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-DEPS-PINNING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PYPI-TRUSTED",
+          "state": "n/a",
+          "detail": "not published on PyPI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BUILDS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-LATEST",
+          "state": "grace",
+          "detail": "python:3.13-slim-bookworm, python:3.13-slim-bookworm Python",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-PUBLISH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-MULTIARCH",
+          "state": "n/a",
+          "detail": "scrapers only",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-SOURCE-LABEL",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-DARK",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-RESPONSIVE",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-CONFIG",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DB-MIGRATIONS",
+          "state": "n/a",
+          "detail": "no database",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-API-DOC",
+          "state": "n/a",
+          "detail": "no HTTP API",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-HEALTHCHECK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DEV-ENV",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        }
+      ]
+    },
+    {
+      "key": "zimfarm/watcher",
+      "repo": "zimfarm",
+      "name": "watcher",
+      "tier": "focus",
+      "stacks": [
+        "python",
+        "docker"
+      ],
+      "depends_on": [
+        "python-storagelib"
+      ],
+      "grade": "D",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "pass",
+          "detail": "backend-QA.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "backend-Tests.yml, dnscache-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml (+4)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "pass",
+          "detail": "present (versions consistency not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "grace",
+          "detail": "ubuntu-24.04 instead of ubuntu-26.04",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-LATEST",
+          "state": "grace",
+          "detail": "3.13 (Dockerfile), 3.13 (monitor-QA.yml), 3.13 (watcher-QA.yml) instead of only 3.15",
+          "deadline": "2027-04-09",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PACKAGING",
+          "state": "late",
+          "detail": "no pyproject.toml, requirements.txt",
+          "deadline": "2024-08-05",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-TOOLING",
+          "state": "late",
+          "detail": "no pyproject.toml",
+          "deadline": "2026-11-05",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-DEPS-PINNING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PYPI-TRUSTED",
+          "state": "n/a",
+          "detail": "not published on PyPI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BUILDS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-LATEST",
+          "state": "grace",
+          "detail": "python:3.13-alpine3.22, python:3.13-alpine3.22 Python",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-PUBLISH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-MULTIARCH",
+          "state": "n/a",
+          "detail": "scrapers only",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-SOURCE-LABEL",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-DARK",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-RESPONSIVE",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-CONFIG",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DB-MIGRATIONS",
+          "state": "n/a",
+          "detail": "no database",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-API-DOC",
+          "state": "n/a",
+          "detail": "no HTTP API",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-HEALTHCHECK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DEV-ENV",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        }
+      ]
+    },
+    {
+      "key": "zimfarm/worker-manager",
+      "repo": "zimfarm",
+      "name": "worker-manager",
+      "tier": "focus",
+      "stacks": [
+        "python",
+        "docker"
+      ],
+      "depends_on": [
+        "python-libzim",
+        "python-storagelib"
+      ],
+      "grade": "D",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "pass",
+          "detail": "backend-QA.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "backend-Tests.yml, dnscache-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml (+4)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "pass",
+          "detail": "present (versions consistency not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "grace",
+          "detail": "ubuntu-24.04 instead of ubuntu-26.04",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "grace",
+          "detail": "libzim 3.7.0 excludes 4.1.0, kiwixstorage 0.9.0 excludes 0.11.0",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "grace",
+          "detail": "requests 2.33.0 < 2.34.2, psutil 7.0.0 < 7.2.2, invoke 2.2.0 < 2.2.1, ruff 0.15.12 < 0.15.17 (+7)",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "grace",
+          "detail": "kiwixstorage 0.9.0 < 0.11.0, ipykernel 6.29.5 < 7.4.0",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-LATEST",
+          "state": "grace",
+          "detail": "requires-python 3.13, 3.13 (Dockerfile), 3.13 (monitor-QA.yml), 3.13 (watcher-QA.yml) instead of only 3.15",
+          "deadline": "2027-04-09",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PACKAGING",
+          "state": "late",
+          "detail": "no hatch-openzim",
+          "deadline": "2024-08-05",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-TOOLING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-DEPS-PINNING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PYPI-TRUSTED",
+          "state": "n/a",
+          "detail": "not published on PyPI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BUILDS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-LATEST",
+          "state": "grace",
+          "detail": "python:3.13-slim-bookworm, python:3.13-slim-bookworm Python",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-PUBLISH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-MULTIARCH",
+          "state": "n/a",
+          "detail": "scrapers only",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-SOURCE-LABEL",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-DARK",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-RESPONSIVE",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-CONFIG",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DB-MIGRATIONS",
+          "state": "n/a",
+          "detail": "no database",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-API-DOC",
+          "state": "n/a",
+          "detail": "no HTTP API",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-HEALTHCHECK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DEV-ENV",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        }
+      ]
+    },
+    {
+      "key": "zimfarm/worker-task",
+      "repo": "zimfarm",
+      "name": "worker-task",
+      "tier": "focus",
+      "stacks": [
+        "python",
+        "docker"
+      ],
+      "depends_on": [
+        "python-libzim",
+        "python-storagelib"
+      ],
+      "grade": "D",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "pass",
+          "detail": "backend-QA.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "backend-Tests.yml, dnscache-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml (+4)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "pass",
+          "detail": "present (versions consistency not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "grace",
+          "detail": "ubuntu-24.04 instead of ubuntu-26.04",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "grace",
+          "detail": "libzim 3.7.0 excludes 4.1.0, kiwixstorage 0.9.0 excludes 0.11.0",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "grace",
+          "detail": "requests 2.33.0 < 2.34.2, psutil 7.0.0 < 7.2.2, invoke 2.2.0 < 2.2.1, ruff 0.15.12 < 0.15.17 (+7)",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "grace",
+          "detail": "kiwixstorage 0.9.0 < 0.11.0, ipykernel 6.29.5 < 7.4.0",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-LATEST",
+          "state": "grace",
+          "detail": "requires-python 3.13, 3.13 (Dockerfile), 3.13 (monitor-QA.yml), 3.13 (watcher-QA.yml) instead of only 3.15",
+          "deadline": "2027-04-09",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PACKAGING",
+          "state": "late",
+          "detail": "no hatch-openzim",
+          "deadline": "2024-08-05",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-TOOLING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-DEPS-PINNING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PYPI-TRUSTED",
+          "state": "n/a",
+          "detail": "not published on PyPI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BUILDS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-LATEST",
+          "state": "grace",
+          "detail": "python:3.13-slim-bookworm, python:3.13-slim-bookworm Python",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-PUBLISH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-MULTIARCH",
+          "state": "n/a",
+          "detail": "scrapers only",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-SOURCE-LABEL",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-DARK",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-RESPONSIVE",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-CONFIG",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DB-MIGRATIONS",
+          "state": "n/a",
+          "detail": "no database",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-API-DOC",
+          "state": "n/a",
+          "detail": "no HTTP API",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-HEALTHCHECK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DEV-ENV",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        }
+      ]
+    },
+    {
+      "key": "zimit-frontend/api",
+      "repo": "zimit-frontend",
+      "name": "api",
+      "tier": "focus",
+      "stacks": [
+        "python",
+        "docker"
+      ],
+      "depends_on": [
+        "hatch-openzim"
+      ],
+      "grade": "D",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "grace",
+          "detail": "no CONTRIBUTING.md",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "pass",
+          "detail": "QA.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "Tests.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "pass",
+          "detail": "present (versions consistency not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "grace",
+          "detail": "ubuntu-24.04 instead of ubuntu-26.04",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "unknown",
+          "detail": "cannot read Dependabot alerts",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "grace",
+          "detail": "pydantic 2.9.1 < 2.13.4, requests 2.32.3 < 2.34.2, invoke 2.2.0 < 2.2.1, black 24.8.0 < 24.10.0 (+5)",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "grace",
+          "detail": "fastapi 0.114.2 < 0.168.1, black 24.8.0 < 26.12.0, ruff 0.6.5 < 0.17.7, pytest 8.3.3 < 9.2.0 (+1)",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-LATEST",
+          "state": "grace",
+          "detail": "requires-python 3.12, 3.12 (Dockerfile), 3.12 (hatch env) instead of only 3.15",
+          "deadline": "2027-04-09",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PACKAGING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-TOOLING",
+          "state": "late",
+          "detail": "missing hatch env qa",
+          "deadline": "2026-11-05",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-DEPS-PINNING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PYPI-TRUSTED",
+          "state": "n/a",
+          "detail": "not published on PyPI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BUILDS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-LATEST",
+          "state": "grace",
+          "detail": "python:3.12-alpine implicit OS, python:3.12-alpine Python",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-PUBLISH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-MULTIARCH",
+          "state": "n/a",
+          "detail": "scrapers only",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-SOURCE-LABEL",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-DARK",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-RESPONSIVE",
+          "state": "n/a",
+          "detail": "no web UI",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-CONFIG",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DB-MIGRATIONS",
+          "state": "n/a",
+          "detail": "no database",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-API-DOC",
+          "state": "pass",
+          "detail": "FastAPI (OpenAPI built-in)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-HEALTHCHECK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DEV-ENV",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        }
+      ]
+    },
+    {
+      "key": "zimit-frontend/ui",
+      "repo": "zimit-frontend",
+      "name": "ui",
+      "tier": "focus",
+      "stacks": [
+        "frontend",
+        "docker"
+      ],
+      "depends_on": [],
+      "grade": "A",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "grace",
+          "detail": "no CONTRIBUTING.md",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "pass",
+          "detail": "QA.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "Tests.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "pass",
+          "detail": "present (versions consistency not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "grace",
+          "detail": "ubuntu-24.04 instead of ubuntu-26.04",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "unknown",
+          "detail": "cannot read Dependabot alerts",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "n/a",
+          "detail": "no openZIM library dependency",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "unknown",
+          "detail": "not automated yet for Node.js dependencies",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "unknown",
+          "detail": "not automated yet for Node.js dependencies",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "FE-SUPPORTED",
+          "state": "grace",
+          "detail": "end-of-life: 20 (Dockerfile)",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "FE-FRAMEWORK",
+          "state": "grace",
+          "detail": "vite 5 < 8, vuetify 3 < 4",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "FE-TOOLING",
+          "state": "grace",
+          "detail": "missing packageManager",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "FE-I18N",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "FE-A11Y",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BUILDS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-SUPPORTED",
+          "state": "grace",
+          "detail": "end-of-life: node:20-alpine",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-BASE-LATEST",
+          "state": "grace",
+          "detail": "node:20-alpine implicit OS, node:20-alpine Node.js, caddy:2.8-alpine implicit OS",
+          "deadline": "2027-06-14",
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-PUBLISH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-MULTIARCH",
+          "state": "n/a",
+          "detail": "scrapers only",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "DOCK-SOURCE-LABEL",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-DARK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-UI-RESPONSIVE",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-CONFIG",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DB-MIGRATIONS",
+          "state": "n/a",
+          "detail": "no database",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-API-DOC",
+          "state": "n/a",
+          "detail": "no HTTP API",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-HEALTHCHECK",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PLT-DEV-ENV",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        }
+      ]
+    }
+  ]
+}

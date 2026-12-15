@@ -1,0 +1,15 @@
+# Results of requirements checked manually (Check: manual), see standards/README.md
+#
+# <component key>:          # as in overviews, e.g. youtube or zimfarm/frontend-ui
+#   <requirement id>:
+#     result: pass | fail
+#     date: YYYY-MM-DD        # results expire after 12 months
+#     evidence: what was checked (ZIM file, URL, issue, ...)
+#
+# Example:
+#
+# youtube:
+#   SCR-ZIM-DARK:
+#     result: pass
+#     date: 2026-12-15
+#     evidence: openzim/youtube#424, tested on youtube_en_ted_2026-12.zim
