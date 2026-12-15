@@ -111,6 +111,8 @@ def com_contributing(ctx: Context) -> RawResult:
 
 @check("COM-CHANGELOG")
 def com_changelog(ctx: Context) -> RawResult:
+    if not ctx.component.released:
+        return RawResult.na("not released software")
     text = read_text(ctx.files.repo.file("CHANGELOG.md"))
     if not text:
         return RawResult.ko("no CHANGELOG.md")
@@ -124,6 +126,8 @@ def com_changelog(ctx: Context) -> RawResult:
 
 @check("COM-RELEASE")
 def com_release(ctx: Context) -> RawResult:
+    if not ctx.component.released:
+        return RawResult.na("not released software")
     if skip := needs_remote(ctx):
         return skip
     release = remote.latest_release(ctx.component.repo)
@@ -140,6 +144,8 @@ def com_release(ctx: Context) -> RawResult:
 
 @check("COM-RELEASE-ISSUE")
 def com_release_issue(ctx: Context) -> RawResult:
+    if not ctx.component.released:
+        return RawResult.na("not released software")
     if skip := needs_remote(ctx):
         return skip
     titles = remote.open_issues_titles(ctx.component.repo)

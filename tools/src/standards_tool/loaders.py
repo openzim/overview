@@ -79,6 +79,7 @@ def load_inventory(path: Path) -> tuple[list[Repo], dict[str, str]]:
                 stacks=list(comp.get("stacks", [])),
                 tier=Tier(comp.get("tier", tier)),
                 path=comp.get("path", ""),
+                released=bool(repo_data.get("released", True)),
                 dockerfile=comp.get("dockerfile"),
                 depends_on=list(comp.get("depends_on", [])),
                 exemptions=dict(comp.get("exemptions", {})),

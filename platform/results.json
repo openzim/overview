@@ -45,7 +45,7 @@
       "depends_on": [
         "python-storagelib"
       ],
-      "grade": "E",
+      "grade": "D",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -77,23 +77,23 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "late",
-          "detail": "no CHANGELOG.md",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "late",
-          "detail": "no GitHub release",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE-ISSUE",
-          "state": "grace",
-          "detail": "no open Release issue",
-          "deadline": "2027-06-14",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
@@ -313,7 +313,7 @@
       "depends_on": [
         "python-storagelib"
       ],
-      "grade": "E",
+      "grade": "D",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -345,23 +345,23 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "late",
-          "detail": "no CHANGELOG.md",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "late",
-          "detail": "no GitHub release",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE-ISSUE",
-          "state": "grace",
-          "detail": "no open Release issue",
-          "deadline": "2027-06-14",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
@@ -581,7 +581,7 @@
       "depends_on": [
         "python-storagelib"
       ],
-      "grade": "E",
+      "grade": "D",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -613,23 +613,23 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "late",
-          "detail": "no CHANGELOG.md",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "late",
-          "detail": "no GitHub release",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE-ISSUE",
-          "state": "grace",
-          "detail": "no open Release issue",
-          "deadline": "2027-06-14",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
@@ -847,7 +847,7 @@
         "docker"
       ],
       "depends_on": [],
-      "grade": "D",
+      "grade": "A",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -879,23 +879,23 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "late",
-          "detail": "no CHANGELOG.md",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "late",
-          "detail": "no GitHub release",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE-ISSUE",
-          "state": "grace",
-          "detail": "no open Release issue",
-          "deadline": "2027-06-14",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
@@ -1106,7 +1106,7 @@
         "docker"
       ],
       "depends_on": [],
-      "grade": "E",
+      "grade": "D",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -1138,23 +1138,23 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "late",
-          "detail": "no CHANGELOG.md",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "late",
-          "detail": "no GitHub release",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE-ISSUE",
-          "state": "grace",
-          "detail": "no open Release issue",
-          "deadline": "2027-06-14",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
@@ -1403,23 +1403,23 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "late",
-          "detail": "no CHANGELOG.md",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "late",
-          "detail": "no GitHub release",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE-ISSUE",
-          "state": "grace",
-          "detail": "no open Release issue",
-          "deadline": "2027-06-14",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
@@ -1594,7 +1594,7 @@
         "python"
       ],
       "depends_on": [],
-      "grade": "E",
+      "grade": "D",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -1626,23 +1626,23 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "late",
-          "detail": "no CHANGELOG.md",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "late",
-          "detail": "no GitHub release",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE-ISSUE",
-          "state": "grace",
-          "detail": "no open Release issue",
-          "deadline": "2027-06-14",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
@@ -1850,23 +1850,23 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "late",
-          "detail": "no CHANGELOG.md",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "late",
-          "detail": "no GitHub release",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE-ISSUE",
-          "state": "grace",
-          "detail": "no open Release issue",
-          "deadline": "2027-06-14",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
@@ -2115,23 +2115,23 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "late",
-          "detail": "no CHANGELOG.md",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "late",
-          "detail": "no GitHub release",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE-ISSUE",
-          "state": "grace",
-          "detail": "no open Release issue",
-          "deadline": "2027-06-14",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
@@ -2343,23 +2343,23 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "late",
-          "detail": "no CHANGELOG.md",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "late",
-          "detail": "no GitHub release",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE-ISSUE",
-          "state": "grace",
-          "detail": "no open Release issue",
-          "deadline": "2027-06-14",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
@@ -2611,23 +2611,23 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "late",
-          "detail": "no CHANGELOG.md",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "late",
-          "detail": "no GitHub release",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE-ISSUE",
-          "state": "grace",
-          "detail": "no open Release issue",
-          "deadline": "2027-06-14",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
@@ -2841,7 +2841,7 @@
         "python-scraperlib",
         "python-storagelib"
       ],
-      "grade": "E",
+      "grade": "D",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -2873,23 +2873,23 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "late",
-          "detail": "no CHANGELOG.md",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "late",
-          "detail": "no GitHub release",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE-ISSUE",
-          "state": "grace",
-          "detail": "no open Release issue",
-          "deadline": "2027-06-14",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
@@ -3112,7 +3112,7 @@
         "python-scraperlib",
         "python-storagelib"
       ],
-      "grade": "E",
+      "grade": "D",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -3144,23 +3144,23 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "late",
-          "detail": "no CHANGELOG.md",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "late",
-          "detail": "no GitHub release",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE-ISSUE",
-          "state": "grace",
-          "detail": "no open Release issue",
-          "deadline": "2027-06-14",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
@@ -3379,7 +3379,7 @@
         "docker"
       ],
       "depends_on": [],
-      "grade": "D",
+      "grade": "A",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -3411,23 +3411,23 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "late",
-          "detail": "no CHANGELOG.md",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "late",
-          "detail": "no GitHub release",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE-ISSUE",
-          "state": "grace",
-          "detail": "no open Release issue",
-          "deadline": "2027-06-14",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
@@ -3603,7 +3603,7 @@
         "docker"
       ],
       "depends_on": [],
-      "grade": "D",
+      "grade": "A",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -3635,23 +3635,23 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "late",
-          "detail": "no CHANGELOG.md",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "late",
-          "detail": "no GitHub release",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE-ISSUE",
-          "state": "grace",
-          "detail": "no open Release issue",
-          "deadline": "2027-06-14",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
@@ -3862,7 +3862,7 @@
         "docker"
       ],
       "depends_on": [],
-      "grade": "E",
+      "grade": "D",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -3894,23 +3894,23 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "late",
-          "detail": "no CHANGELOG.md",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "late",
-          "detail": "no GitHub release",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE-ISSUE",
-          "state": "grace",
-          "detail": "no open Release issue",
-          "deadline": "2027-06-14",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
@@ -4127,7 +4127,7 @@
         "docker"
       ],
       "depends_on": [],
-      "grade": "D",
+      "grade": "A",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -4159,23 +4159,23 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "late",
-          "detail": "no CHANGELOG.md",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "late",
-          "detail": "no GitHub release",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE-ISSUE",
-          "state": "grace",
-          "detail": "no open Release issue",
-          "deadline": "2027-06-14",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
@@ -4350,7 +4350,7 @@
         "docker"
       ],
       "depends_on": [],
-      "grade": "D",
+      "grade": "A",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -4382,23 +4382,23 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "late",
-          "detail": "no CHANGELOG.md",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "late",
-          "detail": "no GitHub release",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE-ISSUE",
-          "state": "grace",
-          "detail": "no open Release issue",
-          "deadline": "2027-06-14",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
@@ -4574,7 +4574,7 @@
         "docker"
       ],
       "depends_on": [],
-      "grade": "E",
+      "grade": "D",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -4606,23 +4606,23 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "late",
-          "detail": "no CHANGELOG.md",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "late",
-          "detail": "no GitHub release",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE-ISSUE",
-          "state": "grace",
-          "detail": "no open Release issue",
-          "deadline": "2027-06-14",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
@@ -4841,7 +4841,7 @@
       "depends_on": [
         "hatch-openzim"
       ],
-      "grade": "D",
+      "grade": "A",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -4873,23 +4873,23 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "late",
-          "detail": "no CHANGELOG.md",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "late",
-          "detail": "no GitHub release",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE-ISSUE",
-          "state": "grace",
-          "detail": "no open Release issue",
-          "deadline": "2027-06-14",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
@@ -5097,23 +5097,23 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "late",
-          "detail": "no CHANGELOG.md",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "late",
-          "detail": "no GitHub release",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE-ISSUE",
-          "state": "grace",
-          "detail": "no open Release issue",
-          "deadline": "2027-06-14",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
@@ -5333,7 +5333,7 @@
       "depends_on": [
         "python-storagelib"
       ],
-      "grade": "E",
+      "grade": "D",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -5365,23 +5365,23 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "late",
-          "detail": "no CHANGELOG.md",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "late",
-          "detail": "no GitHub release",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE-ISSUE",
-          "state": "grace",
-          "detail": "no open Release issue",
-          "deadline": "2027-06-14",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
@@ -5601,7 +5601,7 @@
       "depends_on": [
         "python-storagelib"
       ],
-      "grade": "E",
+      "grade": "D",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -5633,23 +5633,23 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "late",
-          "detail": "no CHANGELOG.md",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "late",
-          "detail": "no GitHub release",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE-ISSUE",
-          "state": "grace",
-          "detail": "no open Release issue",
-          "deadline": "2027-06-14",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
@@ -5870,7 +5870,7 @@
         "python-libzim",
         "python-storagelib"
       ],
-      "grade": "E",
+      "grade": "D",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -5902,23 +5902,23 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "late",
-          "detail": "no CHANGELOG.md",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "late",
-          "detail": "no GitHub release",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE-ISSUE",
-          "state": "grace",
-          "detail": "no open Release issue",
-          "deadline": "2027-06-14",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
@@ -6139,7 +6139,7 @@
         "python-libzim",
         "python-storagelib"
       ],
-      "grade": "E",
+      "grade": "D",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -6171,23 +6171,23 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "late",
-          "detail": "no CHANGELOG.md",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "late",
-          "detail": "no GitHub release",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE-ISSUE",
-          "state": "grace",
-          "detail": "no open Release issue",
-          "deadline": "2027-06-14",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
@@ -6407,7 +6407,7 @@
       "depends_on": [
         "hatch-openzim"
       ],
-      "grade": "E",
+      "grade": "D",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -6439,23 +6439,23 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "late",
-          "detail": "no CHANGELOG.md",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "late",
-          "detail": "no GitHub release",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE-ISSUE",
-          "state": "grace",
-          "detail": "no open Release issue",
-          "deadline": "2027-06-14",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
@@ -6673,7 +6673,7 @@
         "docker"
       ],
       "depends_on": [],
-      "grade": "D",
+      "grade": "A",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -6705,23 +6705,23 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "late",
-          "detail": "no CHANGELOG.md",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "late",
-          "detail": "no GitHub release",
-          "deadline": "2023-12-22",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE-ISSUE",
-          "state": "grace",
-          "detail": "no open Release issue",
-          "deadline": "2027-06-14",
+          "state": "n/a",
+          "detail": "not released software",
+          "deadline": null,
           "blocked_by": []
         },
         {

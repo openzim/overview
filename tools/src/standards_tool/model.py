@@ -60,6 +60,7 @@ class Component:
     stacks: list[str]
     tier: Tier
     path: str = ""
+    released: bool = True
     dockerfile: str | None = None
     depends_on: list[str] = field(default_factory=list[str])
     exemptions: dict[str, str] = field(default_factory=dict[str, str])

@@ -12,9 +12,9 @@ Legend: ✅ pass · ⏳ grace · 🔒 blocked · ❌ late · ❔ unknown · ➖ 
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | [hatch-openzim](#hatch-openzim) | **A** | 0 | 17 | 4 | 0 | 0 | 5 |
 | [node-libzim](#node-libzim) | **D** | 2 | 10 | 6 | 0 | 3 | 6 |
+| [python-libzim](#python-libzim) | **D** | 2 | 18 | 2 | 0 | 2 | 4 |
 | [python-scraperlib](#python-scraperlib) | **D** | 1 | 18 | 4 | 0 | 1 | 4 |
 | [python-storagelib](#python-storagelib) | **D** | 2 | 15 | 4 | 0 | 3 | 4 |
-| [python-libzim](#python-libzim) | **E** | 3 | 18 | 2 | 0 | 3 | 4 |
 
 ## Waiting on libraries
 
@@ -51,7 +51,7 @@ Requirements on which components are 🔒 blocked by a library are listed in eac
 | [COM-DEPS-MAJORS](../standards/common.md#com-deps-majors-major-versions-adoption) | SHOULD | 4 | 0 | 0 | 0 | 1 |  |
 | [PY-SUPPORTED](../standards/stack-python.md#py-supported-no-end-of-life-python) | MUST (baseline) | 4 | 0 | 0 | 0 | 0 |  |
 | [PY-LATEST](../standards/stack-python.md#py-latest-supported-python-versions) | MUST | 3 | 1 | 0 | 0 | 0 |  |
-| [PY-PACKAGING](../standards/stack-python.md#py-packaging-standard-packaging) | MUST | 2 | 0 | 0 | 2 | 0 | python-libzim, python-storagelib |
+| [PY-PACKAGING](../standards/stack-python.md#py-packaging-standard-packaging) | MUST | 2 | 0 | 0 | 1 | 0 | python-storagelib |
 | [PY-TOOLING](../standards/stack-python.md#py-tooling-standard-tooling) | MUST | 3 | 0 | 0 | 1 | 0 | python-libzim |
 | [PY-DEPS-PINNING](../standards/stack-python.md#py-deps-pinning-dependencies-constraints) | MUST | 2 | 0 | 0 | 2 | 0 | python-scraperlib, python-storagelib |
 | [PY-PYPI-TRUSTED](../standards/stack-python.md#py-pypi-trusted-pypi-trusted-publishing) | MUST | 3 | 0 | 0 | 1 | 0 | python-libzim |
@@ -148,7 +148,7 @@ Tier: focus · Grade: **D** · Stacks: node
 
 ### python-libzim
 
-Tier: focus · Grade: **E** · Stacks: python
+Tier: focus · Grade: **D** · Stacks: python
 
 <details><summary>All results</summary>
 
@@ -173,7 +173,7 @@ Tier: focus · Grade: **E** · Stacks: python
 | [COM-DEPS-MAJORS](../standards/common.md#com-deps-majors-major-versions-adoption) | SHOULD | ✅ |  |
 | [PY-SUPPORTED](../standards/stack-python.md#py-supported-no-end-of-life-python) | MUST | ✅ |  |
 | [PY-LATEST](../standards/stack-python.md#py-latest-supported-python-versions) | MUST | ✅ | 3.11 to 3.15 |
-| [PY-PACKAGING](../standards/stack-python.md#py-packaging-standard-packaging) | MUST | ❌ | setup.py, not hatchling, no hatch-openzim, no src/<package>/__about__.py |
+| [PY-PACKAGING](../standards/stack-python.md#py-packaging-standard-packaging) | MUST | ➖ | exempted: compiled extension (Cython) built with setuptools, needs setup.py |
 | [PY-TOOLING](../standards/stack-python.md#py-tooling-standard-tooling) | MUST | ❌ | missing hatch env qa |
 | [PY-DEPS-PINNING](../standards/stack-python.md#py-deps-pinning-dependencies-constraints) | MUST | ✅ |  |
 | [PY-PYPI-TRUSTED](../standards/stack-python.md#py-pypi-trusted-pypi-trusted-publishing) | MUST | ❌ | Publish.yaml uses an API token |

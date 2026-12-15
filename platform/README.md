@@ -10,33 +10,33 @@ Legend: ✅ pass · ⏳ grace · 🔒 blocked · ❌ late · ❔ unknown · ➖ 
 
 | Component | Grade | MUST ❌ | ✅ | ⏳ | 🔒 | ❌ | ❔ |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| [cms/frontend](#cmsfrontend) | **D** | 2 | 13 | 5 | 0 | 2 | 10 |
-| [zimfarm/dnscache](#zimfarmdnscache) | **D** | 2 | 12 | 3 | 0 | 2 | 5 |
-| [zimfarm/frontend-ui](#zimfarmfrontend-ui) | **D** | 2 | 13 | 6 | 0 | 2 | 9 |
-| [zimfarm/monitor-child](#zimfarmmonitor-child) | **D** | 2 | 13 | 2 | 0 | 2 | 5 |
-| [zimfarm/monitor-parent](#zimfarmmonitor-parent) | **D** | 2 | 13 | 2 | 0 | 2 | 5 |
-| [zimfarm/recipesauto](#zimfarmrecipesauto) | **D** | 2 | 14 | 5 | 0 | 2 | 4 |
-| [zimit-frontend/ui](#zimit-frontendui) | **D** | 2 | 10 | 8 | 0 | 2 | 10 |
-| [cms/backend-api](#cmsbackend-api) | **E** | 3 | 21 | 2 | 0 | 3 | 6 |
-| [cms/backend-mill](#cmsbackend-mill) | **E** | 3 | 21 | 2 | 0 | 3 | 6 |
-| [cms/backend-shuttle](#cmsbackend-shuttle) | **E** | 3 | 21 | 2 | 0 | 3 | 6 |
-| [cms/healthcheck](#cmshealthcheck) | **E** | 3 | 19 | 3 | 0 | 3 | 6 |
-| [cms/popularity-calculation-script](#cmspopularity-calculation-script) | **E** | 5 | 11 | 2 | 0 | 5 | 6 |
-| [cms/reconciliation-script](#cmsreconciliation-script) | **E** | 4 | 11 | 2 | 0 | 4 | 7 |
-| [content-classification-system/categories-site](#content-classification-systemcategories-site) | **E** | 5 | 8 | 7 | 0 | 7 | 7 |
-| [content-classification-system/zim-taxonomy](#content-classification-systemzim-taxonomy) | **E** | 5 | 6 | 5 | 0 | 7 | 6 |
-| [zimfarm/backend-api](#zimfarmbackend-api) | **E** | 3 | 17 | 6 | 1 | 3 | 5 |
-| [zimfarm/backend-background-tasks](#zimfarmbackend-background-tasks) | **E** | 3 | 17 | 6 | 1 | 3 | 5 |
-| [zimfarm/healthcheck](#zimfarmhealthcheck) | **E** | 3 | 16 | 7 | 0 | 3 | 5 |
-| [zimfarm/receiver](#zimfarmreceiver) | **E** | 4 | 15 | 5 | 0 | 4 | 5 |
-| [zimfarm/relay](#zimfarmrelay) | **E** | 6 | 12 | 6 | 0 | 6 | 5 |
-| [zimfarm/uploader](#zimfarmuploader) | **E** | 4 | 17 | 4 | 0 | 4 | 5 |
-| [zimfarm/watcher](#zimfarmwatcher) | **E** | 4 | 17 | 4 | 0 | 4 | 5 |
-| [zimfarm/worker-manager](#zimfarmworker-manager) | **E** | 3 | 15 | 7 | 0 | 3 | 5 |
-| [zimfarm/worker-task](#zimfarmworker-task) | **E** | 3 | 15 | 7 | 0 | 3 | 5 |
-| [zimit-frontend/api](#zimit-frontendapi) | **E** | 3 | 15 | 7 | 0 | 3 | 6 |
+| [cms/frontend](#cmsfrontend) | **A** | 0 | 13 | 4 | 0 | 0 | 10 |
+| [zimfarm/dnscache](#zimfarmdnscache) | **A** | 0 | 12 | 2 | 0 | 0 | 5 |
+| [zimfarm/frontend-ui](#zimfarmfrontend-ui) | **A** | 0 | 13 | 5 | 0 | 0 | 9 |
+| [zimfarm/monitor-child](#zimfarmmonitor-child) | **A** | 0 | 13 | 1 | 0 | 0 | 5 |
+| [zimfarm/monitor-parent](#zimfarmmonitor-parent) | **A** | 0 | 13 | 1 | 0 | 0 | 5 |
+| [zimfarm/recipesauto](#zimfarmrecipesauto) | **A** | 0 | 14 | 4 | 0 | 0 | 4 |
+| [zimit-frontend/ui](#zimit-frontendui) | **A** | 0 | 10 | 7 | 0 | 0 | 10 |
+| [cms/backend-api](#cmsbackend-api) | **D** | 1 | 21 | 1 | 0 | 1 | 6 |
+| [cms/backend-mill](#cmsbackend-mill) | **D** | 1 | 21 | 1 | 0 | 1 | 6 |
+| [cms/backend-shuttle](#cmsbackend-shuttle) | **D** | 1 | 21 | 1 | 0 | 1 | 6 |
+| [cms/healthcheck](#cmshealthcheck) | **D** | 1 | 19 | 2 | 0 | 1 | 6 |
+| [cms/reconciliation-script](#cmsreconciliation-script) | **D** | 2 | 11 | 1 | 0 | 2 | 7 |
+| [zimfarm/backend-api](#zimfarmbackend-api) | **D** | 1 | 17 | 5 | 1 | 1 | 5 |
+| [zimfarm/backend-background-tasks](#zimfarmbackend-background-tasks) | **D** | 1 | 17 | 5 | 1 | 1 | 5 |
+| [zimfarm/healthcheck](#zimfarmhealthcheck) | **D** | 1 | 16 | 6 | 0 | 1 | 5 |
+| [zimfarm/receiver](#zimfarmreceiver) | **D** | 2 | 15 | 4 | 0 | 2 | 5 |
+| [zimfarm/uploader](#zimfarmuploader) | **D** | 2 | 17 | 3 | 0 | 2 | 5 |
+| [zimfarm/watcher](#zimfarmwatcher) | **D** | 2 | 17 | 3 | 0 | 2 | 5 |
+| [zimfarm/worker-manager](#zimfarmworker-manager) | **D** | 1 | 15 | 6 | 0 | 1 | 5 |
+| [zimfarm/worker-task](#zimfarmworker-task) | **D** | 1 | 15 | 6 | 0 | 1 | 5 |
+| [zimit-frontend/api](#zimit-frontendapi) | **D** | 1 | 15 | 6 | 0 | 1 | 6 |
+| [cms/popularity-calculation-script](#cmspopularity-calculation-script) | **E** | 3 | 11 | 1 | 0 | 3 | 6 |
+| [content-classification-system/categories-site](#content-classification-systemcategories-site) | **E** | 3 | 8 | 6 | 0 | 5 | 7 |
+| [content-classification-system/zim-taxonomy](#content-classification-systemzim-taxonomy) | **E** | 3 | 6 | 4 | 0 | 5 | 6 |
+| [zimfarm/relay](#zimfarmrelay) | **E** | 4 | 12 | 5 | 0 | 4 | 5 |
 
-Repositories with several components get their lowest grade: cms **E**, content-classification-system **E**, zimfarm **E**, zimit-frontend **E**.
+Repositories with several components get their lowest grade: cms **E**, content-classification-system **E**, zimfarm **E**, zimit-frontend **D**.
 
 ## Best-effort
 
@@ -55,9 +55,6 @@ Only baseline requirements are graded.
 | [COM-README](../standards/common.md#com-readme-readme) | MUST | 0 | 0 | 0 | 0 | 27 |  |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | 14 | 13 | 0 | 0 | 0 |  |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | 0 | 0 | 0 | 0 | 27 |  |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | 0 | 0 | 0 | 27 | 0 | cms/backend-api, cms/backend-mill, cms/backend-shuttle, cms/frontend, cms/healthcheck, cms/popularity-calculation-script, cms/reconciliation-script, content-classification-system/categories-site, content-classification-system/zim-taxonomy, zimfarm/backend-api, zimfarm/backend-background-tasks, zimfarm/dnscache, zimfarm/frontend-ui, zimfarm/healthcheck, zimfarm/monitor-child, zimfarm/monitor-parent, zimfarm/receiver, zimfarm/recipesauto, zimfarm/relay, zimfarm/uploader, zimfarm/watcher, zimfarm/worker-manager, zimfarm/worker-task, zimit-frontend/api, zimit-frontend/ui, nautilus-webui/backend, nautilus-webui/frontend |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | 0 | 0 | 0 | 27 | 0 | cms/backend-api, cms/backend-mill, cms/backend-shuttle, cms/frontend, cms/healthcheck, cms/popularity-calculation-script, cms/reconciliation-script, content-classification-system/categories-site, content-classification-system/zim-taxonomy, zimfarm/backend-api, zimfarm/backend-background-tasks, zimfarm/dnscache, zimfarm/frontend-ui, zimfarm/healthcheck, zimfarm/monitor-child, zimfarm/monitor-parent, zimfarm/receiver, zimfarm/recipesauto, zimfarm/relay, zimfarm/uploader, zimfarm/watcher, zimfarm/worker-manager, zimfarm/worker-task, zimit-frontend/api, zimit-frontend/ui, nautilus-webui/backend, nautilus-webui/frontend |
-| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | 0 | 27 | 0 | 0 | 0 |  |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | 25 | 0 | 0 | 2 | 0 | content-classification-system/categories-site, content-classification-system/zim-taxonomy |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST (baseline) | 27 | 0 | 0 | 0 | 0 |  |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | 25 | 0 | 0 | 2 | 0 | content-classification-system/categories-site, content-classification-system/zim-taxonomy |
@@ -95,7 +92,7 @@ Only baseline requirements are graded.
 
 ### cms/backend-api
 
-Tier: focus · Grade: **E** · Stacks: python, docker
+Tier: focus · Grade: **D** · Stacks: python, docker
 
 <details><summary>All results</summary>
 
@@ -105,9 +102,9 @@ Tier: focus · Grade: **E** · Stacks: python, docker
 | [COM-README](../standards/common.md#com-readme-readme) | MUST | ❔ | manual check |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | ⏳ until 2027-06-14 | no CONTRIBUTING.md |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | ❔ | not automated yet |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ❌ | no CHANGELOG.md |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ❌ | no GitHub release |
-| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ⏳ until 2027-06-14 | no open Release issue |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ➖ | not released software |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ➖ | not released software |
+| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ➖ | not released software |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | ✅ | backend-QA.yml |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | backend-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | ✅ |  |
@@ -142,7 +139,7 @@ Tier: focus · Grade: **E** · Stacks: python, docker
 
 ### cms/backend-mill
 
-Tier: focus · Grade: **E** · Stacks: python, docker
+Tier: focus · Grade: **D** · Stacks: python, docker
 
 <details><summary>All results</summary>
 
@@ -152,9 +149,9 @@ Tier: focus · Grade: **E** · Stacks: python, docker
 | [COM-README](../standards/common.md#com-readme-readme) | MUST | ❔ | manual check |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | ⏳ until 2027-06-14 | no CONTRIBUTING.md |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | ❔ | not automated yet |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ❌ | no CHANGELOG.md |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ❌ | no GitHub release |
-| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ⏳ until 2027-06-14 | no open Release issue |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ➖ | not released software |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ➖ | not released software |
+| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ➖ | not released software |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | ✅ | backend-QA.yml |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | backend-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | ✅ |  |
@@ -189,7 +186,7 @@ Tier: focus · Grade: **E** · Stacks: python, docker
 
 ### cms/backend-shuttle
 
-Tier: focus · Grade: **E** · Stacks: python, docker
+Tier: focus · Grade: **D** · Stacks: python, docker
 
 <details><summary>All results</summary>
 
@@ -199,9 +196,9 @@ Tier: focus · Grade: **E** · Stacks: python, docker
 | [COM-README](../standards/common.md#com-readme-readme) | MUST | ❔ | manual check |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | ⏳ until 2027-06-14 | no CONTRIBUTING.md |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | ❔ | not automated yet |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ❌ | no CHANGELOG.md |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ❌ | no GitHub release |
-| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ⏳ until 2027-06-14 | no open Release issue |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ➖ | not released software |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ➖ | not released software |
+| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ➖ | not released software |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | ✅ | backend-QA.yml |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | backend-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | ✅ |  |
@@ -236,7 +233,7 @@ Tier: focus · Grade: **E** · Stacks: python, docker
 
 ### cms/frontend
 
-Tier: focus · Grade: **D** · Stacks: frontend, docker
+Tier: focus · Grade: **A** · Stacks: frontend, docker
 
 <details><summary>All results</summary>
 
@@ -246,9 +243,9 @@ Tier: focus · Grade: **D** · Stacks: frontend, docker
 | [COM-README](../standards/common.md#com-readme-readme) | MUST | ❔ | manual check |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | ⏳ until 2027-06-14 | no CONTRIBUTING.md |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | ❔ | not automated yet |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ❌ | no CHANGELOG.md |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ❌ | no GitHub release |
-| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ⏳ until 2027-06-14 | no open Release issue |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ➖ | not released software |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ➖ | not released software |
+| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ➖ | not released software |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | ✅ | backend-QA.yml |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | backend-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | ✅ |  |
@@ -282,7 +279,7 @@ Tier: focus · Grade: **D** · Stacks: frontend, docker
 
 ### cms/healthcheck
 
-Tier: focus · Grade: **E** · Stacks: python, docker
+Tier: focus · Grade: **D** · Stacks: python, docker
 
 <details><summary>All results</summary>
 
@@ -292,9 +289,9 @@ Tier: focus · Grade: **E** · Stacks: python, docker
 | [COM-README](../standards/common.md#com-readme-readme) | MUST | ❔ | manual check |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | ⏳ until 2027-06-14 | no CONTRIBUTING.md |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | ❔ | not automated yet |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ❌ | no CHANGELOG.md |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ❌ | no GitHub release |
-| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ⏳ until 2027-06-14 | no open Release issue |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ➖ | not released software |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ➖ | not released software |
+| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ➖ | not released software |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | ✅ | backend-QA.yml |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | backend-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | ✅ |  |
@@ -339,9 +336,9 @@ Tier: focus · Grade: **E** · Stacks: python
 | [COM-README](../standards/common.md#com-readme-readme) | MUST | ❔ | manual check |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | ⏳ until 2027-06-14 | no CONTRIBUTING.md |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | ❔ | not automated yet |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ❌ | no CHANGELOG.md |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ❌ | no GitHub release |
-| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ⏳ until 2027-06-14 | no open Release issue |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ➖ | not released software |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ➖ | not released software |
+| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ➖ | not released software |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | ✅ | backend-QA.yml |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | backend-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | ✅ |  |
@@ -370,7 +367,7 @@ Tier: focus · Grade: **E** · Stacks: python
 
 ### cms/reconciliation-script
 
-Tier: focus · Grade: **E** · Stacks: python
+Tier: focus · Grade: **D** · Stacks: python
 
 <details><summary>All results</summary>
 
@@ -380,9 +377,9 @@ Tier: focus · Grade: **E** · Stacks: python
 | [COM-README](../standards/common.md#com-readme-readme) | MUST | ❔ | manual check |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | ⏳ until 2027-06-14 | no CONTRIBUTING.md |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | ❔ | not automated yet |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ❌ | no CHANGELOG.md |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ❌ | no GitHub release |
-| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ⏳ until 2027-06-14 | no open Release issue |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ➖ | not released software |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ➖ | not released software |
+| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ➖ | not released software |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | ✅ | backend-QA.yml |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | backend-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | ✅ |  |
@@ -421,9 +418,9 @@ Tier: focus · Grade: **E** · Stacks: python, docker
 | [COM-README](../standards/common.md#com-readme-readme) | MUST | ❔ | manual check |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | ⏳ until 2027-06-14 | no CONTRIBUTING.md |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | ❔ | not automated yet |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ❌ | no CHANGELOG.md |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ❌ | no GitHub release |
-| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ⏳ until 2027-06-14 | no open Release issue |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ➖ | not released software |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ➖ | not released software |
+| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ➖ | not released software |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | ❌ | no QA workflow on pull requests |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | Tests.yml |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | ❌ | no Codecov upload |
@@ -468,9 +465,9 @@ Tier: focus · Grade: **E** · Stacks: python
 | [COM-README](../standards/common.md#com-readme-readme) | MUST | ❔ | manual check |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | ⏳ until 2027-06-14 | no CONTRIBUTING.md |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | ❔ | not automated yet |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ❌ | no CHANGELOG.md |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ❌ | no GitHub release |
-| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ⏳ until 2027-06-14 | no open Release issue |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ➖ | not released software |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ➖ | not released software |
+| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ➖ | not released software |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | ❌ | no QA workflow on pull requests |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | Tests.yml |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | ❌ | no Codecov upload |
@@ -509,9 +506,9 @@ Tier: best-effort · Grade: **✅ OK** · Stacks: python, docker
 | [COM-README](../standards/common.md#com-readme-readme) | ~~MUST~~ | ❔ | manual check |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | ~~SHOULD~~ | ⏳ until 2027-06-14 | no CONTRIBUTING.md |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | ~~SHOULD~~ | ❔ | not automated yet |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | ~~MUST~~ | ❌ | no CHANGELOG.md |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | ~~MUST~~ | ❌ | no GitHub release |
-| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | ~~SHOULD~~ | ⏳ until 2027-06-14 | no open Release issue |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | ~~MUST~~ | ➖ | not released software |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | ~~MUST~~ | ➖ | not released software |
+| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | ~~SHOULD~~ | ➖ | not released software |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | ~~MUST~~ | ✅ | QA-Backend.yaml |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | Tests.yaml |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | ~~SHOULD~~ | ✅ |  |
@@ -556,9 +553,9 @@ Tier: best-effort · Grade: **✅ OK** · Stacks: frontend, docker
 | [COM-README](../standards/common.md#com-readme-readme) | ~~MUST~~ | ❔ | manual check |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | ~~SHOULD~~ | ⏳ until 2027-06-14 | no CONTRIBUTING.md |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | ~~SHOULD~~ | ❔ | not automated yet |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | ~~MUST~~ | ❌ | no CHANGELOG.md |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | ~~MUST~~ | ❌ | no GitHub release |
-| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | ~~SHOULD~~ | ⏳ until 2027-06-14 | no open Release issue |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | ~~MUST~~ | ➖ | not released software |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | ~~MUST~~ | ➖ | not released software |
+| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | ~~SHOULD~~ | ➖ | not released software |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | ~~MUST~~ | ✅ | QA-Backend.yaml |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | Tests.yaml |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | ~~SHOULD~~ | ✅ |  |
@@ -592,7 +589,7 @@ Tier: best-effort · Grade: **✅ OK** · Stacks: frontend, docker
 
 ### zimfarm/backend-api
 
-Tier: focus · Grade: **E** · Stacks: python, docker
+Tier: focus · Grade: **D** · Stacks: python, docker
 
 <details><summary>All results</summary>
 
@@ -602,9 +599,9 @@ Tier: focus · Grade: **E** · Stacks: python, docker
 | [COM-README](../standards/common.md#com-readme-readme) | MUST | ❔ | manual check |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | ✅ |  |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | ❔ | not automated yet |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ❌ | no CHANGELOG.md |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ❌ | no GitHub release |
-| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ⏳ until 2027-06-14 | no open Release issue |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ➖ | not released software |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ➖ | not released software |
+| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ➖ | not released software |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | ✅ | backend-QA.yml |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | backend-Tests.yml, dnscache-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml (+4) |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | ✅ |  |
@@ -639,7 +636,7 @@ Tier: focus · Grade: **E** · Stacks: python, docker
 
 ### zimfarm/backend-background-tasks
 
-Tier: focus · Grade: **E** · Stacks: python, docker
+Tier: focus · Grade: **D** · Stacks: python, docker
 
 <details><summary>All results</summary>
 
@@ -649,9 +646,9 @@ Tier: focus · Grade: **E** · Stacks: python, docker
 | [COM-README](../standards/common.md#com-readme-readme) | MUST | ❔ | manual check |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | ✅ |  |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | ❔ | not automated yet |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ❌ | no CHANGELOG.md |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ❌ | no GitHub release |
-| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ⏳ until 2027-06-14 | no open Release issue |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ➖ | not released software |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ➖ | not released software |
+| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ➖ | not released software |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | ✅ | backend-QA.yml |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | backend-Tests.yml, dnscache-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml (+4) |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | ✅ |  |
@@ -686,7 +683,7 @@ Tier: focus · Grade: **E** · Stacks: python, docker
 
 ### zimfarm/dnscache
 
-Tier: focus · Grade: **D** · Stacks: docker
+Tier: focus · Grade: **A** · Stacks: docker
 
 <details><summary>All results</summary>
 
@@ -696,9 +693,9 @@ Tier: focus · Grade: **D** · Stacks: docker
 | [COM-README](../standards/common.md#com-readme-readme) | MUST | ❔ | manual check |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | ✅ |  |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | ❔ | not automated yet |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ❌ | no CHANGELOG.md |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ❌ | no GitHub release |
-| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ⏳ until 2027-06-14 | no open Release issue |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ➖ | not released software |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ➖ | not released software |
+| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ➖ | not released software |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | ✅ | backend-QA.yml |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | backend-Tests.yml, dnscache-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml (+4) |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | ✅ |  |
@@ -727,7 +724,7 @@ Tier: focus · Grade: **D** · Stacks: docker
 
 ### zimfarm/frontend-ui
 
-Tier: focus · Grade: **D** · Stacks: frontend, docker
+Tier: focus · Grade: **A** · Stacks: frontend, docker
 
 <details><summary>All results</summary>
 
@@ -737,9 +734,9 @@ Tier: focus · Grade: **D** · Stacks: frontend, docker
 | [COM-README](../standards/common.md#com-readme-readme) | MUST | ❔ | manual check |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | ✅ |  |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | ❔ | not automated yet |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ❌ | no CHANGELOG.md |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ❌ | no GitHub release |
-| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ⏳ until 2027-06-14 | no open Release issue |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ➖ | not released software |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ➖ | not released software |
+| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ➖ | not released software |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | ✅ | backend-QA.yml |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | backend-Tests.yml, dnscache-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml (+4) |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | ✅ |  |
@@ -773,7 +770,7 @@ Tier: focus · Grade: **D** · Stacks: frontend, docker
 
 ### zimfarm/healthcheck
 
-Tier: focus · Grade: **E** · Stacks: python, docker
+Tier: focus · Grade: **D** · Stacks: python, docker
 
 <details><summary>All results</summary>
 
@@ -783,9 +780,9 @@ Tier: focus · Grade: **E** · Stacks: python, docker
 | [COM-README](../standards/common.md#com-readme-readme) | MUST | ❔ | manual check |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | ✅ |  |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | ❔ | not automated yet |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ❌ | no CHANGELOG.md |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ❌ | no GitHub release |
-| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ⏳ until 2027-06-14 | no open Release issue |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ➖ | not released software |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ➖ | not released software |
+| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ➖ | not released software |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | ✅ | backend-QA.yml |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | backend-Tests.yml, dnscache-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml (+4) |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | ✅ |  |
@@ -820,7 +817,7 @@ Tier: focus · Grade: **E** · Stacks: python, docker
 
 ### zimfarm/monitor-child
 
-Tier: focus · Grade: **D** · Stacks: docker
+Tier: focus · Grade: **A** · Stacks: docker
 
 <details><summary>All results</summary>
 
@@ -830,9 +827,9 @@ Tier: focus · Grade: **D** · Stacks: docker
 | [COM-README](../standards/common.md#com-readme-readme) | MUST | ❔ | manual check |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | ✅ |  |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | ❔ | not automated yet |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ❌ | no CHANGELOG.md |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ❌ | no GitHub release |
-| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ⏳ until 2027-06-14 | no open Release issue |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ➖ | not released software |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ➖ | not released software |
+| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ➖ | not released software |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | ✅ | backend-QA.yml |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | backend-Tests.yml, dnscache-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml (+4) |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | ✅ |  |
@@ -861,7 +858,7 @@ Tier: focus · Grade: **D** · Stacks: docker
 
 ### zimfarm/monitor-parent
 
-Tier: focus · Grade: **D** · Stacks: docker
+Tier: focus · Grade: **A** · Stacks: docker
 
 <details><summary>All results</summary>
 
@@ -871,9 +868,9 @@ Tier: focus · Grade: **D** · Stacks: docker
 | [COM-README](../standards/common.md#com-readme-readme) | MUST | ❔ | manual check |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | ✅ |  |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | ❔ | not automated yet |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ❌ | no CHANGELOG.md |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ❌ | no GitHub release |
-| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ⏳ until 2027-06-14 | no open Release issue |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ➖ | not released software |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ➖ | not released software |
+| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ➖ | not released software |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | ✅ | backend-QA.yml |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | backend-Tests.yml, dnscache-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml (+4) |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | ✅ |  |
@@ -902,7 +899,7 @@ Tier: focus · Grade: **D** · Stacks: docker
 
 ### zimfarm/receiver
 
-Tier: focus · Grade: **E** · Stacks: python, docker
+Tier: focus · Grade: **D** · Stacks: python, docker
 
 <details><summary>All results</summary>
 
@@ -912,9 +909,9 @@ Tier: focus · Grade: **E** · Stacks: python, docker
 | [COM-README](../standards/common.md#com-readme-readme) | MUST | ❔ | manual check |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | ✅ |  |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | ❔ | not automated yet |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ❌ | no CHANGELOG.md |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ❌ | no GitHub release |
-| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ⏳ until 2027-06-14 | no open Release issue |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ➖ | not released software |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ➖ | not released software |
+| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ➖ | not released software |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | ✅ | backend-QA.yml |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | backend-Tests.yml, dnscache-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml (+4) |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | ✅ |  |
@@ -949,7 +946,7 @@ Tier: focus · Grade: **E** · Stacks: python, docker
 
 ### zimfarm/recipesauto
 
-Tier: focus · Grade: **D** · Stacks: python
+Tier: focus · Grade: **A** · Stacks: python
 
 <details><summary>All results</summary>
 
@@ -959,9 +956,9 @@ Tier: focus · Grade: **D** · Stacks: python
 | [COM-README](../standards/common.md#com-readme-readme) | MUST | ❔ | manual check |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | ✅ |  |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | ❔ | not automated yet |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ❌ | no CHANGELOG.md |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ❌ | no GitHub release |
-| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ⏳ until 2027-06-14 | no open Release issue |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ➖ | not released software |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ➖ | not released software |
+| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ➖ | not released software |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | ✅ | backend-QA.yml |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | backend-Tests.yml, dnscache-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml (+4) |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | ✅ |  |
@@ -1000,9 +997,9 @@ Tier: focus · Grade: **E** · Stacks: python, docker
 | [COM-README](../standards/common.md#com-readme-readme) | MUST | ❔ | manual check |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | ✅ |  |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | ❔ | not automated yet |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ❌ | no CHANGELOG.md |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ❌ | no GitHub release |
-| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ⏳ until 2027-06-14 | no open Release issue |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ➖ | not released software |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ➖ | not released software |
+| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ➖ | not released software |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | ✅ | backend-QA.yml |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | backend-Tests.yml, dnscache-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml (+4) |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | ✅ |  |
@@ -1037,7 +1034,7 @@ Tier: focus · Grade: **E** · Stacks: python, docker
 
 ### zimfarm/uploader
 
-Tier: focus · Grade: **E** · Stacks: python, docker
+Tier: focus · Grade: **D** · Stacks: python, docker
 
 <details><summary>All results</summary>
 
@@ -1047,9 +1044,9 @@ Tier: focus · Grade: **E** · Stacks: python, docker
 | [COM-README](../standards/common.md#com-readme-readme) | MUST | ❔ | manual check |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | ✅ |  |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | ❔ | not automated yet |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ❌ | no CHANGELOG.md |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ❌ | no GitHub release |
-| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ⏳ until 2027-06-14 | no open Release issue |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ➖ | not released software |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ➖ | not released software |
+| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ➖ | not released software |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | ✅ | backend-QA.yml |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | backend-Tests.yml, dnscache-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml (+4) |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | ✅ |  |
@@ -1084,7 +1081,7 @@ Tier: focus · Grade: **E** · Stacks: python, docker
 
 ### zimfarm/watcher
 
-Tier: focus · Grade: **E** · Stacks: python, docker
+Tier: focus · Grade: **D** · Stacks: python, docker
 
 <details><summary>All results</summary>
 
@@ -1094,9 +1091,9 @@ Tier: focus · Grade: **E** · Stacks: python, docker
 | [COM-README](../standards/common.md#com-readme-readme) | MUST | ❔ | manual check |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | ✅ |  |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | ❔ | not automated yet |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ❌ | no CHANGELOG.md |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ❌ | no GitHub release |
-| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ⏳ until 2027-06-14 | no open Release issue |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ➖ | not released software |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ➖ | not released software |
+| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ➖ | not released software |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | ✅ | backend-QA.yml |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | backend-Tests.yml, dnscache-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml (+4) |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | ✅ |  |
@@ -1131,7 +1128,7 @@ Tier: focus · Grade: **E** · Stacks: python, docker
 
 ### zimfarm/worker-manager
 
-Tier: focus · Grade: **E** · Stacks: python, docker
+Tier: focus · Grade: **D** · Stacks: python, docker
 
 <details><summary>All results</summary>
 
@@ -1141,9 +1138,9 @@ Tier: focus · Grade: **E** · Stacks: python, docker
 | [COM-README](../standards/common.md#com-readme-readme) | MUST | ❔ | manual check |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | ✅ |  |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | ❔ | not automated yet |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ❌ | no CHANGELOG.md |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ❌ | no GitHub release |
-| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ⏳ until 2027-06-14 | no open Release issue |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ➖ | not released software |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ➖ | not released software |
+| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ➖ | not released software |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | ✅ | backend-QA.yml |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | backend-Tests.yml, dnscache-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml (+4) |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | ✅ |  |
@@ -1178,7 +1175,7 @@ Tier: focus · Grade: **E** · Stacks: python, docker
 
 ### zimfarm/worker-task
 
-Tier: focus · Grade: **E** · Stacks: python, docker
+Tier: focus · Grade: **D** · Stacks: python, docker
 
 <details><summary>All results</summary>
 
@@ -1188,9 +1185,9 @@ Tier: focus · Grade: **E** · Stacks: python, docker
 | [COM-README](../standards/common.md#com-readme-readme) | MUST | ❔ | manual check |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | ✅ |  |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | ❔ | not automated yet |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ❌ | no CHANGELOG.md |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ❌ | no GitHub release |
-| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ⏳ until 2027-06-14 | no open Release issue |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ➖ | not released software |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ➖ | not released software |
+| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ➖ | not released software |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | ✅ | backend-QA.yml |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | backend-Tests.yml, dnscache-Tests.yml, frontend-Tests.yml, healthcheck-Tests.yml (+4) |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | ✅ |  |
@@ -1225,7 +1222,7 @@ Tier: focus · Grade: **E** · Stacks: python, docker
 
 ### zimit-frontend/api
 
-Tier: focus · Grade: **E** · Stacks: python, docker
+Tier: focus · Grade: **D** · Stacks: python, docker
 
 <details><summary>All results</summary>
 
@@ -1235,9 +1232,9 @@ Tier: focus · Grade: **E** · Stacks: python, docker
 | [COM-README](../standards/common.md#com-readme-readme) | MUST | ❔ | manual check |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | ⏳ until 2027-06-14 | no CONTRIBUTING.md |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | ❔ | not automated yet |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ❌ | no CHANGELOG.md |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ❌ | no GitHub release |
-| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ⏳ until 2027-06-14 | no open Release issue |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ➖ | not released software |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ➖ | not released software |
+| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ➖ | not released software |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | ✅ | QA.yml |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | Tests.yml |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | ✅ |  |
@@ -1272,7 +1269,7 @@ Tier: focus · Grade: **E** · Stacks: python, docker
 
 ### zimit-frontend/ui
 
-Tier: focus · Grade: **D** · Stacks: frontend, docker
+Tier: focus · Grade: **A** · Stacks: frontend, docker
 
 <details><summary>All results</summary>
 
@@ -1282,9 +1279,9 @@ Tier: focus · Grade: **D** · Stacks: frontend, docker
 | [COM-README](../standards/common.md#com-readme-readme) | MUST | ❔ | manual check |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | ⏳ until 2027-06-14 | no CONTRIBUTING.md |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | ❔ | not automated yet |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ❌ | no CHANGELOG.md |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ❌ | no GitHub release |
-| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ⏳ until 2027-06-14 | no open Release issue |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ➖ | not released software |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ➖ | not released software |
+| [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ➖ | not released software |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | ✅ | QA.yml |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | Tests.yml |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | ✅ |  |

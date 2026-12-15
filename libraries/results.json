@@ -460,7 +460,7 @@
         "python"
       ],
       "depends_on": [],
-      "grade": "E",
+      "grade": "D",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -597,9 +597,9 @@
         },
         {
           "id": "PY-PACKAGING",
-          "state": "late",
-          "detail": "setup.py, not hatchling, no hatch-openzim, no src/<package>/__about__.py",
-          "deadline": "2024-05-05",
+          "state": "n/a",
+          "detail": "exempted: compiled extension (Cython) built with setuptools, needs setup.py",
+          "deadline": null,
           "blocked_by": []
         },
         {

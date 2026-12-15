@@ -142,3 +142,10 @@ def test_grade():
     assert grade(cres, requirements) == "C"
     cres.results["M2"] = Result("M2", State.LATE)
     assert grade(cres, requirements) == "D"
+
+
+def test_released_flag():
+    repos, _ = load_inventory(ROOT / "inventory.yaml")
+    released = {r.name: r.components[0].released for r in repos}
+    assert released["youtube"]
+    assert not released["zimfarm"]
