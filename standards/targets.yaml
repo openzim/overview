@@ -4,7 +4,8 @@
 # Source: https://endoflife.date ; to be refreshed by a scheduled workflow opening a PR.
 # Merging a PR adding a new version makes it the new target (see README.md#lifecycle).
 #
-# Only versions still relevant (latest + not end-of-life) are listed.
+# Only versions not end-of-life are listed: any version (or codename) not listed
+# here is considered end-of-life.
 
 python:  # https://endoflife.date/python
   "3.15": {released: 2026-10-09, eol: 2031-10-31}
@@ -31,3 +32,4 @@ alpine:  # https://endoflife.date/alpine-linux
 ubuntu:  # https://endoflife.date/ubuntu ; only LTS lines are targets (CI runners)
   "26.04": {codename: resolute, released: 2026-04-23, eol: 2031-05-29}
   "24.04": {codename: noble, released: 2024-04-25, eol: 2029-05-31}
+  "22.04": {codename: jammy, released: 2022-04-21, eol: 2027-06-01}

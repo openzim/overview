@@ -7,13 +7,15 @@
 #   tier_since:  when this tier was decided or, for past decisions, when the repository
 #                effectively entered it (with the evidence in a comment)
 #   components.<component>:
-#     tier:      optional override of the repository tier
+#     profile:    scraper | library | platform
+#     stacks:     subset of [python, node, frontend, docker]
+#     path:       folder of the component in the repository (default: repository root)
+#     dockerfile: path of the Dockerfile from repository root
+#                 (default: <path>/Dockerfile, then Dockerfile at repository root)
+#     depends_on: in-scope libraries the component directly depends on (runtime or build);
+#                 used to report components as "blocked", see standards/README.md
+#     tier:       optional override of the repository tier
 #     exemptions: {<requirement id>: why it does not apply to this component}
-#   profile: scraper | library | platform
-#   stacks:  subset of [python, node, frontend, docker]
-#   path:    folder of the component in the repository (default: repository root)
-#   depends_on: in-scope libraries the component directly depends on (runtime or build);
-#               used to report components as "blocked", see standards/README.md
 
 repos:
   # --- Scrapers ---------------------------------------------------------------
@@ -139,7 +141,7 @@ repos:
     tier: focus
     tier_since: 2026-12-14
     components:
-      python-storagelib: {profile: library, stacks: [python], depends_on: [hatch-openzim]}
+      python-storagelib: {profile: library, stacks: [python]}
   hatch-openzim:
     tier: focus
     tier_since: 2026-12-14
@@ -156,11 +158,11 @@ repos:
     tier: focus
     tier_since: 2026-12-14
     components:
-      backend-api: {profile: platform, stacks: [python, docker], path: backend, depends_on: [python-scraperlib, python-storagelib]}
-      backend-background-tasks: {profile: platform, stacks: [python, docker], path: backend, depends_on: [python-scraperlib, python-storagelib]}
+      backend-api: {profile: platform, stacks: [python, docker], path: backend, depends_on: [python-scraperlib, python-storagelib], dockerfile: backend/api.Dockerfile}
+      backend-background-tasks: {profile: platform, stacks: [python, docker], path: backend, depends_on: [python-scraperlib, python-storagelib], dockerfile: backend/background-tasks.Dockerfile}
       frontend-ui: {profile: platform, stacks: [frontend, docker], path: frontend-ui}
-      worker-manager: {profile: platform, stacks: [python, docker], path: worker, depends_on: [python-libzim, python-storagelib]}
-      worker-task: {profile: platform, stacks: [python, docker], path: worker, depends_on: [python-libzim, python-storagelib]}
+      worker-manager: {profile: platform, stacks: [python, docker], path: worker, depends_on: [python-libzim, python-storagelib], dockerfile: worker/manager-Dockerfile}
+      worker-task: {profile: platform, stacks: [python, docker], path: worker, depends_on: [python-libzim, python-storagelib], dockerfile: worker/task-Dockerfile}
       uploader: {profile: platform, stacks: [python, docker], path: uploader, depends_on: [python-storagelib]}
       receiver: {profile: platform, stacks: [python, docker], path: receiver}
       relay: {profile: platform, stacks: [python, docker], path: relay}
@@ -174,9 +176,9 @@ repos:
     tier: focus
     tier_since: 2026-12-14
     components:
-      backend-api: {profile: platform, stacks: [python, docker], path: backend, depends_on: [python-storagelib]}
-      backend-mill: {profile: platform, stacks: [python, docker], path: backend, depends_on: [python-storagelib]}
-      backend-shuttle: {profile: platform, stacks: [python, docker], path: backend, depends_on: [python-storagelib]}
+      backend-api: {profile: platform, stacks: [python, docker], path: backend, depends_on: [python-storagelib], dockerfile: backend/Dockerfile-api}
+      backend-mill: {profile: platform, stacks: [python, docker], path: backend, depends_on: [python-storagelib], dockerfile: backend/Dockerfile-mill}
+      backend-shuttle: {profile: platform, stacks: [python, docker], path: backend, depends_on: [python-storagelib], dockerfile: backend/Dockerfile-shuttle}
       frontend: {profile: platform, stacks: [frontend, docker], path: frontend}
       healthcheck: {profile: platform, stacks: [python, docker], path: healthcheck}
       popularity-calculation-script: {profile: platform, stacks: [python], path: scripts/popularity-calculation-script}
@@ -185,8 +187,8 @@ repos:
     tier: focus
     tier_since: 2026-12-14
     components:
-      api: {profile: platform, stacks: [python, docker], path: api, depends_on: [hatch-openzim]}
-      ui: {profile: platform, stacks: [frontend, docker], path: ui}
+      api: {profile: platform, stacks: [python, docker], path: api, depends_on: [hatch-openzim], dockerfile: Dockerfile-api}
+      ui: {profile: platform, stacks: [frontend, docker], path: ui, dockerfile: Dockerfile-ui}
   nautilus-webui:
     tier: best-effort
     tier_since: 2026-12-14

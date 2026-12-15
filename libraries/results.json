@@ -1,0 +1,1106 @@
+{
+  "generated": "2026-12-15",
+  "repos": [
+    {
+      "name": "hatch-openzim",
+      "tier": "focus",
+      "tier_reason": null,
+      "tier_since": "2026-12-14"
+    },
+    {
+      "name": "node-libzim",
+      "tier": "focus",
+      "tier_reason": null,
+      "tier_since": "2026-12-14"
+    },
+    {
+      "name": "python-libzim",
+      "tier": "focus",
+      "tier_reason": null,
+      "tier_since": "2026-12-14"
+    },
+    {
+      "name": "python-scraperlib",
+      "tier": "focus",
+      "tier_reason": null,
+      "tier_since": "2026-12-14"
+    },
+    {
+      "name": "python-storagelib",
+      "tier": "focus",
+      "tier_reason": null,
+      "tier_since": "2026-12-14"
+    }
+  ],
+  "components": [
+    {
+      "key": "hatch-openzim",
+      "repo": "hatch-openzim",
+      "name": "hatch-openzim",
+      "tier": "focus",
+      "stacks": [
+        "python"
+      ],
+      "depends_on": [],
+      "grade": "A",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "grace",
+          "detail": "no CONTRIBUTING.md",
+          "deadline": "2027-03-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "pass",
+          "detail": "v0.4.0 (2026-10-29)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "pass",
+          "detail": "Release 0.5.0",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "pass",
+          "detail": "QA.yaml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "Tests.yaml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "pass",
+          "detail": "present (versions consistency not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "grace",
+          "detail": "ubuntu-24.04 instead of ubuntu-26.04",
+          "deadline": "2027-03-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "unknown",
+          "detail": "cannot read Dependabot alerts",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "n/a",
+          "detail": "no openZIM library dependency",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-LATEST",
+          "state": "pass",
+          "detail": "3.11 to 3.15",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PACKAGING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-TOOLING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-DEPS-PINNING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PYPI-TRUSTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "LIB-SEMVER",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "LIB-DEPRECATION",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "LIB-TYPED",
+          "state": "grace",
+          "detail": "no py.typed nor .pyi",
+          "deadline": "2027-03-14",
+          "blocked_by": []
+        },
+        {
+          "id": "LIB-DOCS",
+          "state": "grace",
+          "detail": "no documentation build in CI",
+          "deadline": "2027-03-14",
+          "blocked_by": []
+        },
+        {
+          "id": "LIB-BINARIES",
+          "state": "n/a",
+          "detail": "no compiled code",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "LIB-DOWNSTREAM",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        }
+      ]
+    },
+    {
+      "key": "node-libzim",
+      "repo": "node-libzim",
+      "name": "node-libzim",
+      "tier": "focus",
+      "stacks": [
+        "node"
+      ],
+      "depends_on": [],
+      "grade": "A",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "grace",
+          "detail": "no CONTRIBUTING.md",
+          "deadline": "2027-03-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "grace",
+          "detail": "no CHANGELOG.md",
+          "deadline": "2027-03-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "grace",
+          "detail": "v4.7.0 not found in CHANGELOG",
+          "deadline": "2027-03-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "pass",
+          "detail": "Release 4.8.0",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "pass",
+          "detail": "ci.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "ci.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "grace",
+          "detail": "no .pre-commit-config.yaml",
+          "deadline": "2027-03-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "grace",
+          "detail": "3 alert(s) older than 30 days",
+          "deadline": "2027-03-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "n/a",
+          "detail": "no openZIM library dependency",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "unknown",
+          "detail": "not automated yet for Node.js dependencies",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "unknown",
+          "detail": "not automated yet for Node.js dependencies",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "NODE-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "NODE-LATEST",
+          "state": "grace",
+          "detail": "CI does not test Node.js 24, 26",
+          "deadline": "2027-03-14",
+          "blocked_by": []
+        },
+        {
+          "id": "NODE-TOOLING",
+          "state": "grace",
+          "detail": "missing packageManager",
+          "deadline": "2027-03-14",
+          "blocked_by": []
+        },
+        {
+          "id": "NODE-NPM-TRUSTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "LIB-SEMVER",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "LIB-DEPRECATION",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "LIB-TYPED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "LIB-DOCS",
+          "state": "grace",
+          "detail": "no documentation build in CI",
+          "deadline": "2027-03-14",
+          "blocked_by": []
+        },
+        {
+          "id": "LIB-BINARIES",
+          "state": "grace",
+          "detail": "no Linux aarch64, Windows build in CI",
+          "deadline": "2027-03-14",
+          "blocked_by": []
+        },
+        {
+          "id": "LIB-DOWNSTREAM",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        }
+      ]
+    },
+    {
+      "key": "python-libzim",
+      "repo": "python-libzim",
+      "name": "python-libzim",
+      "tier": "focus",
+      "stacks": [
+        "python"
+      ],
+      "depends_on": [],
+      "grade": "A",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "pass",
+          "detail": "v4.1.0 (2026-11-05)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "pass",
+          "detail": "Release 4.2.0",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "pass",
+          "detail": "QA.yaml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "Tests.yaml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "pass",
+          "detail": "present (versions consistency not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "grace",
+          "detail": "ubuntu-latest instead of ubuntu-26.04",
+          "deadline": "2027-03-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "n/a",
+          "detail": "no openZIM library dependency",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-LATEST",
+          "state": "pass",
+          "detail": "3.11 to 3.15",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PACKAGING",
+          "state": "grace",
+          "detail": "setup.py, not hatchling, no hatch-openzim, no src/<package>/__about__.py",
+          "deadline": "2027-03-14",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-TOOLING",
+          "state": "grace",
+          "detail": "missing hatch env qa",
+          "deadline": "2027-03-14",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-DEPS-PINNING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PYPI-TRUSTED",
+          "state": "grace",
+          "detail": "Publish.yaml uses an API token",
+          "deadline": "2027-03-14",
+          "blocked_by": []
+        },
+        {
+          "id": "LIB-SEMVER",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "LIB-DEPRECATION",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "LIB-TYPED",
+          "state": "grace",
+          "detail": "no py.typed nor .pyi",
+          "deadline": "2027-03-14",
+          "blocked_by": []
+        },
+        {
+          "id": "LIB-DOCS",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "LIB-BINARIES",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "LIB-DOWNSTREAM",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        }
+      ]
+    },
+    {
+      "key": "python-scraperlib",
+      "repo": "python-scraperlib",
+      "name": "python-scraperlib",
+      "tier": "focus",
+      "stacks": [
+        "python"
+      ],
+      "depends_on": [
+        "python-libzim",
+        "hatch-openzim"
+      ],
+      "grade": "A",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "grace",
+          "detail": "no CONTRIBUTING.md",
+          "deadline": "2027-03-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "pass",
+          "detail": "v5.6.0 (2026-11-20)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "pass",
+          "detail": "Release 5.7.0",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "pass",
+          "detail": "QA.yaml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "Tests.yaml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "pass",
+          "detail": "present (versions consistency not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "grace",
+          "detail": "ubuntu-24.04 instead of ubuntu-26.04",
+          "deadline": "2027-03-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "grace",
+          "detail": "libzim <4.0,>=3.8.0 excludes 4.1.0",
+          "deadline": "2027-03-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-LATEST",
+          "state": "grace",
+          "detail": "missing Python 3.11, 3.12, 3.13, 3.15",
+          "deadline": "2027-03-14",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PACKAGING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-TOOLING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-DEPS-PINNING",
+          "state": "grace",
+          "detail": "yt-dlp has no lower bound",
+          "deadline": "2027-03-14",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PYPI-TRUSTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "LIB-SEMVER",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "LIB-DEPRECATION",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "LIB-TYPED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "LIB-DOCS",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "LIB-BINARIES",
+          "state": "n/a",
+          "detail": "no compiled code",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "LIB-DOWNSTREAM",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        }
+      ]
+    },
+    {
+      "key": "python-storagelib",
+      "repo": "python-storagelib",
+      "name": "python-storagelib",
+      "tier": "focus",
+      "stacks": [
+        "python"
+      ],
+      "depends_on": [],
+      "grade": "A",
+      "results": [
+        {
+          "id": "COM-LICENSE",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-README",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CONTRIBUTING",
+          "state": "grace",
+          "detail": "no CONTRIBUTING.md",
+          "deadline": "2027-03-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-LABELS",
+          "state": "unknown",
+          "detail": "not automated yet",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CHANGELOG",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE",
+          "state": "pass",
+          "detail": "v0.11.0 (2026-10-22)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-RELEASE-ISSUE",
+          "state": "pass",
+          "detail": "Release 0.12.0",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-QA",
+          "state": "pass",
+          "detail": "QA.yaml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-TESTS",
+          "state": "pass",
+          "detail": "Test.yml",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-COVERAGE",
+          "state": "grace",
+          "detail": "no Codecov upload",
+          "deadline": "2027-03-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-PRE-COMMIT",
+          "state": "pass",
+          "detail": "present (versions consistency not checked)",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-CI-RUNNER-LATEST",
+          "state": "grace",
+          "detail": "ubuntu-24.04 instead of ubuntu-26.04",
+          "deadline": "2027-03-14",
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-SECURITY",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-OPENZIM",
+          "state": "n/a",
+          "detail": "no openZIM library dependency",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-FRESH",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "COM-DEPS-MAJORS",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-SUPPORTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-LATEST",
+          "state": "pass",
+          "detail": "3.11 to 3.15",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PACKAGING",
+          "state": "grace",
+          "detail": "no hatch-openzim",
+          "deadline": "2027-03-14",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-TOOLING",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "PY-DEPS-PINNING",
+          "state": "grace",
+          "detail": "types-boto3 not pinned",
+          "deadline": "2027-03-14",
+          "blocked_by": []
+        },
+        {
+          "id": "PY-PYPI-TRUSTED",
+          "state": "pass",
+          "detail": "",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "LIB-SEMVER",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "LIB-DEPRECATION",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "LIB-TYPED",
+          "state": "grace",
+          "detail": "no py.typed nor .pyi",
+          "deadline": "2027-03-14",
+          "blocked_by": []
+        },
+        {
+          "id": "LIB-DOCS",
+          "state": "grace",
+          "detail": "no documentation build in CI",
+          "deadline": "2027-03-14",
+          "blocked_by": []
+        },
+        {
+          "id": "LIB-BINARIES",
+          "state": "n/a",
+          "detail": "no compiled code",
+          "deadline": null,
+          "blocked_by": []
+        },
+        {
+          "id": "LIB-DOWNSTREAM",
+          "state": "unknown",
+          "detail": "manual check",
+          "deadline": null,
+          "blocked_by": []
+        }
+      ]
+    }
+  ]
+}
