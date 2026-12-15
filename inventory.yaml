@@ -1,0 +1,231 @@
+# Projects graded against openZIM standards, see standards/README.md
+#
+# repos.<repo>:
+#   tier:        focus | best-effort | dormant (see standards/README.md#maintenance-tiers);
+#                archived repositories are detected from GitHub, never declared here
+#   tier_reason: why this tier, mandatory for dormant
+#   tier_since:  when this tier was decided or, for past decisions, when the repository
+#                effectively entered it (with the evidence in a comment)
+#   released:    false for software deployed without releases (default: true)
+#   components.<component>:
+#     tier:      optional override of the repository tier
+#     exemptions: {<requirement id>: why it does not apply to this component}
+#   profile: scraper | library | platform
+#   stacks:  subset of [python, node, frontend, docker]
+#   path:    folder of the component in the repository (default: repository root)
+#   depends_on: in-scope libraries the component directly depends on (runtime or build);
+#               used to report components as "blocked", see standards/README.md
+
+repos:
+  # --- Scrapers ---------------------------------------------------------------
+  mwoffliner:
+    tier: focus
+    tier_since: 2026-12-14
+    components:
+      mwoffliner: {profile: scraper, stacks: [node, docker], depends_on: [node-libzim]}
+  zimit:
+    tier: focus
+    tier_since: 2026-12-14
+    components:
+      zimit: {profile: scraper, stacks: [python, docker], depends_on: [python-storagelib, hatch-openzim]}
+  warc2zim:
+    tier: focus
+    tier_since: 2026-12-14
+    components:
+      warc2zim:
+        profile: scraper
+        stacks: [python, docker]
+        depends_on: [python-scraperlib, hatch-openzim]
+        exemptions:
+          SCR-OFFLINER-DEF: run through zimit, not directly by Zimfarm
+          SCR-OUTPUT: run through zimit, not directly by Zimfarm
+          SCR-PROGRESS: run through zimit, not directly by Zimfarm
+  youtube:
+    tier: best-effort
+    tier_since: 2026-12-14
+    components:
+      youtube: {profile: scraper, stacks: [python, frontend, docker], depends_on: [python-scraperlib, python-storagelib, hatch-openzim]}
+  ted:
+    tier: best-effort
+    tier_since: 2026-12-14
+    components:
+      ted: {profile: scraper, stacks: [python, frontend, docker], depends_on: [python-scraperlib, python-storagelib, hatch-openzim]}
+  sotoki:
+    tier: best-effort
+    tier_since: 2026-12-14
+    components:
+      sotoki: {profile: scraper, stacks: [python, docker], depends_on: [python-scraperlib, python-storagelib, hatch-openzim]}
+  phet:
+    tier: best-effort
+    tier_since: 2026-12-14
+    components:
+      phet: {profile: scraper, stacks: [node, docker], depends_on: [node-libzim]}
+  freecodecamp:
+    tier: best-effort
+    tier_since: 2026-12-14
+    components:
+      freecodecamp: {profile: scraper, stacks: [python, frontend, docker], depends_on: [python-scraperlib, hatch-openzim]}
+  ifixit:
+    tier: best-effort
+    tier_since: 2026-12-14
+    components:
+      ifixit: {profile: scraper, stacks: [python, docker], depends_on: [python-scraperlib, python-storagelib]}
+  devdocs:
+    tier: best-effort
+    tier_since: 2026-12-14
+    components:
+      devdocs: {profile: scraper, stacks: [python, frontend, docker], depends_on: [python-scraperlib, hatch-openzim]}
+  kolibri:
+    tier: dormant
+    tier_reason: not working anymore, no real interest of the partner at the moment
+    tier_since: 2024-03  # last release 1.2.1 (2024-02-29), only org-wide changes since
+    components:
+      kolibri: {profile: scraper, stacks: [python, frontend, docker], depends_on: [python-scraperlib, python-storagelib, hatch-openzim]}
+  mindtouch:
+    tier: best-effort
+    tier_since: 2026-12-14
+    components:
+      mindtouch: {profile: scraper, stacks: [python, frontend, docker], depends_on: [python-scraperlib, python-storagelib, hatch-openzim]}
+  nautilus:
+    tier: best-effort
+    tier_since: 2026-12-14
+    components:
+      nautilus: {profile: scraper, stacks: [python, docker], depends_on: [python-scraperlib, hatch-openzim]}
+  openedx:
+    tier: dormant
+    tier_reason: too broken, too fast moving, no real interest of any partner
+    tier_since: 2023-08  # README warning about openzim/openedx#175 (2023-08-31), only org-wide changes since
+    components:
+      openedx: {profile: scraper, stacks: [python, docker], depends_on: [python-scraperlib, python-storagelib]}
+  wikihow:
+    tier: dormant
+    tier_reason: we are not permitted to run this scraper anymore
+    tier_since: 2024-03  # last release 1.2.3 (2024-02-19), only org-wide changes since; see openzim/wikihow#169
+    components:
+      wikihow: {profile: scraper, stacks: [python, docker], depends_on: [python-scraperlib, python-storagelib]}
+  papers:
+    tier: focus
+    tier_since: 2026-12-14
+    components:
+      papers: {profile: scraper, stacks: [python, frontend, docker], depends_on: [python-scraperlib, python-storagelib, hatch-openzim]}
+  maps:
+    tier: focus
+    tier_since: 2026-12-14
+    components:
+      maps: {profile: scraper, stacks: [python, frontend, docker], depends_on: [python-scraperlib, python-libzim, hatch-openzim]}
+  lilote:
+    tier: dormant
+    tier_reason: one-shot ZIM builder for a single Lilote dataset  # TODO: confirm
+    tier_since: 2023-03  # last commit (2023-03-15), never released
+    components:
+      lilote: {profile: scraper, stacks: [python], depends_on: [python-scraperlib]}
+  zimwright:
+    tier: focus
+    tier_since: 2026-12-14
+    components:
+      zimwright: {profile: scraper, stacks: [python, docker], depends_on: [python-scraperlib, hatch-openzim]}
+
+  # --- Libraries --------------------------------------------------------------
+  python-scraperlib:
+    tier: focus
+    tier_since: 2026-12-14
+    components:
+      python-scraperlib: {profile: library, stacks: [python], depends_on: [python-libzim, hatch-openzim]}
+  python-libzim:
+    tier: focus
+    tier_since: 2026-12-14
+    components:
+      python-libzim:
+        profile: library
+        stacks: [python]
+        exemptions:
+          PY-PACKAGING: compiled extension (Cython) built with setuptools, needs setup.py
+  python-storagelib:
+    tier: focus
+    tier_since: 2026-12-14
+    components:
+      python-storagelib: {profile: library, stacks: [python], depends_on: [hatch-openzim]}
+  hatch-openzim:
+    tier: focus
+    tier_since: 2026-12-14
+    components:
+      hatch-openzim: {profile: library, stacks: [python]}
+  node-libzim:
+    tier: focus
+    tier_since: 2026-12-14
+    components:
+      node-libzim: {profile: library, stacks: [node]}
+
+  # --- Platform ---------------------------------------------------------------
+  zimfarm:
+    tier: focus
+    released: false
+    tier_since: 2026-12-14
+    components:
+      backend-api: {profile: platform, stacks: [python, docker], path: backend, depends_on: [python-scraperlib, python-storagelib]}
+      backend-background-tasks: {profile: platform, stacks: [python, docker], path: backend, depends_on: [python-scraperlib, python-storagelib]}
+      frontend-ui: {profile: platform, stacks: [frontend, docker], path: frontend-ui}
+      worker-manager: {profile: platform, stacks: [python, docker], path: worker, depends_on: [python-libzim, python-storagelib]}
+      worker-task: {profile: platform, stacks: [python, docker], path: worker, depends_on: [python-libzim, python-storagelib]}
+      uploader: {profile: platform, stacks: [python, docker], path: uploader, depends_on: [python-storagelib]}
+      receiver: {profile: platform, stacks: [python, docker], path: receiver}
+      relay: {profile: platform, stacks: [python, docker], path: relay}
+      dnscache: {profile: platform, stacks: [docker], path: dnscache}
+      watcher: {profile: platform, stacks: [python, docker], path: watcher, depends_on: [python-storagelib]}
+      healthcheck: {profile: platform, stacks: [python, docker], path: healthcheck}
+      monitor-parent: {profile: platform, stacks: [docker], path: monitor/parent}
+      monitor-child: {profile: platform, stacks: [docker], path: monitor/child}
+      recipesauto: {profile: platform, stacks: [python], path: recipesauto, depends_on: [hatch-openzim]}
+  cms:
+    tier: focus
+    released: false
+    tier_since: 2026-12-14
+    components:
+      backend-api: {profile: platform, stacks: [python, docker], path: backend, depends_on: [python-storagelib]}
+      backend-mill: {profile: platform, stacks: [python, docker], path: backend, depends_on: [python-storagelib]}
+      backend-shuttle: {profile: platform, stacks: [python, docker], path: backend, depends_on: [python-storagelib]}
+      frontend: {profile: platform, stacks: [frontend, docker], path: frontend}
+      healthcheck: {profile: platform, stacks: [python, docker], path: healthcheck}
+      popularity-calculation-script: {profile: platform, stacks: [python], path: scripts/popularity-calculation-script}
+      reconciliation-script: {profile: platform, stacks: [python], path: scripts/reconciliation-script}
+  zimit-frontend:
+    tier: focus
+    released: false
+    tier_since: 2026-12-14
+    components:
+      api: {profile: platform, stacks: [python, docker], path: api, depends_on: [hatch-openzim]}
+      ui: {profile: platform, stacks: [frontend, docker], path: ui}
+  nautilus-webui:
+    tier: best-effort
+    released: false
+    tier_since: 2026-12-14
+    components:
+      backend: {profile: platform, stacks: [python, docker], path: backend, depends_on: [python-scraperlib, python-storagelib, hatch-openzim]}
+      frontend: {profile: platform, stacks: [frontend, docker], path: frontend}
+  content-classification-system:
+    tier: focus
+    released: false
+    tier_since: 2026-12-14
+    components:
+      categories-site: {profile: platform, stacks: [python, docker], path: categories}
+      zim-taxonomy: {profile: platform, stacks: [python], path: zim-taxonomy}
+
+# Reference implementations: not graded, they show how to comply
+reference:
+  _python-bootstrap: Python projects layout, tooling and CI
+  overview: reusable workflows (Docker publication, Zimfarm offliner definition update)
+
+# openzim repositories deliberately not graded
+out_of_scope:
+  libzim: not maintained by the openZIM scrapers/platform team
+  javascript-libzim: not maintained by the openZIM scrapers/platform team
+  pywikiapi: not maintained by the openZIM scrapers/platform team
+  zim-tools: not maintained by the openZIM scrapers/platform team
+  wp1: not maintained by the openZIM scrapers/platform team
+  wp1_selection_tools: not maintained by the openZIM scrapers/platform team
+  wombat: fork of an upstream library
+  xapian-meson: packaging of an upstream library
+  zim-requests: issue tracker only
+  dwds: issue tracker only
+  .github: organization settings
+  docker-publish-action: superseded by the reusable docker-publish workflow of this repository
