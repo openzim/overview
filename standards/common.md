@@ -13,7 +13,7 @@ See [README.md](README.md) for the meaning of each field.
 - **Scope**: repo
 - **Check**: automated (`LICENSE` file present, recognized by GitHub)
 - **History**:
-  - 2026-12-14: introduced
+  - 2023-06-22: long-standing practice (no recorded decision, dated as _python-bootstrap, openzim/overview#16)
 
 The repository has a `LICENSE` file with an OSI-approved license (GPL-3.0 for most openZIM projects).
 
@@ -24,7 +24,7 @@ The repository has a `LICENSE` file with an OSI-approved license (GPL-3.0 for mo
 - **Scope**: repo
 - **Check**: manual
 - **History**:
-  - 2026-12-14: introduced
+  - 2023-06-22: long-standing practice (no recorded decision, dated as _python-bootstrap, openzim/overview#16)
 
 `README.md` explains what the project does, how to use it (with Docker when an image
 is published) and links to `CONTRIBUTING.md`.
@@ -64,7 +64,7 @@ use GitHub issue types instead of labels.
 - **Scope**: repo
 - **Check**: automated (`CHANGELOG.md` present, [Keep a Changelog](https://keepachangelog.com/) format, `## [Unreleased]` section)
 - **History**:
-  - 2026-12-14: introduced
+  - 2023-06-22: introduced in _python-bootstrap, openzim/overview#16 (as an org convention: openzim/overview#25)
 
 `CHANGELOG.md` follows the Keep a Changelog format, with an `## [Unreleased]` section
 updated in every PR bringing a user-visible change.
@@ -76,7 +76,7 @@ updated in every PR bringing a user-visible change.
 - **Scope**: repo
 - **Check**: automated (latest GitHub release tag is `vX.Y.Z` and matches a CHANGELOG section)
 - **History**:
-  - 2026-12-14: introduced
+  - 2023-06-22: introduced in _python-bootstrap, openzim/overview#16
 
 Versions follow [semantic versioning](https://semver.org/). Each release is a GitHub
 release with tag `vX.Y.Z` and the CHANGELOG content of this version. Publication
@@ -107,7 +107,7 @@ Its last step is to open the issue of the following release.
 - **Scope**: repo
 - **Check**: automated (a workflow runs linters, formatters and type checkers on pull requests and on `main`)
 - **History**:
-  - 2026-12-14: introduced
+  - 2023-06-22: introduced in _python-bootstrap, openzim/overview#16
 
 Tools depend on the stack, see [stack-python.md](stack-python.md#py-tooling-standard-tooling)
 and [stack-node.md](stack-node.md#node-tooling-standard-tooling).
@@ -119,7 +119,7 @@ and [stack-node.md](stack-node.md#node-tooling-standard-tooling).
 - **Scope**: repo
 - **Check**: automated (a workflow runs tests on pull requests and on `main`, and is green on `main`)
 - **History**:
-  - 2026-12-14: introduced
+  - 2023-06-22: introduced in _python-bootstrap, openzim/overview#16
 
 ### COM-COVERAGE: Coverage reporting
 
@@ -128,7 +128,7 @@ and [stack-node.md](stack-node.md#node-tooling-standard-tooling).
 - **Scope**: repo
 - **Check**: automated (coverage uploaded to Codecov by the tests workflow)
 - **History**:
-  - 2026-12-14: introduced
+  - 2023-06-22: introduced in _python-bootstrap, openzim/overview#16
 
 ### COM-PRE-COMMIT: pre-commit hooks
 
@@ -137,7 +137,7 @@ and [stack-node.md](stack-node.md#node-tooling-standard-tooling).
 - **Scope**: repo
 - **Check**: automated (`.pre-commit-config.yaml` present, tool versions identical to those used by CI)
 - **History**:
-  - 2026-12-14: introduced
+  - 2023-06-22: introduced in _python-bootstrap, openzim/overview#16
 
 **Why**: contributors get the same feedback locally as from CI, before pushing.
 

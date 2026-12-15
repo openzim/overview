@@ -86,7 +86,8 @@ so that overviews, issues and PRs can reference it.
 - **Check**: automated (`requires-python` in `pyproject.toml`)
 - **History**:
   - 2027-10-xx: target Python 3.16, openzim/overview#NN
-  - 2026-12-14: introduced (target Python 3.15), openzim/overview#NN
+  - 2026-10-09: target Python 3.15
+  - 2022-12-21: introduced, openzim/overview#13
 
 Applications (`scraper`, `platform`): support exactly one Python version,
 the latest stable CPython (see [targets.yaml](targets.yaml)).
