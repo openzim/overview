@@ -45,7 +45,7 @@
       "depends_on": [
         "python-storagelib"
       ],
-      "grade": "A",
+      "grade": "E",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -77,16 +77,16 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "grace",
+          "state": "late",
           "detail": "no CHANGELOG.md",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "grace",
+          "state": "late",
           "detail": "no GitHub release",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -182,9 +182,9 @@
         },
         {
           "id": "PY-PACKAGING",
-          "state": "grace",
+          "state": "late",
           "detail": "no hatch-openzim",
-          "deadline": "2027-06-14",
+          "deadline": "2024-08-05",
           "blocked_by": []
         },
         {
@@ -313,7 +313,7 @@
       "depends_on": [
         "python-storagelib"
       ],
-      "grade": "A",
+      "grade": "E",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -345,16 +345,16 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "grace",
+          "state": "late",
           "detail": "no CHANGELOG.md",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "grace",
+          "state": "late",
           "detail": "no GitHub release",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -450,9 +450,9 @@
         },
         {
           "id": "PY-PACKAGING",
-          "state": "grace",
+          "state": "late",
           "detail": "no hatch-openzim",
-          "deadline": "2027-06-14",
+          "deadline": "2024-08-05",
           "blocked_by": []
         },
         {
@@ -581,7 +581,7 @@
       "depends_on": [
         "python-storagelib"
       ],
-      "grade": "A",
+      "grade": "E",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -613,16 +613,16 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "grace",
+          "state": "late",
           "detail": "no CHANGELOG.md",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "grace",
+          "state": "late",
           "detail": "no GitHub release",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -718,9 +718,9 @@
         },
         {
           "id": "PY-PACKAGING",
-          "state": "grace",
+          "state": "late",
           "detail": "no hatch-openzim",
-          "deadline": "2027-06-14",
+          "deadline": "2024-08-05",
           "blocked_by": []
         },
         {
@@ -847,7 +847,7 @@
         "docker"
       ],
       "depends_on": [],
-      "grade": "A",
+      "grade": "D",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -879,16 +879,16 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "grace",
+          "state": "late",
           "detail": "no CHANGELOG.md",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "grace",
+          "state": "late",
           "detail": "no GitHub release",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -1106,7 +1106,7 @@
         "docker"
       ],
       "depends_on": [],
-      "grade": "A",
+      "grade": "E",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -1138,16 +1138,16 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "grace",
+          "state": "late",
           "detail": "no CHANGELOG.md",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "grace",
+          "state": "late",
           "detail": "no GitHub release",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -1243,9 +1243,9 @@
         },
         {
           "id": "PY-PACKAGING",
-          "state": "grace",
+          "state": "late",
           "detail": "no hatch-openzim",
-          "deadline": "2027-06-14",
+          "deadline": "2024-08-05",
           "blocked_by": []
         },
         {
@@ -1371,7 +1371,7 @@
         "python"
       ],
       "depends_on": [],
-      "grade": "A",
+      "grade": "E",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -1403,16 +1403,16 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "grace",
+          "state": "late",
           "detail": "no CHANGELOG.md",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "grace",
+          "state": "late",
           "detail": "no GitHub release",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -1508,23 +1508,23 @@
         },
         {
           "id": "PY-PACKAGING",
-          "state": "grace",
+          "state": "late",
           "detail": "no pyproject.toml, requirements.txt",
-          "deadline": "2027-06-14",
+          "deadline": "2024-08-05",
           "blocked_by": []
         },
         {
           "id": "PY-TOOLING",
-          "state": "grace",
+          "state": "late",
           "detail": "no pyproject.toml",
-          "deadline": "2027-06-14",
+          "deadline": "2026-11-05",
           "blocked_by": []
         },
         {
           "id": "PY-DEPS-PINNING",
-          "state": "grace",
+          "state": "late",
           "detail": "pandas not pinned, requests not pinned, pytest not pinned",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -1594,7 +1594,7 @@
         "python"
       ],
       "depends_on": [],
-      "grade": "A",
+      "grade": "E",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -1626,16 +1626,16 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "grace",
+          "state": "late",
           "detail": "no CHANGELOG.md",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "grace",
+          "state": "late",
           "detail": "no GitHub release",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -1731,16 +1731,16 @@
         },
         {
           "id": "PY-PACKAGING",
-          "state": "grace",
+          "state": "late",
           "detail": "no pyproject.toml",
-          "deadline": "2027-06-14",
+          "deadline": "2024-08-05",
           "blocked_by": []
         },
         {
           "id": "PY-TOOLING",
-          "state": "grace",
+          "state": "late",
           "detail": "no pyproject.toml",
-          "deadline": "2027-06-14",
+          "deadline": "2026-11-05",
           "blocked_by": []
         },
         {
@@ -1818,7 +1818,7 @@
         "docker"
       ],
       "depends_on": [],
-      "grade": "A",
+      "grade": "E",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -1850,16 +1850,16 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "grace",
+          "state": "late",
           "detail": "no CHANGELOG.md",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "grace",
+          "state": "late",
           "detail": "no GitHub release",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -1871,9 +1871,9 @@
         },
         {
           "id": "COM-CI-QA",
-          "state": "grace",
+          "state": "late",
           "detail": "no QA workflow on pull requests",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -1885,16 +1885,16 @@
         },
         {
           "id": "COM-COVERAGE",
-          "state": "grace",
+          "state": "late",
           "detail": "no Codecov upload",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-PRE-COMMIT",
-          "state": "grace",
+          "state": "late",
           "detail": "no .pre-commit-config.yaml",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -1950,21 +1950,21 @@
           "id": "PY-LATEST",
           "state": "grace",
           "detail": "3.13 (Dockerfile) instead of only 3.15",
-          "deadline": "2027-06-14",
+          "deadline": "2027-04-09",
           "blocked_by": []
         },
         {
           "id": "PY-PACKAGING",
-          "state": "grace",
+          "state": "late",
           "detail": "no pyproject.toml",
-          "deadline": "2027-06-14",
+          "deadline": "2024-08-05",
           "blocked_by": []
         },
         {
           "id": "PY-TOOLING",
-          "state": "grace",
+          "state": "late",
           "detail": "no pyproject.toml",
-          "deadline": "2027-06-14",
+          "deadline": "2026-11-05",
           "blocked_by": []
         },
         {
@@ -2083,7 +2083,7 @@
         "python"
       ],
       "depends_on": [],
-      "grade": "A",
+      "grade": "E",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -2115,16 +2115,16 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "grace",
+          "state": "late",
           "detail": "no CHANGELOG.md",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "grace",
+          "state": "late",
           "detail": "no GitHub release",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -2136,9 +2136,9 @@
         },
         {
           "id": "COM-CI-QA",
-          "state": "grace",
+          "state": "late",
           "detail": "no QA workflow on pull requests",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -2150,16 +2150,16 @@
         },
         {
           "id": "COM-COVERAGE",
-          "state": "grace",
+          "state": "late",
           "detail": "no Codecov upload",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-PRE-COMMIT",
-          "state": "grace",
+          "state": "late",
           "detail": "no .pre-commit-config.yaml",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -2215,21 +2215,21 @@
           "id": "PY-LATEST",
           "state": "grace",
           "detail": "3.13 (Dockerfile) instead of only 3.15",
-          "deadline": "2027-06-14",
+          "deadline": "2027-04-09",
           "blocked_by": []
         },
         {
           "id": "PY-PACKAGING",
-          "state": "grace",
+          "state": "late",
           "detail": "no pyproject.toml",
-          "deadline": "2027-06-14",
+          "deadline": "2024-08-05",
           "blocked_by": []
         },
         {
           "id": "PY-TOOLING",
-          "state": "grace",
+          "state": "late",
           "detail": "no pyproject.toml",
-          "deadline": "2027-06-14",
+          "deadline": "2026-11-05",
           "blocked_by": []
         },
         {
@@ -2343,16 +2343,16 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "grace",
+          "state": "late",
           "detail": "no CHANGELOG.md",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "grace",
+          "state": "late",
           "detail": "no GitHub release",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -2443,23 +2443,23 @@
           "id": "PY-LATEST",
           "state": "blocked",
           "detail": "requires-python >=3.11, 3.11 (Dockerfile) instead of only 3.15",
-          "deadline": "2027-06-14",
+          "deadline": "2027-04-09",
           "blocked_by": [
             "python-scraperlib"
           ]
         },
         {
           "id": "PY-PACKAGING",
-          "state": "grace",
+          "state": "late",
           "detail": "no src/<package>/__about__.py",
-          "deadline": "2027-06-14",
+          "deadline": "2024-08-05",
           "blocked_by": []
         },
         {
           "id": "PY-TOOLING",
-          "state": "grace",
+          "state": "late",
           "detail": "missing hatch env qa",
-          "deadline": "2027-06-14",
+          "deadline": "2026-11-05",
           "blocked_by": []
         },
         {
@@ -2611,16 +2611,16 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "grace",
+          "state": "late",
           "detail": "no CHANGELOG.md",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "grace",
+          "state": "late",
           "detail": "no GitHub release",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -2841,7 +2841,7 @@
         "python-scraperlib",
         "python-storagelib"
       ],
-      "grade": "A",
+      "grade": "E",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -2873,16 +2873,16 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "grace",
+          "state": "late",
           "detail": "no CHANGELOG.md",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "grace",
+          "state": "late",
           "detail": "no GitHub release",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -2973,16 +2973,16 @@
           "id": "PY-LATEST",
           "state": "blocked",
           "detail": "requires-python 3.13, 3.13 (Dockerfile), 3.13 (monitor-QA.yml), 3.13 (watcher-QA.yml) instead of only 3.15",
-          "deadline": "2027-06-14",
+          "deadline": "2027-04-09",
           "blocked_by": [
             "python-scraperlib"
           ]
         },
         {
           "id": "PY-PACKAGING",
-          "state": "grace",
+          "state": "late",
           "detail": "no hatch-openzim",
-          "deadline": "2027-06-14",
+          "deadline": "2024-08-05",
           "blocked_by": []
         },
         {
@@ -3112,7 +3112,7 @@
         "python-scraperlib",
         "python-storagelib"
       ],
-      "grade": "A",
+      "grade": "E",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -3144,16 +3144,16 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "grace",
+          "state": "late",
           "detail": "no CHANGELOG.md",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "grace",
+          "state": "late",
           "detail": "no GitHub release",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -3244,16 +3244,16 @@
           "id": "PY-LATEST",
           "state": "blocked",
           "detail": "requires-python 3.13, 3.13 (Dockerfile), 3.13 (monitor-QA.yml), 3.13 (watcher-QA.yml) instead of only 3.15",
-          "deadline": "2027-06-14",
+          "deadline": "2027-04-09",
           "blocked_by": [
             "python-scraperlib"
           ]
         },
         {
           "id": "PY-PACKAGING",
-          "state": "grace",
+          "state": "late",
           "detail": "no hatch-openzim",
-          "deadline": "2027-06-14",
+          "deadline": "2024-08-05",
           "blocked_by": []
         },
         {
@@ -3379,7 +3379,7 @@
         "docker"
       ],
       "depends_on": [],
-      "grade": "A",
+      "grade": "D",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -3411,16 +3411,16 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "grace",
+          "state": "late",
           "detail": "no CHANGELOG.md",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "grace",
+          "state": "late",
           "detail": "no GitHub release",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -3603,7 +3603,7 @@
         "docker"
       ],
       "depends_on": [],
-      "grade": "A",
+      "grade": "D",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -3635,16 +3635,16 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "grace",
+          "state": "late",
           "detail": "no CHANGELOG.md",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "grace",
+          "state": "late",
           "detail": "no GitHub release",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -3862,7 +3862,7 @@
         "docker"
       ],
       "depends_on": [],
-      "grade": "A",
+      "grade": "E",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -3894,16 +3894,16 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "grace",
+          "state": "late",
           "detail": "no CHANGELOG.md",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "grace",
+          "state": "late",
           "detail": "no GitHub release",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -3994,14 +3994,14 @@
           "id": "PY-LATEST",
           "state": "grace",
           "detail": "requires-python 3.13, 3.13 (Dockerfile), 3.13 (monitor-QA.yml), 3.13 (watcher-QA.yml) instead of only 3.15",
-          "deadline": "2027-06-14",
+          "deadline": "2027-04-09",
           "blocked_by": []
         },
         {
           "id": "PY-PACKAGING",
-          "state": "grace",
+          "state": "late",
           "detail": "no hatch-openzim",
-          "deadline": "2027-06-14",
+          "deadline": "2024-08-05",
           "blocked_by": []
         },
         {
@@ -4127,7 +4127,7 @@
         "docker"
       ],
       "depends_on": [],
-      "grade": "A",
+      "grade": "D",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -4159,16 +4159,16 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "grace",
+          "state": "late",
           "detail": "no CHANGELOG.md",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "grace",
+          "state": "late",
           "detail": "no GitHub release",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -4350,7 +4350,7 @@
         "docker"
       ],
       "depends_on": [],
-      "grade": "A",
+      "grade": "D",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -4382,16 +4382,16 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "grace",
+          "state": "late",
           "detail": "no CHANGELOG.md",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "grace",
+          "state": "late",
           "detail": "no GitHub release",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -4574,7 +4574,7 @@
         "docker"
       ],
       "depends_on": [],
-      "grade": "A",
+      "grade": "E",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -4606,16 +4606,16 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "grace",
+          "state": "late",
           "detail": "no CHANGELOG.md",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "grace",
+          "state": "late",
           "detail": "no GitHub release",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -4706,21 +4706,21 @@
           "id": "PY-LATEST",
           "state": "grace",
           "detail": "3.13 (Dockerfile), 3.13 (monitor-QA.yml), 3.13 (watcher-QA.yml) instead of only 3.15",
-          "deadline": "2027-06-14",
+          "deadline": "2027-04-09",
           "blocked_by": []
         },
         {
           "id": "PY-PACKAGING",
-          "state": "grace",
+          "state": "late",
           "detail": "no pyproject.toml, requirements.txt",
-          "deadline": "2027-06-14",
+          "deadline": "2024-08-05",
           "blocked_by": []
         },
         {
           "id": "PY-TOOLING",
-          "state": "grace",
+          "state": "late",
           "detail": "no pyproject.toml",
-          "deadline": "2027-06-14",
+          "deadline": "2026-11-05",
           "blocked_by": []
         },
         {
@@ -4841,7 +4841,7 @@
       "depends_on": [
         "hatch-openzim"
       ],
-      "grade": "A",
+      "grade": "D",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -4873,16 +4873,16 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "grace",
+          "state": "late",
           "detail": "no CHANGELOG.md",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "grace",
+          "state": "late",
           "detail": "no GitHub release",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -4973,7 +4973,7 @@
           "id": "PY-LATEST",
           "state": "grace",
           "detail": "requires-python 3.12, 3.13 (monitor-QA.yml), 3.13 (watcher-QA.yml) instead of only 3.15",
-          "deadline": "2027-06-14",
+          "deadline": "2027-04-09",
           "blocked_by": []
         },
         {
@@ -5065,7 +5065,7 @@
         "docker"
       ],
       "depends_on": [],
-      "grade": "A",
+      "grade": "E",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -5097,16 +5097,16 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "grace",
+          "state": "late",
           "detail": "no CHANGELOG.md",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "grace",
+          "state": "late",
           "detail": "no GitHub release",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -5188,37 +5188,37 @@
         },
         {
           "id": "PY-SUPPORTED",
-          "state": "grace",
+          "state": "late",
           "detail": "end-of-life: 3.8 (Dockerfile)",
-          "deadline": "2027-06-14",
+          "deadline": "2023-06-21",
           "blocked_by": []
         },
         {
           "id": "PY-LATEST",
           "state": "grace",
           "detail": "3.8 (Dockerfile), 3.13 (monitor-QA.yml), 3.13 (watcher-QA.yml) instead of only 3.15",
-          "deadline": "2027-06-14",
+          "deadline": "2027-04-09",
           "blocked_by": []
         },
         {
           "id": "PY-PACKAGING",
-          "state": "grace",
+          "state": "late",
           "detail": "no pyproject.toml, requirements.txt",
-          "deadline": "2027-06-14",
+          "deadline": "2024-08-05",
           "blocked_by": []
         },
         {
           "id": "PY-TOOLING",
-          "state": "grace",
+          "state": "late",
           "detail": "no pyproject.toml",
-          "deadline": "2027-06-14",
+          "deadline": "2026-11-05",
           "blocked_by": []
         },
         {
           "id": "PY-DEPS-PINNING",
-          "state": "grace",
+          "state": "late",
           "detail": "zmq not pinned",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -5333,7 +5333,7 @@
       "depends_on": [
         "python-storagelib"
       ],
-      "grade": "A",
+      "grade": "E",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -5365,16 +5365,16 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "grace",
+          "state": "late",
           "detail": "no CHANGELOG.md",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "grace",
+          "state": "late",
           "detail": "no GitHub release",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -5465,21 +5465,21 @@
           "id": "PY-LATEST",
           "state": "grace",
           "detail": "3.13 (Dockerfile), 3.13 (monitor-QA.yml), 3.13 (watcher-QA.yml) instead of only 3.15",
-          "deadline": "2027-06-14",
+          "deadline": "2027-04-09",
           "blocked_by": []
         },
         {
           "id": "PY-PACKAGING",
-          "state": "grace",
+          "state": "late",
           "detail": "no pyproject.toml, setup.py, requirements.txt",
-          "deadline": "2027-06-14",
+          "deadline": "2024-08-05",
           "blocked_by": []
         },
         {
           "id": "PY-TOOLING",
-          "state": "grace",
+          "state": "late",
           "detail": "no pyproject.toml",
-          "deadline": "2027-06-14",
+          "deadline": "2026-11-05",
           "blocked_by": []
         },
         {
@@ -5601,7 +5601,7 @@
       "depends_on": [
         "python-storagelib"
       ],
-      "grade": "A",
+      "grade": "E",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -5633,16 +5633,16 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "grace",
+          "state": "late",
           "detail": "no CHANGELOG.md",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "grace",
+          "state": "late",
           "detail": "no GitHub release",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -5733,21 +5733,21 @@
           "id": "PY-LATEST",
           "state": "grace",
           "detail": "3.13 (Dockerfile), 3.13 (monitor-QA.yml), 3.13 (watcher-QA.yml) instead of only 3.15",
-          "deadline": "2027-06-14",
+          "deadline": "2027-04-09",
           "blocked_by": []
         },
         {
           "id": "PY-PACKAGING",
-          "state": "grace",
+          "state": "late",
           "detail": "no pyproject.toml, requirements.txt",
-          "deadline": "2027-06-14",
+          "deadline": "2024-08-05",
           "blocked_by": []
         },
         {
           "id": "PY-TOOLING",
-          "state": "grace",
+          "state": "late",
           "detail": "no pyproject.toml",
-          "deadline": "2027-06-14",
+          "deadline": "2026-11-05",
           "blocked_by": []
         },
         {
@@ -5870,7 +5870,7 @@
         "python-libzim",
         "python-storagelib"
       ],
-      "grade": "A",
+      "grade": "E",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -5902,16 +5902,16 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "grace",
+          "state": "late",
           "detail": "no CHANGELOG.md",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "grace",
+          "state": "late",
           "detail": "no GitHub release",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -6002,14 +6002,14 @@
           "id": "PY-LATEST",
           "state": "grace",
           "detail": "requires-python 3.13, 3.13 (Dockerfile), 3.13 (monitor-QA.yml), 3.13 (watcher-QA.yml) instead of only 3.15",
-          "deadline": "2027-06-14",
+          "deadline": "2027-04-09",
           "blocked_by": []
         },
         {
           "id": "PY-PACKAGING",
-          "state": "grace",
+          "state": "late",
           "detail": "no hatch-openzim",
-          "deadline": "2027-06-14",
+          "deadline": "2024-08-05",
           "blocked_by": []
         },
         {
@@ -6139,7 +6139,7 @@
         "python-libzim",
         "python-storagelib"
       ],
-      "grade": "A",
+      "grade": "E",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -6171,16 +6171,16 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "grace",
+          "state": "late",
           "detail": "no CHANGELOG.md",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "grace",
+          "state": "late",
           "detail": "no GitHub release",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -6271,14 +6271,14 @@
           "id": "PY-LATEST",
           "state": "grace",
           "detail": "requires-python 3.13, 3.13 (Dockerfile), 3.13 (monitor-QA.yml), 3.13 (watcher-QA.yml) instead of only 3.15",
-          "deadline": "2027-06-14",
+          "deadline": "2027-04-09",
           "blocked_by": []
         },
         {
           "id": "PY-PACKAGING",
-          "state": "grace",
+          "state": "late",
           "detail": "no hatch-openzim",
-          "deadline": "2027-06-14",
+          "deadline": "2024-08-05",
           "blocked_by": []
         },
         {
@@ -6407,7 +6407,7 @@
       "depends_on": [
         "hatch-openzim"
       ],
-      "grade": "A",
+      "grade": "E",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -6439,16 +6439,16 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "grace",
+          "state": "late",
           "detail": "no CHANGELOG.md",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "grace",
+          "state": "late",
           "detail": "no GitHub release",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -6539,7 +6539,7 @@
           "id": "PY-LATEST",
           "state": "grace",
           "detail": "requires-python 3.12, 3.12 (Dockerfile), 3.12 (hatch env) instead of only 3.15",
-          "deadline": "2027-06-14",
+          "deadline": "2027-04-09",
           "blocked_by": []
         },
         {
@@ -6551,9 +6551,9 @@
         },
         {
           "id": "PY-TOOLING",
-          "state": "grace",
+          "state": "late",
           "detail": "missing hatch env qa",
-          "deadline": "2027-06-14",
+          "deadline": "2026-11-05",
           "blocked_by": []
         },
         {
@@ -6673,7 +6673,7 @@
         "docker"
       ],
       "depends_on": [],
-      "grade": "A",
+      "grade": "D",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -6705,16 +6705,16 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "grace",
+          "state": "late",
           "detail": "no CHANGELOG.md",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "grace",
+          "state": "late",
           "detail": "no GitHub release",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {

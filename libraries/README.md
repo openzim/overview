@@ -11,10 +11,10 @@ Legend: ✅ pass · ⏳ grace · 🔒 blocked · ❌ late · ❔ unknown · ➖ 
 | Component | Grade | MUST ❌ | ✅ | ⏳ | 🔒 | ❌ | ❔ |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | [hatch-openzim](#hatch-openzim) | **A** | 0 | 17 | 4 | 0 | 0 | 5 |
-| [node-libzim](#node-libzim) | **A** | 0 | 10 | 9 | 0 | 0 | 6 |
-| [python-libzim](#python-libzim) | **A** | 0 | 18 | 5 | 0 | 0 | 4 |
-| [python-scraperlib](#python-scraperlib) | **A** | 0 | 18 | 5 | 0 | 0 | 4 |
-| [python-storagelib](#python-storagelib) | **A** | 0 | 15 | 7 | 0 | 0 | 4 |
+| [node-libzim](#node-libzim) | **D** | 2 | 10 | 6 | 0 | 3 | 6 |
+| [python-scraperlib](#python-scraperlib) | **D** | 1 | 18 | 4 | 0 | 1 | 4 |
+| [python-storagelib](#python-storagelib) | **D** | 2 | 15 | 4 | 0 | 3 | 4 |
+| [python-libzim](#python-libzim) | **E** | 3 | 18 | 2 | 0 | 3 | 4 |
 
 ## Waiting on libraries
 
@@ -36,13 +36,13 @@ Requirements on which components are 🔒 blocked by a library are listed in eac
 | [COM-README](../standards/common.md#com-readme-readme) | MUST | 0 | 0 | 0 | 0 | 5 |  |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | 1 | 4 | 0 | 0 | 0 |  |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | 0 | 0 | 0 | 0 | 5 |  |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | 4 | 1 | 0 | 0 | 0 |  |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | 4 | 1 | 0 | 0 | 0 |  |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | 4 | 0 | 0 | 1 | 0 | node-libzim |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | 4 | 0 | 0 | 1 | 0 | node-libzim |
 | [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | 5 | 0 | 0 | 0 | 0 |  |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | 5 | 0 | 0 | 0 | 0 |  |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST (baseline) | 5 | 0 | 0 | 0 | 0 |  |
-| [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | 4 | 1 | 0 | 0 | 0 |  |
-| [COM-PRE-COMMIT](../standards/common.md#com-pre-commit-pre-commit-hooks) | SHOULD | 4 | 1 | 0 | 0 | 0 |  |
+| [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | 4 | 0 | 0 | 1 | 0 | python-storagelib |
+| [COM-PRE-COMMIT](../standards/common.md#com-pre-commit-pre-commit-hooks) | SHOULD | 4 | 0 | 0 | 1 | 0 | node-libzim |
 | [COM-CI-RUNNER-SUPPORTED](../standards/common.md#com-ci-runner-supported-supported-ci-runners) | MUST (baseline) | 5 | 0 | 0 | 0 | 0 |  |
 | [COM-CI-RUNNER-LATEST](../standards/common.md#com-ci-runner-latest-latest-ci-runners) | SHOULD | 1 | 4 | 0 | 0 | 0 |  |
 | [COM-DEPS-SECURITY](../standards/common.md#com-deps-security-no-known-vulnerable-dependency) | MUST (baseline) | 3 | 1 | 0 | 0 | 1 |  |
@@ -51,10 +51,10 @@ Requirements on which components are 🔒 blocked by a library are listed in eac
 | [COM-DEPS-MAJORS](../standards/common.md#com-deps-majors-major-versions-adoption) | SHOULD | 4 | 0 | 0 | 0 | 1 |  |
 | [PY-SUPPORTED](../standards/stack-python.md#py-supported-no-end-of-life-python) | MUST (baseline) | 4 | 0 | 0 | 0 | 0 |  |
 | [PY-LATEST](../standards/stack-python.md#py-latest-supported-python-versions) | MUST | 3 | 1 | 0 | 0 | 0 |  |
-| [PY-PACKAGING](../standards/stack-python.md#py-packaging-standard-packaging) | MUST | 2 | 2 | 0 | 0 | 0 |  |
-| [PY-TOOLING](../standards/stack-python.md#py-tooling-standard-tooling) | MUST | 3 | 1 | 0 | 0 | 0 |  |
-| [PY-DEPS-PINNING](../standards/stack-python.md#py-deps-pinning-dependencies-constraints) | MUST | 2 | 2 | 0 | 0 | 0 |  |
-| [PY-PYPI-TRUSTED](../standards/stack-python.md#py-pypi-trusted-pypi-trusted-publishing) | MUST | 3 | 1 | 0 | 0 | 0 |  |
+| [PY-PACKAGING](../standards/stack-python.md#py-packaging-standard-packaging) | MUST | 2 | 0 | 0 | 2 | 0 | python-libzim, python-storagelib |
+| [PY-TOOLING](../standards/stack-python.md#py-tooling-standard-tooling) | MUST | 3 | 0 | 0 | 1 | 0 | python-libzim |
+| [PY-DEPS-PINNING](../standards/stack-python.md#py-deps-pinning-dependencies-constraints) | MUST | 2 | 0 | 0 | 2 | 0 | python-scraperlib, python-storagelib |
+| [PY-PYPI-TRUSTED](../standards/stack-python.md#py-pypi-trusted-pypi-trusted-publishing) | MUST | 3 | 0 | 0 | 1 | 0 | python-libzim |
 | [NODE-SUPPORTED](../standards/stack-node.md#node-supported-no-end-of-life-nodejs) | MUST (baseline) | 1 | 0 | 0 | 0 | 0 |  |
 | [NODE-LATEST](../standards/stack-node.md#node-latest-supported-nodejs-versions) | MUST | 0 | 1 | 0 | 0 | 0 |  |
 | [NODE-TOOLING](../standards/stack-node.md#node-tooling-standard-tooling) | MUST | 0 | 1 | 0 | 0 | 0 |  |
@@ -110,7 +110,7 @@ Tier: focus · Grade: **A** · Stacks: python
 
 ### node-libzim
 
-Tier: focus · Grade: **A** · Stacks: node
+Tier: focus · Grade: **D** · Stacks: node
 
 <details><summary>All results</summary>
 
@@ -120,13 +120,13 @@ Tier: focus · Grade: **A** · Stacks: node
 | [COM-README](../standards/common.md#com-readme-readme) | MUST | ❔ | manual check |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | ⏳ until 2027-03-14 | no CONTRIBUTING.md |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | ❔ | not automated yet |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ⏳ until 2027-03-14 | no CHANGELOG.md |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ⏳ until 2027-03-14 | v4.7.0 not found in CHANGELOG |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ❌ | no CHANGELOG.md |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ❌ | v4.7.0 not found in CHANGELOG |
 | [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ✅ | Release 4.8.0 |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | ✅ | ci.yml |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | ci.yml |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | ✅ |  |
-| [COM-PRE-COMMIT](../standards/common.md#com-pre-commit-pre-commit-hooks) | SHOULD | ⏳ until 2027-03-14 | no .pre-commit-config.yaml |
+| [COM-PRE-COMMIT](../standards/common.md#com-pre-commit-pre-commit-hooks) | SHOULD | ❌ | no .pre-commit-config.yaml |
 | [COM-CI-RUNNER-SUPPORTED](../standards/common.md#com-ci-runner-supported-supported-ci-runners) | MUST | ✅ |  |
 | [COM-CI-RUNNER-LATEST](../standards/common.md#com-ci-runner-latest-latest-ci-runners) | SHOULD | ✅ |  |
 | [COM-DEPS-SECURITY](../standards/common.md#com-deps-security-no-known-vulnerable-dependency) | MUST | ⏳ until 2027-03-14 | 3 alert(s) older than 30 days |
@@ -148,7 +148,7 @@ Tier: focus · Grade: **A** · Stacks: node
 
 ### python-libzim
 
-Tier: focus · Grade: **A** · Stacks: python
+Tier: focus · Grade: **E** · Stacks: python
 
 <details><summary>All results</summary>
 
@@ -173,10 +173,10 @@ Tier: focus · Grade: **A** · Stacks: python
 | [COM-DEPS-MAJORS](../standards/common.md#com-deps-majors-major-versions-adoption) | SHOULD | ✅ |  |
 | [PY-SUPPORTED](../standards/stack-python.md#py-supported-no-end-of-life-python) | MUST | ✅ |  |
 | [PY-LATEST](../standards/stack-python.md#py-latest-supported-python-versions) | MUST | ✅ | 3.11 to 3.15 |
-| [PY-PACKAGING](../standards/stack-python.md#py-packaging-standard-packaging) | MUST | ⏳ until 2027-03-14 | setup.py, not hatchling, no hatch-openzim, no src/<package>/__about__.py |
-| [PY-TOOLING](../standards/stack-python.md#py-tooling-standard-tooling) | MUST | ⏳ until 2027-03-14 | missing hatch env qa |
+| [PY-PACKAGING](../standards/stack-python.md#py-packaging-standard-packaging) | MUST | ❌ | setup.py, not hatchling, no hatch-openzim, no src/<package>/__about__.py |
+| [PY-TOOLING](../standards/stack-python.md#py-tooling-standard-tooling) | MUST | ❌ | missing hatch env qa |
 | [PY-DEPS-PINNING](../standards/stack-python.md#py-deps-pinning-dependencies-constraints) | MUST | ✅ |  |
-| [PY-PYPI-TRUSTED](../standards/stack-python.md#py-pypi-trusted-pypi-trusted-publishing) | MUST | ⏳ until 2027-03-14 | Publish.yaml uses an API token |
+| [PY-PYPI-TRUSTED](../standards/stack-python.md#py-pypi-trusted-pypi-trusted-publishing) | MUST | ❌ | Publish.yaml uses an API token |
 | [LIB-SEMVER](../standards/libraries.md#lib-semver-breaking-changes-policy) | MUST | ❔ | manual check |
 | [LIB-DEPRECATION](../standards/libraries.md#lib-deprecation-deprecation-before-removal) | SHOULD | ❔ | manual check |
 | [LIB-TYPED](../standards/libraries.md#lib-typed-typed-public-api) | MUST | ⏳ until 2027-03-14 | no py.typed nor .pyi |
@@ -188,7 +188,7 @@ Tier: focus · Grade: **A** · Stacks: python
 
 ### python-scraperlib
 
-Tier: focus · Grade: **A** · Stacks: python
+Tier: focus · Grade: **D** · Stacks: python
 
 <details><summary>All results</summary>
 
@@ -212,10 +212,10 @@ Tier: focus · Grade: **A** · Stacks: python
 | [COM-DEPS-FRESH](../standards/common.md#com-deps-fresh-up-to-date-dependencies) | SHOULD | ✅ |  |
 | [COM-DEPS-MAJORS](../standards/common.md#com-deps-majors-major-versions-adoption) | SHOULD | ✅ |  |
 | [PY-SUPPORTED](../standards/stack-python.md#py-supported-no-end-of-life-python) | MUST | ✅ |  |
-| [PY-LATEST](../standards/stack-python.md#py-latest-supported-python-versions) | MUST | ⏳ until 2027-03-14 | missing Python 3.11, 3.12, 3.13, 3.15 |
+| [PY-LATEST](../standards/stack-python.md#py-latest-supported-python-versions) | MUST | ⏳ until 2027-01-09 | missing Python 3.11, 3.12, 3.13, 3.15 |
 | [PY-PACKAGING](../standards/stack-python.md#py-packaging-standard-packaging) | MUST | ✅ |  |
 | [PY-TOOLING](../standards/stack-python.md#py-tooling-standard-tooling) | MUST | ✅ |  |
-| [PY-DEPS-PINNING](../standards/stack-python.md#py-deps-pinning-dependencies-constraints) | MUST | ⏳ until 2027-03-14 | yt-dlp has no lower bound |
+| [PY-DEPS-PINNING](../standards/stack-python.md#py-deps-pinning-dependencies-constraints) | MUST | ❌ | yt-dlp has no lower bound |
 | [PY-PYPI-TRUSTED](../standards/stack-python.md#py-pypi-trusted-pypi-trusted-publishing) | MUST | ✅ |  |
 | [LIB-SEMVER](../standards/libraries.md#lib-semver-breaking-changes-policy) | MUST | ❔ | manual check |
 | [LIB-DEPRECATION](../standards/libraries.md#lib-deprecation-deprecation-before-removal) | SHOULD | ❔ | manual check |
@@ -228,7 +228,7 @@ Tier: focus · Grade: **A** · Stacks: python
 
 ### python-storagelib
 
-Tier: focus · Grade: **A** · Stacks: python
+Tier: focus · Grade: **D** · Stacks: python
 
 <details><summary>All results</summary>
 
@@ -243,7 +243,7 @@ Tier: focus · Grade: **A** · Stacks: python
 | [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ✅ | Release 0.12.0 |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | ✅ | QA.yaml |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | Test.yml |
-| [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | ⏳ until 2027-03-14 | no Codecov upload |
+| [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | ❌ | no Codecov upload |
 | [COM-PRE-COMMIT](../standards/common.md#com-pre-commit-pre-commit-hooks) | SHOULD | ✅ | present (versions consistency not checked) |
 | [COM-CI-RUNNER-SUPPORTED](../standards/common.md#com-ci-runner-supported-supported-ci-runners) | MUST | ✅ |  |
 | [COM-CI-RUNNER-LATEST](../standards/common.md#com-ci-runner-latest-latest-ci-runners) | SHOULD | ⏳ until 2027-03-14 | ubuntu-24.04 instead of ubuntu-26.04 |
@@ -253,9 +253,9 @@ Tier: focus · Grade: **A** · Stacks: python
 | [COM-DEPS-MAJORS](../standards/common.md#com-deps-majors-major-versions-adoption) | SHOULD | ✅ |  |
 | [PY-SUPPORTED](../standards/stack-python.md#py-supported-no-end-of-life-python) | MUST | ✅ |  |
 | [PY-LATEST](../standards/stack-python.md#py-latest-supported-python-versions) | MUST | ✅ | 3.11 to 3.15 |
-| [PY-PACKAGING](../standards/stack-python.md#py-packaging-standard-packaging) | MUST | ⏳ until 2027-03-14 | no hatch-openzim |
+| [PY-PACKAGING](../standards/stack-python.md#py-packaging-standard-packaging) | MUST | ❌ | no hatch-openzim |
 | [PY-TOOLING](../standards/stack-python.md#py-tooling-standard-tooling) | MUST | ✅ |  |
-| [PY-DEPS-PINNING](../standards/stack-python.md#py-deps-pinning-dependencies-constraints) | MUST | ⏳ until 2027-03-14 | types-boto3 not pinned |
+| [PY-DEPS-PINNING](../standards/stack-python.md#py-deps-pinning-dependencies-constraints) | MUST | ❌ | types-boto3 not pinned |
 | [PY-PYPI-TRUSTED](../standards/stack-python.md#py-pypi-trusted-pypi-trusted-publishing) | MUST | ✅ |  |
 | [LIB-SEMVER](../standards/libraries.md#lib-semver-breaking-changes-policy) | MUST | ❔ | manual check |
 | [LIB-DEPRECATION](../standards/libraries.md#lib-deprecation-deprecation-before-removal) | SHOULD | ❔ | manual check |

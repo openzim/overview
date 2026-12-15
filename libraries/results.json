@@ -258,7 +258,7 @@
         "node"
       ],
       "depends_on": [],
-      "grade": "A",
+      "grade": "D",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -290,16 +290,16 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "grace",
+          "state": "late",
           "detail": "no CHANGELOG.md",
-          "deadline": "2027-03-14",
+          "deadline": "2023-09-22",
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "grace",
+          "state": "late",
           "detail": "v4.7.0 not found in CHANGELOG",
-          "deadline": "2027-03-14",
+          "deadline": "2023-09-22",
           "blocked_by": []
         },
         {
@@ -332,9 +332,9 @@
         },
         {
           "id": "COM-PRE-COMMIT",
-          "state": "grace",
+          "state": "late",
           "detail": "no .pre-commit-config.yaml",
-          "deadline": "2027-03-14",
+          "deadline": "2023-09-22",
           "blocked_by": []
         },
         {
@@ -460,7 +460,7 @@
         "python"
       ],
       "depends_on": [],
-      "grade": "A",
+      "grade": "E",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -597,16 +597,16 @@
         },
         {
           "id": "PY-PACKAGING",
-          "state": "grace",
+          "state": "late",
           "detail": "setup.py, not hatchling, no hatch-openzim, no src/<package>/__about__.py",
-          "deadline": "2027-03-14",
+          "deadline": "2024-05-05",
           "blocked_by": []
         },
         {
           "id": "PY-TOOLING",
-          "state": "grace",
+          "state": "late",
           "detail": "missing hatch env qa",
-          "deadline": "2027-03-14",
+          "deadline": "2026-08-05",
           "blocked_by": []
         },
         {
@@ -618,9 +618,9 @@
         },
         {
           "id": "PY-PYPI-TRUSTED",
-          "state": "grace",
+          "state": "late",
           "detail": "Publish.yaml uses an API token",
-          "deadline": "2027-03-14",
+          "deadline": "2023-09-22",
           "blocked_by": []
         },
         {
@@ -679,7 +679,7 @@
         "python-libzim",
         "hatch-openzim"
       ],
-      "grade": "A",
+      "grade": "D",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -811,7 +811,7 @@
           "id": "PY-LATEST",
           "state": "grace",
           "detail": "missing Python 3.11, 3.12, 3.13, 3.15",
-          "deadline": "2027-03-14",
+          "deadline": "2027-01-09",
           "blocked_by": []
         },
         {
@@ -830,9 +830,9 @@
         },
         {
           "id": "PY-DEPS-PINNING",
-          "state": "grace",
+          "state": "late",
           "detail": "yt-dlp has no lower bound",
-          "deadline": "2027-03-14",
+          "deadline": "2023-09-22",
           "blocked_by": []
         },
         {
@@ -895,7 +895,7 @@
         "python"
       ],
       "depends_on": [],
-      "grade": "A",
+      "grade": "D",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -962,9 +962,9 @@
         },
         {
           "id": "COM-COVERAGE",
-          "state": "grace",
+          "state": "late",
           "detail": "no Codecov upload",
-          "deadline": "2027-03-14",
+          "deadline": "2023-09-22",
           "blocked_by": []
         },
         {
@@ -1032,9 +1032,9 @@
         },
         {
           "id": "PY-PACKAGING",
-          "state": "grace",
+          "state": "late",
           "detail": "no hatch-openzim",
-          "deadline": "2027-03-14",
+          "deadline": "2024-05-05",
           "blocked_by": []
         },
         {
@@ -1046,9 +1046,9 @@
         },
         {
           "id": "PY-DEPS-PINNING",
-          "state": "grace",
+          "state": "late",
           "detail": "types-boto3 not pinned",
-          "deadline": "2027-03-14",
+          "deadline": "2023-09-22",
           "blocked_by": []
         },
         {

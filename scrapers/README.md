@@ -11,11 +11,11 @@ Legend: ✅ pass · ⏳ grace · 🔒 blocked · ❌ late · ❔ unknown · ➖ 
 | Component | Grade | MUST ❌ | ✅ | ⏳ | 🔒 | ❌ | ❔ |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | [maps](#maps) | **A** | 0 | 27 | 9 | 1 | 1 | 9 |
-| [mwoffliner](#mwoffliner) | **A** | 0 | 22 | 9 | 0 | 0 | 10 |
-| [papers](#papers) | **A** | 0 | 30 | 6 | 1 | 1 | 9 |
 | [warc2zim](#warc2zim) | **A** | 0 | 20 | 6 | 1 | 1 | 12 |
 | [zimit](#zimit) | **A** | 0 | 29 | 5 | 0 | 0 | 8 |
-| [zimwright](#zimwright) | **A** | 0 | 21 | 10 | 1 | 1 | 10 |
+| [mwoffliner](#mwoffliner) | **D** | 2 | 22 | 7 | 0 | 2 | 10 |
+| [papers](#papers) | **D** | 1 | 30 | 5 | 1 | 2 | 9 |
+| [zimwright](#zimwright) | **D** | 1 | 21 | 9 | 1 | 2 | 10 |
 
 ## Best-effort
 
@@ -23,10 +23,10 @@ Only baseline requirements are graded.
 
 | Component | Baseline | Late baseline requirements |
 |---|:-:|---|
+| [ifixit](#ifixit) | ❌ KO | COM-CI-TESTS |
+| [mindtouch](#mindtouch) | ❌ KO | COM-CI-TESTS |
 | [devdocs](#devdocs) | ✅ OK |  |
 | [freecodecamp](#freecodecamp) | ✅ OK |  |
-| [ifixit](#ifixit) | ✅ OK |  |
-| [mindtouch](#mindtouch) | ✅ OK |  |
 | [nautilus](#nautilus) | ✅ OK |  |
 | [phet](#phet) | ✅ OK |  |
 | [sotoki](#sotoki) | ✅ OK |  |
@@ -41,13 +41,13 @@ Only baseline requirements are graded.
 | [COM-README](../standards/common.md#com-readme-readme) | MUST | 0 | 0 | 0 | 0 | 15 |  |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | 9 | 6 | 0 | 0 | 0 |  |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | 0 | 0 | 0 | 0 | 15 |  |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | 14 | 1 | 0 | 0 | 0 |  |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | 13 | 2 | 0 | 0 | 0 |  |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | 14 | 0 | 0 | 1 | 0 | mwoffliner |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | 13 | 0 | 0 | 2 | 0 | mwoffliner, zimwright |
 | [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | 12 | 3 | 0 | 0 | 0 |  |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | 15 | 0 | 0 | 0 | 0 |  |
-| [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST (baseline) | 13 | 2 | 0 | 0 | 0 |  |
-| [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | 14 | 1 | 0 | 0 | 0 |  |
-| [COM-PRE-COMMIT](../standards/common.md#com-pre-commit-pre-commit-hooks) | SHOULD | 14 | 1 | 0 | 0 | 0 |  |
+| [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST (baseline) | 13 | 0 | 0 | 2 | 0 | ifixit, mindtouch |
+| [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | SHOULD | 14 | 0 | 0 | 1 | 0 | phet |
+| [COM-PRE-COMMIT](../standards/common.md#com-pre-commit-pre-commit-hooks) | SHOULD | 14 | 0 | 0 | 1 | 0 | phet |
 | [COM-CI-RUNNER-SUPPORTED](../standards/common.md#com-ci-runner-supported-supported-ci-runners) | MUST (baseline) | 15 | 0 | 0 | 0 | 0 |  |
 | [COM-CI-RUNNER-LATEST](../standards/common.md#com-ci-runner-latest-latest-ci-runners) | SHOULD | 3 | 12 | 0 | 0 | 0 |  |
 | [COM-DEPS-SECURITY](../standards/common.md#com-deps-security-no-known-vulnerable-dependency) | MUST (baseline) | 4 | 5 | 0 | 0 | 6 |  |
@@ -56,10 +56,10 @@ Only baseline requirements are graded.
 | [COM-DEPS-MAJORS](../standards/common.md#com-deps-majors-major-versions-adoption) | SHOULD | 10 | 3 | 0 | 0 | 2 |  |
 | [PY-SUPPORTED](../standards/stack-python.md#py-supported-no-end-of-life-python) | MUST (baseline) | 13 | 0 | 0 | 0 | 0 |  |
 | [PY-LATEST](../standards/stack-python.md#py-latest-supported-python-versions) | MUST | 0 | 1 | 12 | 0 | 0 |  |
-| [PY-PACKAGING](../standards/stack-python.md#py-packaging-standard-packaging) | MUST | 12 | 1 | 0 | 0 | 0 |  |
-| [PY-TOOLING](../standards/stack-python.md#py-tooling-standard-tooling) | MUST | 7 | 6 | 0 | 0 | 0 |  |
+| [PY-PACKAGING](../standards/stack-python.md#py-packaging-standard-packaging) | MUST | 12 | 0 | 0 | 1 | 0 | ifixit |
+| [PY-TOOLING](../standards/stack-python.md#py-tooling-standard-tooling) | MUST | 7 | 0 | 0 | 6 | 0 | papers, devdocs, freecodecamp, mindtouch, nautilus, sotoki |
 | [PY-DEPS-PINNING](../standards/stack-python.md#py-deps-pinning-dependencies-constraints) | MUST | 13 | 0 | 0 | 0 | 0 |  |
-| [PY-PYPI-TRUSTED](../standards/stack-python.md#py-pypi-trusted-pypi-trusted-publishing) | MUST | 11 | 1 | 0 | 0 | 0 |  |
+| [PY-PYPI-TRUSTED](../standards/stack-python.md#py-pypi-trusted-pypi-trusted-publishing) | MUST | 11 | 0 | 0 | 1 | 0 | nautilus |
 | [NODE-SUPPORTED](../standards/stack-node.md#node-supported-no-end-of-life-nodejs) | MUST (baseline) | 2 | 0 | 0 | 0 | 0 |  |
 | [NODE-LATEST](../standards/stack-node.md#node-latest-supported-nodejs-versions) | MUST | 1 | 0 | 1 | 0 | 0 |  |
 | [NODE-TOOLING](../standards/stack-node.md#node-tooling-standard-tooling) | MUST | 0 | 2 | 0 | 0 | 0 |  |
@@ -131,7 +131,7 @@ Tier: best-effort · Grade: **✅ OK** · Stacks: python, frontend, docker
 | [PY-SUPPORTED](../standards/stack-python.md#py-supported-no-end-of-life-python) | MUST | ✅ |  |
 | [PY-LATEST](../standards/stack-python.md#py-latest-supported-python-versions) | ~~MUST~~ | 🔒 by python-scraperlib | requires-python 3.12, 3.12 (Dockerfile) instead of only 3.15 |
 | [PY-PACKAGING](../standards/stack-python.md#py-packaging-standard-packaging) | ~~MUST~~ | ✅ |  |
-| [PY-TOOLING](../standards/stack-python.md#py-tooling-standard-tooling) | ~~MUST~~ | ⏳ until 2027-06-14 | missing hatch env qa |
+| [PY-TOOLING](../standards/stack-python.md#py-tooling-standard-tooling) | ~~MUST~~ | ❌ | missing hatch env qa |
 | [PY-DEPS-PINNING](../standards/stack-python.md#py-deps-pinning-dependencies-constraints) | ~~MUST~~ | ✅ |  |
 | [PY-PYPI-TRUSTED](../standards/stack-python.md#py-pypi-trusted-pypi-trusted-publishing) | ~~MUST~~ | ✅ |  |
 | [FE-SUPPORTED](../standards/stack-frontend.md#fe-supported-no-end-of-life-nodejs-for-builds) | MUST | ⏳ until 2027-06-14 | end-of-life: 20 (Dockerfile), 20 (QA.yaml) |
@@ -190,7 +190,7 @@ Tier: best-effort · Grade: **✅ OK** · Stacks: python, frontend, docker
 | [PY-SUPPORTED](../standards/stack-python.md#py-supported-no-end-of-life-python) | MUST | ✅ |  |
 | [PY-LATEST](../standards/stack-python.md#py-latest-supported-python-versions) | ~~MUST~~ | 🔒 by python-scraperlib | requires-python 3.14, 3.14 (Dockerfile), 3.14 (hatch env) instead of only 3.15 |
 | [PY-PACKAGING](../standards/stack-python.md#py-packaging-standard-packaging) | ~~MUST~~ | ✅ |  |
-| [PY-TOOLING](../standards/stack-python.md#py-tooling-standard-tooling) | ~~MUST~~ | ⏳ until 2027-06-14 | missing hatch env qa |
+| [PY-TOOLING](../standards/stack-python.md#py-tooling-standard-tooling) | ~~MUST~~ | ❌ | missing hatch env qa |
 | [PY-DEPS-PINNING](../standards/stack-python.md#py-deps-pinning-dependencies-constraints) | ~~MUST~~ | ✅ |  |
 | [PY-PYPI-TRUSTED](../standards/stack-python.md#py-pypi-trusted-pypi-trusted-publishing) | ~~MUST~~ | ✅ |  |
 | [FE-SUPPORTED](../standards/stack-frontend.md#fe-supported-no-end-of-life-nodejs-for-builds) | MUST | ✅ |  |
@@ -223,7 +223,7 @@ Tier: best-effort · Grade: **✅ OK** · Stacks: python, frontend, docker
 
 ### ifixit
 
-Tier: best-effort · Grade: **✅ OK** · Stacks: python, docker
+Tier: best-effort · Grade: **❌ KO** · Stacks: python, docker
 
 <details><summary>All results</summary>
 
@@ -237,7 +237,7 @@ Tier: best-effort · Grade: **✅ OK** · Stacks: python, docker
 | [COM-RELEASE](../standards/common.md#com-release-release-process) | ~~MUST~~ | ✅ | v0.4.0 (2026-12-14) |
 | [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | ~~SHOULD~~ | ✅ | Release 0.5.0 |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | ~~MUST~~ | ✅ | QA.yaml |
-| [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ⏳ until 2027-06-14 | failing on main: Tests.yaml (failure) |
+| [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ❌ | failing on main: Tests.yaml (failure) |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | ~~SHOULD~~ | ✅ |  |
 | [COM-PRE-COMMIT](../standards/common.md#com-pre-commit-pre-commit-hooks) | ~~SHOULD~~ | ✅ | present (versions consistency not checked) |
 | [COM-CI-RUNNER-SUPPORTED](../standards/common.md#com-ci-runner-supported-supported-ci-runners) | MUST | ✅ |  |
@@ -248,7 +248,7 @@ Tier: best-effort · Grade: **✅ OK** · Stacks: python, docker
 | [COM-DEPS-MAJORS](../standards/common.md#com-deps-majors-major-versions-adoption) | ~~SHOULD~~ | ✅ |  |
 | [PY-SUPPORTED](../standards/stack-python.md#py-supported-no-end-of-life-python) | MUST | ✅ |  |
 | [PY-LATEST](../standards/stack-python.md#py-latest-supported-python-versions) | ~~MUST~~ | 🔒 by python-scraperlib | requires-python 3.14, 3.14 (Dockerfile), 3.14 (.python-version) instead of only 3.15 |
-| [PY-PACKAGING](../standards/stack-python.md#py-packaging-standard-packaging) | ~~MUST~~ | ⏳ until 2027-06-14 | no hatch-openzim |
+| [PY-PACKAGING](../standards/stack-python.md#py-packaging-standard-packaging) | ~~MUST~~ | ❌ | no hatch-openzim |
 | [PY-TOOLING](../standards/stack-python.md#py-tooling-standard-tooling) | ~~MUST~~ | ✅ |  |
 | [PY-DEPS-PINNING](../standards/stack-python.md#py-deps-pinning-dependencies-constraints) | ~~MUST~~ | ✅ |  |
 | [PY-PYPI-TRUSTED](../standards/stack-python.md#py-pypi-trusted-pypi-trusted-publishing) | ~~MUST~~ | ✅ |  |
@@ -336,7 +336,7 @@ Tier: focus · Grade: **A** · Stacks: python, frontend, docker
 
 ### mindtouch
 
-Tier: best-effort · Grade: **✅ OK** · Stacks: python, frontend, docker
+Tier: best-effort · Grade: **❌ KO** · Stacks: python, frontend, docker
 
 <details><summary>All results</summary>
 
@@ -350,7 +350,7 @@ Tier: best-effort · Grade: **✅ OK** · Stacks: python, frontend, docker
 | [COM-RELEASE](../standards/common.md#com-release-release-process) | ~~MUST~~ | ✅ | v0.1.1 (2025-01-14) |
 | [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | ~~SHOULD~~ | ✅ | Release 0.2.0 |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | ~~MUST~~ | ✅ | QA.yml |
-| [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ⏳ until 2027-06-14 | failing on main: Tests.yml (failure) |
+| [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ❌ | failing on main: Tests.yml (failure) |
 | [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | ~~SHOULD~~ | ✅ |  |
 | [COM-PRE-COMMIT](../standards/common.md#com-pre-commit-pre-commit-hooks) | ~~SHOULD~~ | ✅ | present (versions consistency not checked) |
 | [COM-CI-RUNNER-SUPPORTED](../standards/common.md#com-ci-runner-supported-supported-ci-runners) | MUST | ✅ |  |
@@ -362,7 +362,7 @@ Tier: best-effort · Grade: **✅ OK** · Stacks: python, frontend, docker
 | [PY-SUPPORTED](../standards/stack-python.md#py-supported-no-end-of-life-python) | MUST | ✅ |  |
 | [PY-LATEST](../standards/stack-python.md#py-latest-supported-python-versions) | ~~MUST~~ | 🔒 by python-scraperlib | requires-python 3.13, 3.13 (Dockerfile), 3.13 (hatch env) instead of only 3.15 |
 | [PY-PACKAGING](../standards/stack-python.md#py-packaging-standard-packaging) | ~~MUST~~ | ✅ |  |
-| [PY-TOOLING](../standards/stack-python.md#py-tooling-standard-tooling) | ~~MUST~~ | ⏳ until 2027-06-14 | missing hatch env qa |
+| [PY-TOOLING](../standards/stack-python.md#py-tooling-standard-tooling) | ~~MUST~~ | ❌ | missing hatch env qa |
 | [PY-DEPS-PINNING](../standards/stack-python.md#py-deps-pinning-dependencies-constraints) | ~~MUST~~ | ✅ |  |
 | [PY-PYPI-TRUSTED](../standards/stack-python.md#py-pypi-trusted-pypi-trusted-publishing) | ~~MUST~~ | ✅ |  |
 | [FE-SUPPORTED](../standards/stack-frontend.md#fe-supported-no-end-of-life-nodejs-for-builds) | MUST | ✅ |  |
@@ -395,7 +395,7 @@ Tier: best-effort · Grade: **✅ OK** · Stacks: python, frontend, docker
 
 ### mwoffliner
 
-Tier: focus · Grade: **A** · Stacks: node, docker
+Tier: focus · Grade: **D** · Stacks: node, docker
 
 <details><summary>All results</summary>
 
@@ -405,8 +405,8 @@ Tier: focus · Grade: **A** · Stacks: node, docker
 | [COM-README](../standards/common.md#com-readme-readme) | MUST | ❔ | manual check |
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | ✅ |  |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | ❔ | not automated yet |
-| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ⏳ until 2027-06-14 | no CHANGELOG.md |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ⏳ until 2027-06-14 | v2.1.1 not found in CHANGELOG |
+| [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ❌ | no CHANGELOG.md |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ❌ | v2.1.1 not found in CHANGELOG |
 | [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ✅ | Release 2.1.2 |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | ✅ | ci.yml |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | ci.yml |
@@ -473,9 +473,9 @@ Tier: best-effort · Grade: **✅ OK** · Stacks: python, docker
 | [PY-SUPPORTED](../standards/stack-python.md#py-supported-no-end-of-life-python) | MUST | ✅ |  |
 | [PY-LATEST](../standards/stack-python.md#py-latest-supported-python-versions) | ~~MUST~~ | 🔒 by python-scraperlib | requires-python 3.11, 3.12, 3.11 (Dockerfile) instead of only 3.15 |
 | [PY-PACKAGING](../standards/stack-python.md#py-packaging-standard-packaging) | ~~MUST~~ | ✅ |  |
-| [PY-TOOLING](../standards/stack-python.md#py-tooling-standard-tooling) | ~~MUST~~ | ⏳ until 2027-06-14 | missing hatch env qa |
+| [PY-TOOLING](../standards/stack-python.md#py-tooling-standard-tooling) | ~~MUST~~ | ❌ | missing hatch env qa |
 | [PY-DEPS-PINNING](../standards/stack-python.md#py-deps-pinning-dependencies-constraints) | ~~MUST~~ | ✅ |  |
-| [PY-PYPI-TRUSTED](../standards/stack-python.md#py-pypi-trusted-pypi-trusted-publishing) | ~~MUST~~ | ⏳ until 2027-06-14 | Publish.yaml uses an API token |
+| [PY-PYPI-TRUSTED](../standards/stack-python.md#py-pypi-trusted-pypi-trusted-publishing) | ~~MUST~~ | ❌ | Publish.yaml uses an API token |
 | [DOCK-BUILDS](../standards/stack-docker.md#dock-builds-image-builds-and-is-published) | MUST | ❔ | not automated yet |
 | [DOCK-BASE-SUPPORTED](../standards/stack-docker.md#dock-base-supported-no-end-of-life-base-image) | MUST | ✅ |  |
 | [DOCK-BASE-LATEST](../standards/stack-docker.md#dock-base-latest-latest-base-image) | ~~MUST~~ | ⏳ until 2027-06-14 | python:3.11-slim-bookworm, python:3.11-slim-bookworm Python |
@@ -501,7 +501,7 @@ Tier: best-effort · Grade: **✅ OK** · Stacks: python, docker
 
 ### papers
 
-Tier: focus · Grade: **A** · Stacks: python, frontend, docker
+Tier: focus · Grade: **D** · Stacks: python, frontend, docker
 
 <details><summary>All results</summary>
 
@@ -527,7 +527,7 @@ Tier: focus · Grade: **A** · Stacks: python, frontend, docker
 | [PY-SUPPORTED](../standards/stack-python.md#py-supported-no-end-of-life-python) | MUST | ✅ |  |
 | [PY-LATEST](../standards/stack-python.md#py-latest-supported-python-versions) | MUST | 🔒 by python-scraperlib | requires-python 3.14, 3.14 (Dockerfile), 3.14 (hatch env) instead of only 3.15 |
 | [PY-PACKAGING](../standards/stack-python.md#py-packaging-standard-packaging) | MUST | ✅ |  |
-| [PY-TOOLING](../standards/stack-python.md#py-tooling-standard-tooling) | MUST | ⏳ until 2027-06-14 | missing hatch env qa |
+| [PY-TOOLING](../standards/stack-python.md#py-tooling-standard-tooling) | MUST | ❌ | missing hatch env qa |
 | [PY-DEPS-PINNING](../standards/stack-python.md#py-deps-pinning-dependencies-constraints) | MUST | ✅ |  |
 | [PY-PYPI-TRUSTED](../standards/stack-python.md#py-pypi-trusted-pypi-trusted-publishing) | MUST | ✅ |  |
 | [FE-SUPPORTED](../standards/stack-frontend.md#fe-supported-no-end-of-life-nodejs-for-builds) | MUST | ✅ |  |
@@ -575,8 +575,8 @@ Tier: best-effort · Grade: **✅ OK** · Stacks: node, docker
 | [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | ~~SHOULD~~ | ✅ | Release 3.2.0 |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | ~~MUST~~ | ✅ | ci.yml |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | ci.yml |
-| [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | ~~SHOULD~~ | ⏳ until 2027-06-14 | no Codecov upload |
-| [COM-PRE-COMMIT](../standards/common.md#com-pre-commit-pre-commit-hooks) | ~~SHOULD~~ | ⏳ until 2027-06-14 | no .pre-commit-config.yaml |
+| [COM-COVERAGE](../standards/common.md#com-coverage-coverage-reporting) | ~~SHOULD~~ | ❌ | no Codecov upload |
+| [COM-PRE-COMMIT](../standards/common.md#com-pre-commit-pre-commit-hooks) | ~~SHOULD~~ | ❌ | no .pre-commit-config.yaml |
 | [COM-CI-RUNNER-SUPPORTED](../standards/common.md#com-ci-runner-supported-supported-ci-runners) | MUST | ✅ |  |
 | [COM-CI-RUNNER-LATEST](../standards/common.md#com-ci-runner-latest-latest-ci-runners) | ~~SHOULD~~ | ⏳ until 2027-06-14 | ubuntu-24.04, ubuntu-latest instead of ubuntu-26.04 |
 | [COM-DEPS-SECURITY](../standards/common.md#com-deps-security-no-known-vulnerable-dependency) | MUST | ⏳ until 2027-06-14 | 64 alert(s) older than 30 days |
@@ -638,7 +638,7 @@ Tier: best-effort · Grade: **✅ OK** · Stacks: python, docker
 | [PY-SUPPORTED](../standards/stack-python.md#py-supported-no-end-of-life-python) | MUST | ✅ |  |
 | [PY-LATEST](../standards/stack-python.md#py-latest-supported-python-versions) | ~~MUST~~ | 🔒 by python-scraperlib | requires-python 3.14, 3.14 (Dockerfile), 3.14 (hatch env) instead of only 3.15 |
 | [PY-PACKAGING](../standards/stack-python.md#py-packaging-standard-packaging) | ~~MUST~~ | ✅ |  |
-| [PY-TOOLING](../standards/stack-python.md#py-tooling-standard-tooling) | ~~MUST~~ | ⏳ until 2027-06-14 | missing hatch env qa |
+| [PY-TOOLING](../standards/stack-python.md#py-tooling-standard-tooling) | ~~MUST~~ | ❌ | missing hatch env qa |
 | [PY-DEPS-PINNING](../standards/stack-python.md#py-deps-pinning-dependencies-constraints) | ~~MUST~~ | ✅ |  |
 | [PY-PYPI-TRUSTED](../standards/stack-python.md#py-pypi-trusted-pypi-trusted-publishing) | ~~MUST~~ | ✅ |  |
 | [DOCK-BUILDS](../standards/stack-docker.md#dock-builds-image-builds-and-is-published) | MUST | ❔ | not automated yet |
@@ -862,7 +862,7 @@ Tier: focus · Grade: **A** · Stacks: python, docker
 | [COM-DEPS-FRESH](../standards/common.md#com-deps-fresh-up-to-date-dependencies) | SHOULD | ✅ |  |
 | [COM-DEPS-MAJORS](../standards/common.md#com-deps-majors-major-versions-adoption) | SHOULD | ✅ |  |
 | [PY-SUPPORTED](../standards/stack-python.md#py-supported-no-end-of-life-python) | MUST | ✅ |  |
-| [PY-LATEST](../standards/stack-python.md#py-latest-supported-python-versions) | MUST | ⏳ until 2027-06-14 | requires-python 3.14 instead of only 3.15 |
+| [PY-LATEST](../standards/stack-python.md#py-latest-supported-python-versions) | MUST | ⏳ until 2027-04-09 | requires-python 3.14 instead of only 3.15 |
 | [PY-PACKAGING](../standards/stack-python.md#py-packaging-standard-packaging) | MUST | ✅ |  |
 | [PY-TOOLING](../standards/stack-python.md#py-tooling-standard-tooling) | MUST | ✅ |  |
 | [PY-DEPS-PINNING](../standards/stack-python.md#py-deps-pinning-dependencies-constraints) | MUST | ✅ |  |
@@ -892,7 +892,7 @@ Tier: focus · Grade: **A** · Stacks: python, docker
 
 ### zimwright
 
-Tier: focus · Grade: **A** · Stacks: python, docker
+Tier: focus · Grade: **D** · Stacks: python, docker
 
 <details><summary>All results</summary>
 
@@ -903,7 +903,7 @@ Tier: focus · Grade: **A** · Stacks: python, docker
 | [COM-CONTRIBUTING](../standards/common.md#com-contributing-contribution-guide) | SHOULD | ⏳ until 2027-06-14 | no CONTRIBUTING.md |
 | [COM-LABELS](../standards/common.md#com-labels-shared-issue-labels-and-types) | SHOULD | ❔ | not automated yet |
 | [COM-CHANGELOG](../standards/common.md#com-changelog-changelog) | MUST | ✅ |  |
-| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ⏳ until 2027-06-14 | no GitHub release |
+| [COM-RELEASE](../standards/common.md#com-release-release-process) | MUST | ❌ | no GitHub release |
 | [COM-RELEASE-ISSUE](../standards/common.md#com-release-issue-release-checklist-issue) | SHOULD | ⏳ until 2027-06-14 | no open Release issue |
 | [COM-CI-QA](../standards/common.md#com-ci-qa-qa-workflow) | MUST | ✅ | QA.yml |
 | [COM-CI-TESTS](../standards/common.md#com-ci-tests-tests-workflow) | MUST | ✅ | Tests.yml |

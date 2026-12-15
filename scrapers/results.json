@@ -263,7 +263,7 @@
           "id": "PY-LATEST",
           "state": "blocked",
           "detail": "requires-python 3.12, 3.12 (Dockerfile) instead of only 3.15",
-          "deadline": "2027-06-14",
+          "deadline": "2027-04-09",
           "blocked_by": [
             "python-scraperlib"
           ]
@@ -277,9 +277,9 @@
         },
         {
           "id": "PY-TOOLING",
-          "state": "grace",
+          "state": "late",
           "detail": "missing hatch env qa",
-          "deadline": "2027-06-14",
+          "deadline": "2026-11-05",
           "blocked_by": []
         },
         {
@@ -619,7 +619,7 @@
           "id": "PY-LATEST",
           "state": "blocked",
           "detail": "requires-python 3.14, 3.14 (Dockerfile), 3.14 (hatch env) instead of only 3.15",
-          "deadline": "2027-06-14",
+          "deadline": "2027-04-09",
           "blocked_by": [
             "python-scraperlib"
           ]
@@ -633,9 +633,9 @@
         },
         {
           "id": "PY-TOOLING",
-          "state": "grace",
+          "state": "late",
           "detail": "missing hatch env qa",
-          "deadline": "2027-06-14",
+          "deadline": "2026-11-05",
           "blocked_by": []
         },
         {
@@ -842,7 +842,7 @@
         "python-scraperlib",
         "python-storagelib"
       ],
-      "grade": "OK",
+      "grade": "KO",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -902,9 +902,9 @@
         },
         {
           "id": "COM-CI-TESTS",
-          "state": "grace",
+          "state": "late",
           "detail": "failing on main: Tests.yaml (failure)",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -974,16 +974,16 @@
           "id": "PY-LATEST",
           "state": "blocked",
           "detail": "requires-python 3.14, 3.14 (Dockerfile), 3.14 (.python-version) instead of only 3.15",
-          "deadline": "2027-06-14",
+          "deadline": "2027-04-09",
           "blocked_by": [
             "python-scraperlib"
           ]
         },
         {
           "id": "PY-PACKAGING",
-          "state": "grace",
+          "state": "late",
           "detail": "no hatch-openzim",
-          "deadline": "2027-06-14",
+          "deadline": "2024-08-05",
           "blocked_by": []
         },
         {
@@ -1328,7 +1328,7 @@
           "id": "PY-LATEST",
           "state": "blocked",
           "detail": "requires-python 3.14, 3.14 (Dockerfile) instead of only 3.15",
-          "deadline": "2027-06-14",
+          "deadline": "2027-04-09",
           "blocked_by": [
             "python-scraperlib"
           ]
@@ -1553,7 +1553,7 @@
         "python-storagelib",
         "hatch-openzim"
       ],
-      "grade": "OK",
+      "grade": "KO",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -1613,9 +1613,9 @@
         },
         {
           "id": "COM-CI-TESTS",
-          "state": "grace",
+          "state": "late",
           "detail": "failing on main: Tests.yml (failure)",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -1685,7 +1685,7 @@
           "id": "PY-LATEST",
           "state": "blocked",
           "detail": "requires-python 3.13, 3.13 (Dockerfile), 3.13 (hatch env) instead of only 3.15",
-          "deadline": "2027-06-14",
+          "deadline": "2027-04-09",
           "blocked_by": [
             "python-scraperlib"
           ]
@@ -1699,9 +1699,9 @@
         },
         {
           "id": "PY-TOOLING",
-          "state": "grace",
+          "state": "late",
           "detail": "missing hatch env qa",
-          "deadline": "2027-06-14",
+          "deadline": "2026-11-05",
           "blocked_by": []
         },
         {
@@ -1907,7 +1907,7 @@
       "depends_on": [
         "node-libzim"
       ],
-      "grade": "A",
+      "grade": "D",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -1939,16 +1939,16 @@
         },
         {
           "id": "COM-CHANGELOG",
-          "state": "grace",
+          "state": "late",
           "detail": "no CHANGELOG.md",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-RELEASE",
-          "state": "grace",
+          "state": "late",
           "detail": "v2.1.1 not found in CHANGELOG",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -2343,7 +2343,7 @@
           "id": "PY-LATEST",
           "state": "blocked",
           "detail": "requires-python 3.11, 3.12, 3.11 (Dockerfile) instead of only 3.15",
-          "deadline": "2027-06-14",
+          "deadline": "2027-04-09",
           "blocked_by": [
             "python-scraperlib"
           ]
@@ -2357,9 +2357,9 @@
         },
         {
           "id": "PY-TOOLING",
-          "state": "grace",
+          "state": "late",
           "detail": "missing hatch env qa",
-          "deadline": "2027-06-14",
+          "deadline": "2026-11-05",
           "blocked_by": []
         },
         {
@@ -2371,9 +2371,9 @@
         },
         {
           "id": "PY-PYPI-TRUSTED",
-          "state": "grace",
+          "state": "late",
           "detail": "Publish.yaml uses an API token",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -2549,7 +2549,7 @@
         "python-storagelib",
         "hatch-openzim"
       ],
-      "grade": "A",
+      "grade": "D",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -2681,7 +2681,7 @@
           "id": "PY-LATEST",
           "state": "blocked",
           "detail": "requires-python 3.14, 3.14 (Dockerfile), 3.14 (hatch env) instead of only 3.15",
-          "deadline": "2027-06-14",
+          "deadline": "2027-04-09",
           "blocked_by": [
             "python-scraperlib"
           ]
@@ -2695,9 +2695,9 @@
         },
         {
           "id": "PY-TOOLING",
-          "state": "grace",
+          "state": "late",
           "detail": "missing hatch env qa",
-          "deadline": "2027-06-14",
+          "deadline": "2026-11-05",
           "blocked_by": []
         },
         {
@@ -2970,16 +2970,16 @@
         },
         {
           "id": "COM-COVERAGE",
-          "state": "grace",
+          "state": "late",
           "detail": "no Codecov upload",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
           "id": "COM-PRE-COMMIT",
-          "state": "grace",
+          "state": "late",
           "detail": "no .pre-commit-config.yaml",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -3342,7 +3342,7 @@
           "id": "PY-LATEST",
           "state": "blocked",
           "detail": "requires-python 3.14, 3.14 (Dockerfile), 3.14 (hatch env) instead of only 3.15",
-          "deadline": "2027-06-14",
+          "deadline": "2027-04-09",
           "blocked_by": [
             "python-scraperlib"
           ]
@@ -3356,9 +3356,9 @@
         },
         {
           "id": "PY-TOOLING",
-          "state": "grace",
+          "state": "late",
           "detail": "missing hatch env qa",
-          "deadline": "2027-06-14",
+          "deadline": "2026-11-05",
           "blocked_by": []
         },
         {
@@ -3664,7 +3664,7 @@
           "id": "PY-LATEST",
           "state": "blocked",
           "detail": "requires-python 3.14, 3.14 (Dockerfile) instead of only 3.15",
-          "deadline": "2027-06-14",
+          "deadline": "2027-04-09",
           "blocked_by": [
             "python-scraperlib"
           ]
@@ -4019,7 +4019,7 @@
           "id": "PY-LATEST",
           "state": "blocked",
           "detail": "requires-python 3.14, 3.14 (Dockerfile) instead of only 3.15",
-          "deadline": "2027-06-14",
+          "deadline": "2027-04-09",
           "blocked_by": [
             "python-scraperlib"
           ]
@@ -4357,7 +4357,7 @@
           "id": "PY-LATEST",
           "state": "blocked",
           "detail": "requires-python 3.14, 3.14 (Dockerfile), 3.14 (hatch env) instead of only 3.15",
-          "deadline": "2027-06-14",
+          "deadline": "2027-04-09",
           "blocked_by": [
             "python-scraperlib"
           ]
@@ -4712,7 +4712,7 @@
           "id": "PY-LATEST",
           "state": "grace",
           "detail": "requires-python 3.14 instead of only 3.15",
-          "deadline": "2027-06-14",
+          "deadline": "2027-04-09",
           "blocked_by": []
         },
         {
@@ -4898,7 +4898,7 @@
         "python-scraperlib",
         "hatch-openzim"
       ],
-      "grade": "A",
+      "grade": "D",
       "results": [
         {
           "id": "COM-LICENSE",
@@ -4937,9 +4937,9 @@
         },
         {
           "id": "COM-RELEASE",
-          "state": "grace",
+          "state": "late",
           "detail": "no GitHub release",
-          "deadline": "2027-06-14",
+          "deadline": "2023-12-22",
           "blocked_by": []
         },
         {
@@ -5030,7 +5030,7 @@
           "id": "PY-LATEST",
           "state": "blocked",
           "detail": "requires-python 3.14, 3.14 (Dockerfile) instead of only 3.15",
-          "deadline": "2027-06-14",
+          "deadline": "2027-04-09",
           "blocked_by": [
             "python-scraperlib"
           ]
