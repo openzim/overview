@@ -17,6 +17,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
     Python 3.15 target is dated from Python 3.15 release, as stated in the lifecycle;
   - long-standing practices without recorded decision (COM-LICENSE, COM-README) are
     dated as `_python-bootstrap`.
+- COM-CHANGELOG, COM-RELEASE and COM-RELEASE-ISSUE only apply to released software
+  (new `released` field in inventory.yaml).
+- SCR-ZIM-METADATA-MAPPING: clarify that missing metadata flags have to be added.
 - COM-DEPS-FRESH now only covers releases within the same major version; new major
   versions are covered by the new COM-DEPS-MAJORS.
 

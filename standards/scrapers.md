@@ -33,6 +33,9 @@ definition means recipes cannot use new flags, or fail on removed ones.
 - **History**:
   - 2026-06-15: introduced
 
+A scraper with no flag to customize one of these metadata has to add one: every
+recipe must be able to set every metadata.
+
 **Why**: lets Zimfarm and the CMS know which flag sets which ZIM metadata, without
 scraper-specific code.
 

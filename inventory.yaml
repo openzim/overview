@@ -6,6 +6,7 @@
 #   tier_reason: why this tier, mandatory for dormant
 #   tier_since:  when this tier was decided or, for past decisions, when the repository
 #                effectively entered it (with the evidence in a comment)
+#   released:    false for software deployed without releases (default: true)
 #   components.<component>:
 #     tier:      optional override of the repository tier
 #     exemptions: {<requirement id>: why it does not apply to this component}
@@ -134,7 +135,11 @@ repos:
     tier: focus
     tier_since: 2026-12-14
     components:
-      python-libzim: {profile: library, stacks: [python]}
+      python-libzim:
+        profile: library
+        stacks: [python]
+        exemptions:
+          PY-PACKAGING: compiled extension (Cython) built with setuptools, needs setup.py
   python-storagelib:
     tier: focus
     tier_since: 2026-12-14
@@ -154,6 +159,7 @@ repos:
   # --- Platform ---------------------------------------------------------------
   zimfarm:
     tier: focus
+    released: false
     tier_since: 2026-12-14
     components:
       backend-api: {profile: platform, stacks: [python, docker], path: backend, depends_on: [python-scraperlib, python-storagelib]}
@@ -172,6 +178,7 @@ repos:
       recipesauto: {profile: platform, stacks: [python], path: recipesauto, depends_on: [hatch-openzim]}
   cms:
     tier: focus
+    released: false
     tier_since: 2026-12-14
     components:
       backend-api: {profile: platform, stacks: [python, docker], path: backend, depends_on: [python-storagelib]}
@@ -183,18 +190,21 @@ repos:
       reconciliation-script: {profile: platform, stacks: [python], path: scripts/reconciliation-script}
   zimit-frontend:
     tier: focus
+    released: false
     tier_since: 2026-12-14
     components:
       api: {profile: platform, stacks: [python, docker], path: api, depends_on: [hatch-openzim]}
       ui: {profile: platform, stacks: [frontend, docker], path: ui}
   nautilus-webui:
     tier: best-effort
+    released: false
     tier_since: 2026-12-14
     components:
       backend: {profile: platform, stacks: [python, docker], path: backend, depends_on: [python-scraperlib, python-storagelib, hatch-openzim]}
       frontend: {profile: platform, stacks: [frontend, docker], path: frontend}
   content-classification-system:
     tier: focus
+    released: false
     tier_since: 2026-12-14
     components:
       categories-site: {profile: platform, stacks: [python, docker], path: categories}
